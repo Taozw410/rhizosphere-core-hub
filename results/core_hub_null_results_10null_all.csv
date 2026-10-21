@@ -1,0 +1,4 @@
+﻿setting,estimator,n_features,rho_core_btw_null,p_core_btw_null,n_features_eig,rho_core_eig_null,p_core_eig_null
+main,mb_adj,35,0.14182788540842947,0.425,35,0.09630639761434978,0.573
+main,sparcc,110,0.2082922458571528,0.058,110,0.06935770686890926,0.466
+main,spearman_clr,125,-0.19049825828751768,0.064,125,0.276961199730992,0.011

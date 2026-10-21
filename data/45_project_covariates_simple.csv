@@ -1,0 +1,46 @@
+﻿project,crop,country,lat,lon,system_group,system_type,ph_best,ph_best_source,soc_best_g_kg,soc_best_source,texture_best,texture_best_source,coord_confidence,system_confidence,pmid
+PRJNA662201,maize,"China:Hunan Province,ZhuZhou (80)",27.84,113.23,field,field,5.51,measured,18.15,measured,loam,SoilGrids 0-5cm,high,high,35168566
+PRJNA608090,maize,China: Jiangxi (54),28.15,116.55,controlled,pot/greenhouse,5.4,SoilGrids 0-5cm,17,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,low,
+PRJNA753114,maize,USA (966),40.03,-88.14,controlled,greenhouse,6.2,SoilGrids 0-5cm,44.5,SoilGrids 0-5cm,silty clay loam,SoilGrids 0-5cm,high,high,
+PRJNA967263,maize,"China:Yunnan, Songhuaba (Kunming)",25.15,102.75,field,field,5.8,SoilGrids 0-5cm,51.5,SoilGrids 0-5cm,clay loam,SoilGrids 0-5cm,medium,high,
+PRJNA771712,maize,USA:Nebraska (1000),40.85,-96.61,field,field,6.4,SoilGrids 0-5cm,26.8,SoilGrids 0-5cm,silty clay loam,SoilGrids 0-5cm,high,high,35894213
+PRJNA771711,maize,USA:Nebraska (882),40.85,-96.61,field,field,6.4,SoilGrids 0-5cm,26.8,SoilGrids 0-5cm,silty clay loam,SoilGrids 0-5cm,high,high,35894213
+PRJEB21590,maize,USA (45),42.754,-76.7024,field,field,6.4,SoilGrids 0-5cm,81.8,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,high,29941552
+PRJEB21600,maize,USA (27),42.754,-76.7024,field,field,6.4,SoilGrids 0-5cm,81.8,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,high,
+PRJNA816337,maize,China:Lanzhou (24),36.06,103.83,controlled,pot/greenhouse,,,,,,,high,high,36388485
+PRJNA401395,maize,"China: Changchun, Jilin (36)",43.3,124.6667,field,field,6.733,SoilGrids 0-5cm,30.467,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,low,
+PRJNA1479906,maize,"South Korea: Hwagye-ri, Gunwi-gun,Daegu (36)",36.113,128.636,controlled,pot/greenhouse,5.9,SoilGrids 0-5cm,60.4,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,medium,
+PRJNA593708,maize,Germany: Braunschweig,52.27,10.53,controlled,pot/greenhouse,,,,,,,low,high,
+PRJNA781096,maize,"China:Gongzhuling, Jilin Province (162)",43.51,124.81,field,field,,,,,,,high,high,
+PRJNA874674,maize,China:Beijing,40.02,116.28,field,field,,,,,,,high,low,
+PRJNA633917,maize,"China:Harbin,Heilongjiang Province (12); China:Wenshan Zhuang and Miao Autonomous Prefecture,Yunnan Province (12); China:Tumd Right Banner,Inner Mongolia Autonomous Region (12); China:Puyang,Henan Province (12)",36.27,114.5325,controlled,growth chamber,7.333,SoilGrids 0-5cm,15.3,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,medium,
+PRJNA1157226,rice,"China:fuzhou,fujian province (24)",26.5,119.13,controlled,pot/greenhouse,5.4,SoilGrids 0-5cm,38.6,SoilGrids 0-5cm,clay loam,SoilGrids 0-5cm,high,medium,
+PRJNA1146338,rice,"China:Harbin,Heilongjiang Province (32)",45.7,126.64,controlled,pot/greenhouse,,,,,,,high,medium,
+PRJNA509515,rice,China: Nanjing (18),32.0,117.0,controlled,pot/greenhouse,6.7,SoilGrids 0-5cm,17.8,SoilGrids 0-5cm,silty clay loam,SoilGrids 0-5cm,high,high,
+PRJNA1476760,rice,Uruguay (96),-31.8746,-55.6495,field,field,6.05,SoilGrids 0-5cm,46.1,SoilGrids 0-5cm,silt loam,SoilGrids 0-5cm,high,high,
+PRJNA554261,rice,"China:Hunan Province,Changsha (30)",28.2,113.0,controlled,pot/greenhouse,7.16,measured,,,,,medium,medium,31673871
+PRJNA1261944,rice,China:Hangzhou (42),30.31,120.09,controlled,pot/greenhouse,,,,,,,high,medium,
+PRJNA715843,rice,China:Fuzhou (18),26.08,119.3,controlled,pot/greenhouse,,,,,,,low,medium,
+PRJDB20184,rice,South Korea:Daejeon (11),36.3768,127.366,controlled,pot/greenhouse,6.1,SoilGrids 0-5cm,28.3,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,medium,
+PRJNA858795,rice,Italy: Pavia (26),45.2476,8.7002,controlled,pot/greenhouse,6.5,SoilGrids 0-5cm,33.5,measured,loam,SoilGrids 0-5cm,high,medium,37804167
+PRJNA1282585,rice,China:Nanjing (48),32.0335,118.8147,controlled,pot/greenhouse,,,,,,,high,medium,
+PRJNA665860,rice,China:changchun (12); China:gongzhuling (12); China:wuchang (12),44.1,125.77,field,field,7,SoilGrids 0-5cm,28.7,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,low,high,
+PRJNA611687,rice,China: Qiyang (36),26.45,111.52,controlled,pot/greenhouse,5.5,SoilGrids 0-5cm,33,SoilGrids 0-5cm,clay loam,SoilGrids 0-5cm,high,medium,37289197
+PRJNA1101437,rice,China: GuangZhou (54),23.02,113.4767,controlled,pot/greenhouse,5.75,SoilGrids 0-5cm,34.35,SoilGrids 0-5cm,clay loam,SoilGrids 0-5cm,high,medium,
+PRJNA596848,rice,China:gongzhuling (18); China:Wuchang (18); China:Changchun (18),44.1,125.77,field,field,7,SoilGrids 0-5cm,28.7,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,low,high,
+PRJEB45605,rice,China (80),29.55,121.55,controlled,pot/greenhouse,5.9,SoilGrids 0-5cm,44.1,SoilGrids 0-5cm,silty clay loam,SoilGrids 0-5cm,high,high,
+PRJNA454003,wheat,United Kingdom (51),51.81,-0.37,controlled,pot/greenhouse,6.73,measured,15.7,measured,clay loam,SoilGrids 0-5cm,high,high,29896167
+PRJNA601112,wheat,United Kingdom (24),51.8,-0.39,field,field,5.8,SoilGrids 0-5cm,105.5,SoilGrids 0-5cm,clay loam,SoilGrids 0-5cm,high,high,31996781
+PRJNA996548,wheat,"Germany: Bavaria, Munich (84); Germany: Saxony-Anhalt, Bernburg (18); Germany: Bavaria, Scheyern (15)",49.508,11.5938,mixed,mixed,,,,,,,high,high,
+PRJNA607209,wheat,"China:Jiangsu, Yangzhou",32.39,119.42,field,field,6.12,measured,,,silty clay loam,measured,medium,high,
+PRJEB6400,wheat,Mexico (48),24.1337,-110.4246,field,field,7.9,SoilGrids 0-5cm,7.6,SoilGrids 0-5cm,sandy loam,SoilGrids 0-5cm,high,high,
+PRJNA1136486,wheat,USA: University of Idaho Aberdeen Research and Extension Center (34),42.9434,-112.8393,field,field,,,,,,,high,low,
+PRJNA1189047,wheat,Denmark: Copenhagen (51); Denmark: Taastrup (36),55.655,12.435,controlled,pot/greenhouse,,,9.86,measured,sandy loam,measured,high,high,41821965
+PRJNA1301106,wheat,China: Henan (18),34.75,113.62,controlled,pot/greenhouse,7.93,measured,7.03,measured,,,medium,medium,42021130
+PRJNA1169405,wheat,Switzerland (49),46.703,6.7498,controlled,pot/greenhouse,6.6,SoilGrids 0-5cm,71.3,SoilGrids 0-5cm,loam,SoilGrids 0-5cm,high,high,40140705
+PRJNA548437,wheat,"Czech Republic: soil coming from the vicinity of the mining/smelting district, Pribram (40)",49.69,14.01,controlled,pot/greenhouse,5.17,measured,2.87,measured,,,medium,medium,31920998
+PRJNA661129,wheat,"China:Jiangsu, Yangzhou",32.39,119.42,field,field,6.12,measured,,,silty clay loam,measured,medium,high,33194446
+PRJNA1037063,wheat,Germany: Bernburg (31),51.82,11.7,field,field,7.2,SoilGrids 0-5cm,66.1,SoilGrids 0-5cm,silt loam,SoilGrids 0-5cm,high,high,38224956
+PRJNA1334676,wheat,Russia: Kazan (70),55.778,50.044,field,field,,,,,,,high,medium,
+PRJNA578725,wheat,USA (96),46.7298,-117.1817,controlled,pot/greenhouse,6.1,SoilGrids 0-5cm,59.9,SoilGrids 0-5cm,silt loam,SoilGrids 0-5cm,high,high,33836842
+PRJNA506457,wheat,Russia: Saint Petersburg (104),59.7311,30.4278,controlled,pot/greenhouse,,,,,,,high,high,

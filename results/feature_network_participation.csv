@@ -1,0 +1,5 @@
+﻿estimator,n_features,median_projects,min_projects,max_projects
+glasso_wi,141,16.0,10,28
+mb_adj,146,16.0,10,28
+sparcc,146,16.0,10,28
+spearman_clr,146,16.0,10,28

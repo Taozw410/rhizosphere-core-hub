@@ -1,0 +1,7 @@
+﻿comparison,rho
+all features: core score vs prevalence_all,0.5467759719825358
+all features: core score vs mean relative abundance,0.5197152494034247
+all features: prevalence_all vs mean relative abundance,0.823066865839192
+analyzed features: core score vs prevalence_all,0.676244387074499
+analyzed features: core score vs mean relative abundance,0.6278635897081236
+analyzed features: prevalence_all vs mean relative abundance,0.6277600342992644

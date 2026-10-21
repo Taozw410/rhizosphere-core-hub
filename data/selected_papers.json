@@ -1,0 +1,101 @@
+[
+  {
+    "project": "PRJNA607209",
+    "doi": "10.7717/peerj.10302",
+    "title": "Characterization and comparison of the bacterial communities of rhizosphere and bulk soils from cadmium-polluted wheat fields.",
+    "journal": "",
+    "year": "2020",
+    "pmid": "33194446",
+    "pmcid": "PMC7648459",
+    "is_open_access": "Y",
+    "abstract": "Cadmium pollution is becoming a serious problem due to its nondegradability and substantial negative influence on the normal growth of crops, thereby harming human health through the food chain. Rhizospheric bacteria play important roles in crop tolerance. However, there is little experimental evidence which demonstrates how various cadmium concentrations affect the bacterial community in wheat fields including rhizosphere microorganisms and nonrhizosphere (bulk) microorganisms. In this study, 16S rRNA amplicon sequencing technology was used to investigate bacterial communities in rhizosphere and bulk soils under different levels of pollution in terms of cadmium concentration. Both the richness and diversity of the rhizosphere microorganism community were higher under nonpolluted soil and very mild and mild cadmium-contaminated soils than compared with bulk soil, with a shift in community profile observed under severe cadmium pollution. Moreover, cadmium at various concentrations had greater influence on bacterial composition than for the nonpolluted site. In addition, redundancy analysis (RDA) and Spearman's analysis elucidated the impact of exchangeable Cd and total Cd on bacterial community abundance and composition. This study suggests that cadmium imposes a distinct effect on bacterial community, both in bulk and rhizosphere soils of wheat fields. This study increases our understanding of how bacterial communities in wheat fields shaped under different concentrations of cadmium."
+  },
+  {
+    "project": "PRJNA1261944",
+    "doi": "10.1016/j.jenvman.2019.109326",
+    "title": "Dynamics of the rice rhizosphere microbial community under continuous and intermittent flooding treatment.",
+    "journal": "",
+    "year": "2019",
+    "pmid": "31421482",
+    "pmcid": "",
+    "is_open_access": "N",
+    "abstract": "Flooding regime is an important agronomic strategy, and widely applied in heavy metal-contaminated soil for controlling heavy metal uptake through biochemical processes. However, the dynamics of the microbial community in the rhizosphere of rice under different flooding systems are not well understood. In the present study, we investigated the dynamics between the microbial community and heavy metal ions under continuous flooding (CF) and intermittent flooding (IF) conditions to decipher the relationship between microbial community and environmental factors. The results showed that, for the complex Cd, Pb, and Zn contaminated soil under CF treatment did not significantly suppress Cd uptake, but promoted Pb and Ni accumulation into the rice root. Soil pH and bio-available phosphate content appeared to be the key factors impacting heavy metal mobility. When observing the microbial community in the rhizosphere, long term flooding resulted in an abundance of Anaeromyxobactersp., Geobacter and Desulfovibrio, and the abundance of these taxa displayed a significant relationship to Pb and Zn content of rice roots. From the study, we observed that the flooding regime could have a significant impact on concentrations of Cd, Pb and Ni in rice roots, and the different richness of SRB and FeRB may contribute to uptake of these heavy metals. In future work, the impact of Fe cycling on heavy metal bioavailability in the plant rhizosphere should be investigated further."
+  },
+  {
+    "project": "PRJNA1189047",
+    "doi": "10.1093/ismeco/ycag028",
+    "title": "Synthetic bacterial community colonizes wheat roots grown in soil and mimics the assembly pattern of a field community in a cultivar dependent manner.",
+    "journal": "",
+    "year": "2026",
+    "pmid": "41821965",
+    "pmcid": "PMC12978650",
+    "is_open_access": "Y",
+    "abstract": "The root microbiome is important for plant development. The impact of the root microbiome is the result of multiple complex interactions among microorganisms, the plant and the environment. This complexity can be reduced by designing synthetic bacterial communities (SynComs) consisting of bacteria isolated from the roots, making it possible to study these interactions. However, the translational power from SynCom experiments to explain field observations is still very low, which demonstrates the need for development of SynComs that colonize plants comparable to what is observed in the field. Hence, we developed a SynCom consisting of 13 different strains from 13 genera with varying phenotypes originating from the roots of winter wheat (<i>Triticum aestivum</i> cv. Sheriff). The SynCom was inoculated into gamma-irradiated soil prior to sowing and community assembly was determined over 4 weeks using 16S rRNA amplicon sequencing. Winter wheat plants inoculated with the developed SynCom grew comparably to plants inoculated with a natural community (NatCom) obtained from a soil solution over the 4-week period. Furthermore, the temporal dynamics of the majority of the SynCom strains mimicked the development in relative abundance of their respective genera in field grown winter wheat of the same cultivar. However, this could not be translated to a different cultivar (Heerup). Our results demonstrate how SynComs inoculated into gamma-irradiated soil can provide a promising framework to study root microbiome assembly and relate the findings to field observations. At the same time, it highlights the plant-genotype specific impact on community assembly."
+  },
+  {
+    "project": "PRJNA874674",
+    "doi": "10.1007/s11104-024-06968-1",
+    "title": "",
+    "journal": "",
+    "year": "",
+    "pmid": "",
+    "pmcid": "",
+    "is_open_access": "",
+    "abstract": ""
+  },
+  {
+    "project": "PRJNA1146338",
+    "doi": "10.1016/j.scitotenv.2025.178413",
+    "title": "Recruitment of specific rhizosphere microorganisms in saline-alkali tolerant rice improves adaptation to saline-alkali stress.",
+    "journal": "",
+    "year": "2025",
+    "pmid": "39824093",
+    "pmcid": "",
+    "is_open_access": "N",
+    "abstract": "Increasing annual soil salinization poses a major threat to global ecological security. Soil microorganisms play an important role in improving plant adaptability to stress tolerance, however, the mechanism of saline-alkali tolerance to plants associated with rhizosphere microbiome is unclear. We investigated the composition and structure of the rhizospheric bacteria and fungi communities of the saline-alkali tolerant (Oryza sativa var. Changbai-9) and sensitive (Oryza sativa var. Kitaake) rice grown in saline-alkali and non-saline-alkali soils. The results demonstrated that the saline-alkali tolerant rice enriched the rhizosphere bacteria taxa, including Hydrogenophaga, Pseudomonas, and Aeromonas, and fungi taxa, such as Chaetomium, Cladosporium and Tausonia, which may facilitate rice growth and enhance rice saline-alkali tolerance. Saline-alkali tolerant rice reduced the Na<sup>+</sup>/K<sup>+</sup> ratio and improved rice yield by enhancing the stability of co-occurrence network associated with recruiting bacterial and fungal keystone species. The rhizosphere bacteria of the saline-alkali tolerant rice exhibited a markedly elevated expression of functions related to the saline-alkali tolerance, including the ABC transporter and the two-component system, compared to sensitive rice under saline-alkali stress. Overall, the saline-alkali tolerant rice responds to saline-alkali stress by recruiting keystone rhizosphere microorganisms to enhance rice saline-alkali tolerance. This study provides a theoretical basis for using specific microorganisms to improve plant tolerance in saline-alkali soils."
+  },
+  {
+    "project": "PRJNA715843",
+    "doi": "10.1016/j.chemosphere.2021.133257",
+    "title": "Pseudomonas sp. TCd-1 significantly alters the rhizosphere bacterial community of rice in Cd contaminated paddy field.",
+    "journal": "",
+    "year": "2022",
+    "pmid": "34906525",
+    "pmcid": "",
+    "is_open_access": "N",
+    "abstract": "Cadmium (Cd) pollution of paddy soils is one of the main concerns causing food security and environmental problems. Microbial bioremediation is an effective and eco-friendly measure that uses microbes to reduce Cd accumulation in crops. Additionally, rhizosphere bacterial communities also act essential roles in crop tolerance of heavy metals. However, the effects of inoculations with Cd resistant bacteria on crop rhizosphere bacterial communities under Cd exposure are largely unknown. In this study, we used high-throughput 16S rRNA gene sequencing technologies to explore the community structure and co-occurrence network of the rhizosphere bacterial communities associated with the rice crop under different Cd treatments and the application of Cd-tolerant strain Pseudomonas sp. TCd-1. We found that the strain TCd-1 both significantly reduced the rhizobacterial alpha diversity and changed the beta diversity. PERMANOVA and NMDS analysis showed that Cd stress and TCd-1 strain could act as strong environmental filters resulting in observable differentiation of rhizobacterial community composition among different groups. In addition, RDA results indicated that the rhizosphere pH, root Cd content, catalase (CAT), urease (URE), gibberellic acid (GA3) exert significant association with rhizosphere bacterial assembly. PICRUSt analysis revealed that the TCd-1 strain improved the metabolic capacity of rhizosphere bacteria under Cd stress. Furthermore, co-occurrence network topological features and keystone taxa also varied among different groups. This study could provide necessary insights into developing an efficient bioremediation and safe production of rice crops in Cd contaminated paddy fields with the application of Pseudomonas sp. TCd-1 strain, as well as advance our understanding of the principles of rhizosphere bacterial community assembly under Cd stress."
+  },
+  {
+    "project": "PRJNA1136486",
+    "doi": "10.1007/s42773-025-00434-6",
+    "title": "",
+    "journal": "",
+    "year": "",
+    "pmid": "",
+    "pmcid": "",
+    "is_open_access": "",
+    "abstract": ""
+  },
+  {
+    "project": "PRJNA1334676",
+    "doi": "10.1016/j.rhisph.2026.101349",
+    "title": "",
+    "journal": "",
+    "year": "",
+    "pmid": "",
+    "pmcid": "",
+    "is_open_access": "",
+    "abstract": ""
+  },
+  {
+    "project": "PRJNA506457",
+    "doi": "10.1038/s41597-025-04651-3",
+    "title": "Shotgun and Hi-C Sequencing Datasets for Binning Wheat Rhizosphere Microbiome.",
+    "journal": "",
+    "year": "2025",
+    "pmid": "40025082",
+    "pmcid": "PMC11873117",
+    "is_open_access": "Y",
+    "abstract": "Binning is a crucial process in metagenomics studies, where sequenced reads are combined to form longer contigs and assigned to individual genomes. Conventional methods, such as shotgun binning, rely on similarity measurements and abundance profiles across multiple samples. However, cost constraints for sequencing and limited sample collection capacity hinder their effectiveness. High-throughput chromosome conformation capture (Hi-C), a DNA proximity ligation technique, has been adapted to accurately bin metagenome-assembled genomes (MAGs) from a single sample, addressing challenges like chimeric MAGs. In this study, we generated over 190 Gb of metagenomic data from wheat rhizospheres grown in two highly calcareous soils of South Australian region and compared conventional and Hi-C binning methods. Two shotgun metagenomes and Hi-C libraries were generated, assembling 1089 shotgun MAGs across 39 bacterial and one archaeal taxon, including 94 Hi-C based bins. Binning performed using only short read sequences was prone to high contamination, while the addition of Hi-C binning improved MAG quality and identified mobile element-host-infection interaction. This dataset provides important tools for studying microbial communities in wheat rhizosphere soils."
+  }
+]

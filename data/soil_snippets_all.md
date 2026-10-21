@@ -1,0 +1,1425 @@
+
+## PRJNA662201 (maize) 2022 
+TITLE: Dynamic changes of rhizosphere soil bacterial community and nutrients in cadmium polluted soils with soybean-corn intercropping.
+DOI: 10.1186/s12866-022-02468-3  PMCID: PMC8845239
+- Although rhizosphere microorganisms are important in nutrient cycling processes, the differences in rhizosphere microbial communities between intercropped soybean and corn and their monoculture are poorly known.
+- Therefore, a field experiment was conducted in Cd-polluted soil to determine the effects of monocultures and soybean-corn intercropping systems on Cd concentrations in plants, on rhizosphere bacterial communities, soil nutrients and Cd availability.
+- Plants and soils were examined five times in the growing season, and Illumina sequencing of 16S rRNA genes was used to analyze the rhizosphere bacterial communities.
+- Results Intercropping did not alter Cd concentrations in corn and soybean, but changed soil available Cd (ACd) concentrations and caused different effects in the rhizosphere soils of the two crop species.
+- Proteobacteria, Chloroflexi, Acidobacteria, Actinobacteria and Firmicutes were the dominant phyla in the soybean and corn rhizospheres.
+- Soil organic matter (SOM) was the key factor affecting soybean rhizosphere bacterial communities, whereas available nutrients (N, P, K) were the key factors affecting those in corn rhizosphere.
+- During the cropping season, the concentration of soil available phosphorus (AP) in the intercropped soybean-corn was significantly higher than that in corresponding monocultures.
+- In addition, the soil available potassium (AK) concentration was higher in intercropped soybean than that in monocropped soybean.
+- Intercropped soybean-corn also affected the soil physicochemical properties and rhizosphere bacterial community structure.
+- 44 bmcmicr BMC Microbiology BMC Microbiol BMC PMC8845239 8845239 8845239 35168566 10.1186/s12866-022-02468-3 Dynamic changes of rhizosphere soil bacterial community and nutrients in cadmium polluted soils with soybean-corn intercropping Li Han 1 Luo Luyun 2 ✉ Tang Bin 1 Guo Huanle 1 ✉ Cao Zhongyang 1 Zeng Qiang 1 Chen Songlin 1 Chen Zhihui 1 ✉ 1 Crop Research Institute, Hunan Academy of Agricultural Sciences, Changsha, China 2 Yangtze Normal University, Chongqing, China ✉ Corresponding author.
+- Therefore, a field experiment was conducted in Cd-polluted soil to determine the effects of monocultures and soybean–corn intercropping systems on Cd concentrations in plants, on rhizosphere bacterial communities, soil nutrients and Cd availability.
+- During the cropping season, the concentration of soil available phosphorus (AP) in the intercropped soybean–corn was significantly higher than that in corresponding monocultures.
+- Intercropped soybean–corn also affected the soil physicochemical properties and rhizosphere bacterial community structure.
+- Keywords: Rhizosphere bacterial community, Monoculture, Intercropping, Soil available cadmium, Soil physicochemical properties, α diversity, Phylogenetic molecular ecological network, Illumina sequencing status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2021 Aug 23; Accepted 2022 Jan 31; Collection date 2022.
+- Background Long-term application of phosphate fertilizers, pesticides, sewage irrigation and municipal waste has led to cadmium (Cd) to becoming a major pollutant in agricultural soils [ 1 , 2 ].
+- Soil microorganisms have important roles in transforming soil organic matter and increasing soil nutrient availability and thus affect the growth, development, yield and quality of crops [ 7 ].
+- Therefore, it is urgent to understand the influencing factors of rhizosphere soil microorganisms in cadmium contaminated soil.
+- It can moderate negative effects of heavy metals on soil microorganisms by regulating soil physicochemical properties, soil microbial diversity and plant root exudates [ 15 , 16 ].
+- Maize–tomato intercropping has been shown to reduce pH levels and urease activity, increases acid phosphatase activity, and changes root microorganism population structure in Cd contaminated soils [ 19 ].
+- Although intercropping can affect soil bacterial community diversity and improve soil nutrient management [ 24 ], little is known about the interactions between plant heavy metal absorption by crops, soil properties, and soil bacterial communities in soybean–corn intercropping systems on metal(loid)-contaminated soils.
+- Therefore, the aim of this study was to investigate changes in soil properties and bacterial communities in Cd-contaminated soil under soybean–corn intercropping by sampling over time.
+- The objectives were to determine whether different planting patterns affected soil properties and bacterial communities, and more importantly, whether changes in soil properties and bacterial communities moderated the negative effects of Cd.
+- Results Concentrations of available cadmium in the soil and cadmium in plant tissues In the soybean monoculture, the available Cd (ACd) concentration in the rhizosphere soils decreased and then increased, with the lowest value occurring on day 40.
+- The concentration of ACd was significantly ( P &lt; 0.05) different between intercropped and monoculture soybean rhizosphere soils at 40, 60, 80, and 100 days (Fig.
+- The ACd concentration in the monocropped corn rhizosphere soil all decreased from day 20 and 60, then increased on day 60 and 80, and finally decreased from day 80 to 100, with the lowest value on day 40.
+- Effects of soybean and corn intercropping on soil physicochemical properties Soil properties were measured in samples collected 20, 40, 60, 80, and 100 days after sowing (Fig.
+- Physicochemical properties were compared between monocropped and intercropped corn and soybean at each sample point (Fig.
+- Rhizosphere soil pH decreased in monocropped soybean, but increased in corn (Fig.
+- In addition, rhizosphere soil pH in intercropped soybean and corn decreased first but then increased, with the lowest values occurring on day 60 (Fig.
+- During the soybean season, the concentrations of available phosphorus (AP) and available potassium (AK) were significantly higher in intercropped soybean soil than in the monocropped soybean soil (Fig.
+- The concentration of soil organic matter (SOM) of intercropping corn soil was lower in intercropped corn than in monocropped corn on day 20, although it was higher at other times (Fig.
+- 2 The soil physicochemical properties of soybean and corn intercropping soil.
+- SOM: soil organic matter, AP: available phosphorus, AN: available nitrogen, AK: available kalium Effects of soybean and corn intercropping on the α and β diversity of bacterial communities in the crop rhizosphere soil A total of 3,881,770 high-quality sequences were obtained from Illumina MiSeq sequencing of 80 rhizosphere soil samples.
+- The observed richness operational taxonomic unit (OTU) numbers and Shannon and inverse Simpson indices decreased first but then increased with time in monoculture and intercropped soybean rhizosphere soil.
+- In the monocropped and intercropped corn rhizosphere soils, there were no significant differences in richness and diversity at different times (Fig.
+- The Chao1 estimated richness of the monocropped and intercropped corn and soybean rhizosphere soil gradually increased through the five sampling time points (Fig.
+- In general, there was a little difference in bacterial community α diversity across rhizosphere soils of the same crop sampled at different times.
+- 3 The α( a ) and β( b , c ) diversity in crop rhizosphere soil.
+- a α diversity of monoculture and intercropping soybean/corn rhizosphere soil; b principal co-ordinates analysis (pCoA) analysis of the monoculture and intercropping soybean rhizosphere soil; c principal co-ordinates analysis (pCoA) analysis of the monoculture and intercropping corn rhizosphere soil.
+- 3 b, c) and PERMANOVA results (Tables S 1 and S 2 ) showed that the rhizosphere bacterial community structure of monocropped soybean was significantly different from day 20 to 80, whereas that of intercropped soybean was significantly different on day 20, 40, 60(80) and 100.
+- In the monocropped and intercropped corn, rhizosphere bacterial community structure was significantly different among the five stages ( P &lt; 0.05).
+- Rhizosphere bacterial community structures was significantly different in the monocropped corn and soybean among five stages and in intercropped soybean and corn on days 20(40), 60, 80 and 100.
+- In the monocropped and intercropped soybean, rhizosphere bacterial community structure was significantly different on days 20, 40 and 80.
+- In monoculture and intercropped corn, rhizosphere bacterial community structure was significantly different on day 40 and 60.
+- Molecular ecological networks of bacterial communities under different planting modes In our study, only a few microbes had many connections with others according to the phylogenetic molecular ecological network (pMENs) results (Figs.
+- The phyla Actinobacteria, Proteobacteria, Chloroflexi, Firmicutes, Acidobacteria and Bacteroidetes accounted for 88.02 and 96.38% of rhizosphere soil communities in soil samples (Fig.
+- The main phyla were displayed in Fig.
+- The relative abundance of Proteobacteria in intercropped soybean rhizosphere soil was significantly lower than that in the monocropped soybean rhizosphere soil at days 40 and 100, but was significantly higher on day 80.
+- The relative abundance of Proteobacteria in intercropped corn rhizosphere soil was significantly higher than that in the monocropped corn rhizosphere soil on days 40 and 100.
+- There were no significant differences in relative abundance of Actinobacteria, Chloroflexi and Acidoacteria between the intercropped and monocropped crop rhizosphere soils.
+- However, a significant difference in the main phyla was observed between soybean and corn rhizosphere soil.
+- The relative abundance of Bacteroidetes in intercropped corn rhizosphere soil was significantly higher at days 80 and 100, but the relative abundance of Firmicutes in the intercropped soybean rhizosphere soil was significantly lower on day 100.
+- Compared with that of the other phyla, the abundance of Firmicutes was also lower in the intercropped corn than in the corresponding monocropped corn on day 40.
+- 4 The main phyla intercropping and monoculture crop rhizosphere soil samples.
+- S-IS: monoculture and intercropping soybean, C-IC: monoculture and intercropping corn Analysis of correlations analysis between bacterial communities and environmental factors The Pearson correlation analysis results showed that only SOM was positively correlated with bacterial community structure in the rhizospheres of intercropped and monocropped soybean ( P &lt; 0.01).
+- However, there were no significant correlations between rhizosphere soil bacterial α diversity and physicochemical properties ( P &gt; 0.05) in the intercropped and monocropped corn (Table S 5 ).
+- The mantel test and canonical correspondence analysis (CCA) were performed to assess correlations between physicochemical properties and bacterial community composition (Table 2 and Fig.
+- The results showed that soil organic matter was significantly positively correlated with rhizosphere soil bacterial communities in the monocropped and intercropped soybean and that AP, AK and AN were significantly positively correlated with the rhizosphere soil bacterial communities in monocropped and intercropped corn ( P &lt; 0.05, Table 2 ).
+- According to the CCA-based variation partitioning analysis (VPA) results, 4.45, 4.61, 4.35 and 10.14% of the variation in the rhizosphere soil bacterial community in the monocropped and intercropped soybean systems could be respectively explained by the pH; SOM; ACd; and AP, AK, and AN (Fig.
+- In addition, 4.30, 3.12, 2.48 and 14.91% of the variation in the rhizosphere soil bacterial communities in the monocropped and intercropped corn systems could be respectively explained by the pH; SOM; ACd; and AP, AK, and AN (Fig.
+- Table 2 The mantel analysis based on Bray_curtis distance under different cultivation modes.
+- SOM: soil organic matter, AP: available phosphorus, AN: available nitrogen, AK: available kalium.
+- S_IS: monoculture and intercropping soybean, C_IC: monoculture and intercropping corn Factors S_IS C_IC r p r p pH 0.0467 0.287 0.138 0.072 SOM 0.1405 * 0.0374 0.339 AP 0.0813 0.134 0.2838 * AN 0.0578 0.233 0.2276 ** AK 0.1098 0.107 0.3041 ** ACd 0.0827 * −0.0378 0.607 Fig.
+- 5 The CCA ( a , b ) and CCA-based VPA ( c , d ) between intercropping and monoculture crop rhizosphere soil samples.
+- These results may be due to the plant species used, change in plant rhizosphere environments due to intercropping and effects on plant absorption of heavy metals [ 26 , 27 ].
+- Alternatively, this phenomenon may have resulted from greater nitrogen fixation, which can acidify the rhizosphere soil of legumes and activate the organophosphorus in the soil, compared to that from the monoculture [ 31 ].
+- Slight acidification in the rhizosphere was observed with the growth of soybean, which is consistent with results typically observed in common bean [ 35 ].
+- Changes in rhizosphere soil pH depend on cation-anion balance, which is greatly affected by nitrogen nutrition [ 36 ].
+- In this experiment, the rhizosphere pH in IS and S treatment was different.
+- The rhizosphere pH in IS was significantly lower than that in the monoculture on day 60.
+- By contrast, rhizosphere pH in IS was significantly higher than that in the monocropped on day 100.
+- In the rhizosphere of corn, alkalization was observed in the monocropped or intercropped with corn intercropping systems, which is in line with the previous results [ 24 , 29 ].
+- The rhizosphere pH of the IC was significantly lower than that in the monocropped on day 60.
+- Rhizosphere soil pH in IC and IS was higher than that in corresponding monocultures at 100d.
+- The pH of all the samples from the soybean soil all decreased, while that of the corn soil increased, but no significant acidification was observed in rhizosphere soil.
+- The rhizosphere soil ACd increased first and then decreased in IS, whereas the pattern was the opposite in the corresponding monoculture.
+- The changes in corn rhizosphere soil ACd were opposite to those in soybean.
+- The dominant phyla in soybean and corn rhizosphere soil were Proteobacteria, Chloroflexi, Acidobacteria, Actinobacteria and Firmicutes , which is similar to results reported in previous studies [ 24 ].
+- The main phyla were similar in rhizosphere of the same crop in monoculture and intercropping systems, but there were slight differences at all growth stages.
+- The significant differences in the main phyla were observed between soybean and corn rhizosphere soil, likely because of the crop species genotype [ 43 , 44 ].
+
+## PRJNA771712 (maize) 2022 
+TITLE: Association analyses of host genetics, root-colonizing microbes, and plant phenotypes under different nitrogen conditions in maize.
+DOI: 10.7554/elife.75790  PMCID: PMC9470161
+- The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency.
+- Here, we quantify the rhizosphere microbial communities associated with a replicated diversity panel of 230 maize ( Zea mays L .) genotypes grown in agronomically relevant conditions under high N (+N) and low N (-N) treatments.
+- We analyze the maize rhizobiome in terms of 150 abundant and consistently reproducible microbial groups and we show that the abundance of many root-associated microbes is explainable by natural genetic variation in the host plant, with a greater proportion of microbial variance attributable to plant genetic variation in -N conditions.
+- Population genetic approaches identify signatures of purifying selection in the maize genome associated with the abundance of several groups of microbes in the maize rhizobiome.
+- Genome-wide association study was conducted using the abundance of microbial groups as rhizobiome traits, and n=622 plant loci were identified that are linked to the abundance of n=104 microbial groups in the maize rhizosphere.
+- In 62/104 cases, which is more than expected by chance, the abundance of these same microbial groups was correlated with variation in plant vigor indicators derived from high throughput phenotyping of the same field experiment.
+- We provide comprehensive datasets about the three-way interaction of host genetics, microbe abundance, and plant performance under two N treatments to facilitate targeted experiments toward harnessing the full potential of root-associated microbial symbionts in maize production.
+- Abstract The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency.
+- Introduction Symbiotic relationships between plant hosts and root-associated microbes have been shaped through natural selection over millions of years of coevolution ( Limborg and Heeb, 2018 ), and have been a driver of crop performance and yield in agricultural production since the beginning of plant domestication ( Yadav et al., 2018 ).
+- Microbial actors in the rhizosphere have been shown to promote plant growth ( Saleem et al., 2019 ), improve nutrient use efficiency ( Gomes et al., 2018 ; Zhu et al., 2016 ), and reduce abiotic stress response ( Hussain et al., 2018 ).
+- Promising results have been observed in controlled environments ( Van Gerrewey et al., 2020 ; Xi et al., 2020 ; Yu et al., 2021 ), but it remains a challenge to achieve similar outcomes in crops under agriculturally relevant field conditions ( Eida et al., 2017 ; Kaur et al., 2020 ; Sessitsch et al., 2019 ), as many microbial inoculants struggle to compete with naturally occurring microbes in the rhizosphere and rarely survive for extended periods of time in the field ( Piromyou et al., 2011 ).
+- Few studies to date have addressed the relationship between plant genetics and rhizobiomes in field settings, mainly because large-scale rhizosphere sampling (as opposed to leaf microbiome sampling) and DNA sequence analysis of microbial communities in diverse plant hosts is time-consuming, expensive, and poses significant logistical and technical challenges.
+- It has been shown that plant genetics can explain variation in both root architecture ( Bray and Topp, 2018 ) and exudation ( Mönchgesang et al., 2016 ).
+- If these factors in turn shape microbial communities ( Sasse et al., 2018 ), variation in the root-associated microbial groups (hereafter referred to as rhizobiome traits) may also result from genetic factors.
+- However, it remains unclear to what extent these heritable microbes are affected by the plant host and contribute to variation in the crop phenotype.
+- To explore this idea, previous efforts have been directed towards identifying plant genetic loci that are associated with rhizobiome traits.
+- Initial studies have shown that rhizosphere microbial communities differ between distinct genotypes of the same host species, which has been shown in a study on 27 maize genotypes ( Peiffer et al., 2013 ; Walters et al., 2018 ) and more recently, in a diversity panel of 200 sorghum lines ( Deng et al., 2021 ).
+- Genome-wide association study (GWAS) has successfully revealed associations between plant genes and rhizobiome traits at high-level measures of rhizosphere community dissimilarity (i.e.
+- In rhizospheres, however, only a subset of the observed changes can be attributed to direct effects of nitrogen (N) fertilization, while particular microbial groups may be subject to indirect effects induced by the plant host in response to N availability or deficiency ( Meier et al., 2021 ).
+- This population has previously been used to determine the heritability of leaf microbiome traits and to perform genome-wide association studies (GWAS) on a number of different phenotypes ( Wallace et al., 2018 ).
+- For 150 microbial groups present in the rhizosphere (referred to as ‘rhizobiome traits’), which were abundant and consistently reproducible, we quantify the degree to which variation is subject to plant genetic control, and test for evidence of selection under either or both N conditions.
+- Using a set of 20 million high-density single-nucleotide polymorphisms (SNPs), we perform GWAS for each rhizobiome trait identifying genomic loci that are associated with one or more rhizobiome traits.
+- Through comparison with gene expression data generated for the same population, we determine whether genes near microbe-associated plant loci are preferentially expressed in root tissue.
+- Lastly, we evaluate whether the abundance of each microbial group in the rhizosphere is correlated with plant performance traits measured in the field, and whether microbe abundance and plant performance depend on the allele variant at selected microbe-associated plant loci.
+- Results Characterization of the rhizobiome for diverse maize genotypes under two different N conditions 3,313 rhizosphere samples from 230 replicated genotypes of the maize diversity panel ( Flint-Garcia et al., 2005 ) were collected from field experiments conducted under both +N and -N conditions (Materials and methods).
+- At the time of sampling, visible phenotypic differences were observable between +N and -N plots as measured through aerial imaging (details are reported in Rodene et al., 2022 using the same experimental field).
+- Diversity, phylogenetics, and heritability of rhizobiome traits.
+- ( B ) Phylogenetic tree of 150 taxonomic groups of rhizosphere microbiota (‘rhizobiome traits’) generated by clustering 3626 ASVs.
+- ( A ) Phylogenetic tree of 150 microbial groups.
+- A positive correlation is observed in both environments, indicating that more abundant microbes in the rhizosphere also tend to be more heritable.
+- An initial analysis looking at high-level rhizobiome traits (Principal Components and alpha diversity metrics derived from the ASV table) shows the same pattern of divergent microbial communities between N treatments, and in particular under the -N treatment there is evidence for the association of plant genomic loci and microbiome composition ( Figure 1—figure supplement 1 ).
+- To study changes in rhizobiome composition more accurately, the final 3626 ASVs were clustered into n=150 distinct microbial groups (‘rhizobiome traits’), spanning 19 major classes of rhizosphere microbiota ( Figure 1B , Supplementary files 2 and 3 ) using a method previously described ( Meier et al., 2021 , Supplementary Methods ).
+- These include four groups of ASVs assigned to the order Burkholderiales (the genus Pseudoduganella , an unknown genus in the Comamonadaceae family, the family A21b , and Burkholderia oklahomensis ) and two groups in the Sphingomonadales order ( Sphingobium herbicidovorans 1 and an unknown genus in the Sphingomonadaceae family).
+- As heritabilities and responses to treatments can vary considerably within families, genera, and lower taxonomic ranks, this underscores the importance of adequate taxonomic resolution when analyzing rhizosphere microbial communities.
+- We further observed that more abundant microbes in the rhizosphere also tend to be more heritable.
+- Genes underlying microbe-associated plant loci are preferentially expressed in root tissue The observation that many rhizobiome traits are both under significant host genetic control and targets of selection suggests it may be possible to detect individual large effect loci controlling rhizobiome traits.
+- This analysis was done separately for the -N and +N conditions, as N deficiency induces dramatic changes in plant metabolism, including changes in root gene expression ( Singh et al., 2013 ) and root exudation ( Zhu et al., 2016 ), and because N applied to the field directly impacts soil and rhizosphere microbiomes ( Meier et al., 2021 ).
+- We focused on ‘hotspots’ along the genome where we find the highest cumulative density of significant associations between SNPs and any rhizobiome traits under either N treatment, because morphological (i.e.
+- root architecture) or physiological (root exudation) changes may simultaneously affect several rhizobiome traits.
+- This analysis revealed 622 genomic regions containing at least one significant GWAS signal, and we refer to these regions as microbe-associated plant loci (MAPLs) (Materials and methods).
+- Out of 150 microbial groups, 104 were associated with at least one of the 622 loci.
+- Of the 150 rhizobiome traits evaluated here, 35 were associated with at least one of the 119 MAPLs, with 21 rhizobiome traits associated with 69 MAPLs under the +N treatment and 17 rhizobiome traits with 50 MAPLs under the -N treatment.
+- Three rhizobiome traits ( f_Chitinophagaceae Unknown Genus , Sphingoaurantiacus , and f_Vicinamibacteraceae ) showed significant associations under both N treatments, albeit with different plant loci.
+- No loci were found that had associations with rhizobiome traits under both N treatments, which is expected as GWAS analyses were done separately for different N treatments and the microbial groups studied here were partly distinguished based on differential abundance in response to N treatments.
+- Microbe associated plant loci (MAPLs) contain genes expressed in roots.
+- ( A ) GWAS of 150 rhizobiome traits reveals microbe-associated plant loci across the maize genome.
+- Circles on top of peaks at each MAPL indicate the number of rhizobiome traits associated with each locus.
+- Each MAPL is annotated with the associated rhizobiome trait(s) that showed significant GWAS signals.
+- We hypothesized that many plant genes underlying MAPL hotspots may exert control over the rhizosphere microbiome via changes in root physiology, architecture, and exudate composition ( Vandenkoornhuyse et al., 2015 ) and may therefore be preferentially expressed in root tissue.
+- No strong physiological response to N deficiency was expected for 2-week-old seedlings and no significant differences were observed in the pattern of MAPL gene expression between the two N treatments.
+- Heritable and adaptively selected rhizobiota are associated with plant phenotypes We investigated the correlation of microbe abundance with 17 plant traits, including leaf physiology, leaf micronutrient traits, and traits extracted from aerial images (Materials and methods) to identify potential plant phenotypic consequences of variation in the abundance of specific rhizosphere microbes.
+- Several rhizobiome traits were significantly correlated (p&lt;0.01) with measures of plant performance, such as leaf area, leaf dry weight and fresh weight, and with several measures of leaf micronutrients such as nitrogen, sulfur, and phosphorus ( Figure 4—figure supplement 1 ).
+- In total, 62 microbial groups – more than expected by chance (permutation test, p&lt;0.001) – were significantly (Pearson correlation test, p&lt;0.01) associated with CC (marked in Figure 4 in green for positive correlation and in red for negative correlation).
+- 15 microbial groups were associated with CC under +N treatment, 18 under -N treatment, and 29 showed a significant association under both N treatments ( Figure 4A ).
+- Under both N treatments, we observe an association between heritability and the correlation with CC, which was statistically significant (Pearson correlation coefficient r =0.39, p=4 × 10 –6 ) for +N and even more significant ( r =0.49, p=1.7 × 10 –9 ) under the -N condition ( Figure 4B ).
+- 12, 2019; CHL: chlorophyll content, DW: dry weight, FW: fresh weight, LA: leaf area.
+- For the 62 listed rhizobiome traits, colored dots summarize various statistics that indicate association with the host plant genetics and performance.
+- 56/62 (90%) show strong GWAS signals in 174/467 (39%) of the MAPLs identified here, which contain 255/395 (65%) of possibly microbe-associated genes.
+- Four microbial groups, Sphingoaurantiacus , Bacillus fumarioli , f_Comamonadaceae Unknown Genus, and Burkholderia pseudomallei are of particular interest as they overlap in all performed assays, showing evidence of heritability and selection, a strong GWAS signal in associated plant genomic loci, and positive correlation with canopy coverage.
+- Overall, our data show a clear trend that the 62 microbial groups associated with plant performance also tend to be associated with host genetics, and the datasets provided here can be used to design more targeted experiments to confirm associations of rhizosphere microbial groups with plant genetics and performance on a case-by-case basis.
+- Allelic differences at microbe-associated plant loci predict microbe abundance We identified several strong GWAS signals that link plant genomic loci to rhizobiome traits ( Figure 3A ).
+- the genetic architecture) has a large magnitude of effect attached to the abundance of the associated microbial groups.
+- Next, we sought to determine whether a particular allele (either the major or the minor variant) in our maize population is associated with an increased or decreased abundance of the corresponding microbe.
+- A linkage disequilibrium block was observed between 23.90 and 23.96 MB on maize chromosome 10, spanning the set of significantly associated SNPs and three candidate genes Zm00001d023838, Zm00001d023839, and Zm00001d023840 ( Figure 5C ).
+- Next, we used the haplotype information at the target SNP to mark genotypes that carry the major allele or the minor allele, respectively, and the abundance of the f_Comamonadaceae genus was significantly higher in rhizosphere samples collected from maize genotypes carrying the major allele than in samples collected from maize genotypes carrying the minor allele ( Figure 5E ).
+- ( A ) Results of a genome wide association study conducted using values for the rhizobiome trait ( f_Comamonadaceae Unknown Genus ) observed for ~230 maize lines grown under nitrogen deficient conditions.
+- The example discussed here shows a three-way association of the abundance of a particular microbial group in the rhizosphere, a corresponding locus on the maize genome, and plant performance in the field.
+- The datasets provided alongside this publication contain several such associations and may serve as the basis for more targeted experiments to establish a direction of causation between microbe abundance and plant performance, and to shed light on the genetic mechanisms that shape symbiotic relationships between the plant host and associated rhizosphere microbes.
+- Discussion This study profiled the rhizosphere inhabiting microbiota of several hundred maize genotypes under agronomically relevant field conditions.
+- The phylogenetic tree in Figure 1B may deviate from the consensus microbial phylogeny since only the 350 bp ribosomal V4 region was used to establish the relationship between groups, and more accurate phylogenetic clustering should be considered in future studies with emphasis on the evolution of plant-microbe associations.
+- This may indicate that plant genetics have a stronger influence on rhizosphere colonizing microbes than on leaf colonizing microbes.
+- N insufficiency in maize induces dramatic changes in physiology ( Ciampitti et al., 2013 ), gene expression ( Chen et al., 2011 ; Singh et al., 2013 ), root architecture ( Gaudin et al., 2011 ), and root exudation ( Baudoin et al., 2003 ; Haase et al., 2007 ; Zhu et al., 2016 ).
+- Consistent with this, N fertilization or the lack thereof has substantial consequences on plant-microbe associations.
+- In this study, 12% of rhizobiome traits were only significantly heritable under the +N treatment, and 18% only under the -N condition, and GWAS revealed plant-microbe associations at different genomic loci depending on the N treatment.
+- Previous observations have also reported that rhizosphere microbial communities are highly sensitive to environmental conditions, in particular to N deficiency ( Meier et al., 2021 ; Zhu et al., 2016 ).
+- This finding emphasizes the need to optimize microbial communities not only for a specific host but also for specific levels of N fertilization.
+- Our results suggest that the capacity of maize plants to encourage or discourage colonization of the rhizosphere by specific microbiota has been a target of selection.
+- This method detects signatures of natural selection on SNPs associated with microbiome traits but is not directly indicative of selection acting on the particular microbes.
+- Indeed, we observed purifying selection acting on genetic variants associated with the abundance of nine rhizosphere traits, 7 in the +N and 7in the -N environment, respectively.
+- Several rhizosphere denizens whose abundance showed evidence of being a target of purifying selection in the host genome have been linked to plant growth promoting activities, most notably Pseudomonas ( Oteino et al., 2015 ; Preston, 2004 ) and Burkholderia ( Bernabeu et al., 2015 ; Kurepin et al., 2015 ).
+
+## PRJNA771711 (maize) 2022 
+TITLE: Association analyses of host genetics, root-colonizing microbes, and plant phenotypes under different nitrogen conditions in maize.
+DOI: 10.7554/elife.75790  PMCID: PMC9470161
+- The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency.
+- Here, we quantify the rhizosphere microbial communities associated with a replicated diversity panel of 230 maize ( Zea mays L .) genotypes grown in agronomically relevant conditions under high N (+N) and low N (-N) treatments.
+- We analyze the maize rhizobiome in terms of 150 abundant and consistently reproducible microbial groups and we show that the abundance of many root-associated microbes is explainable by natural genetic variation in the host plant, with a greater proportion of microbial variance attributable to plant genetic variation in -N conditions.
+- Population genetic approaches identify signatures of purifying selection in the maize genome associated with the abundance of several groups of microbes in the maize rhizobiome.
+- Genome-wide association study was conducted using the abundance of microbial groups as rhizobiome traits, and n=622 plant loci were identified that are linked to the abundance of n=104 microbial groups in the maize rhizosphere.
+- In 62/104 cases, which is more than expected by chance, the abundance of these same microbial groups was correlated with variation in plant vigor indicators derived from high throughput phenotyping of the same field experiment.
+- We provide comprehensive datasets about the three-way interaction of host genetics, microbe abundance, and plant performance under two N treatments to facilitate targeted experiments toward harnessing the full potential of root-associated microbial symbionts in maize production.
+- Abstract The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency.
+- Introduction Symbiotic relationships between plant hosts and root-associated microbes have been shaped through natural selection over millions of years of coevolution ( Limborg and Heeb, 2018 ), and have been a driver of crop performance and yield in agricultural production since the beginning of plant domestication ( Yadav et al., 2018 ).
+- Microbial actors in the rhizosphere have been shown to promote plant growth ( Saleem et al., 2019 ), improve nutrient use efficiency ( Gomes et al., 2018 ; Zhu et al., 2016 ), and reduce abiotic stress response ( Hussain et al., 2018 ).
+- Promising results have been observed in controlled environments ( Van Gerrewey et al., 2020 ; Xi et al., 2020 ; Yu et al., 2021 ), but it remains a challenge to achieve similar outcomes in crops under agriculturally relevant field conditions ( Eida et al., 2017 ; Kaur et al., 2020 ; Sessitsch et al., 2019 ), as many microbial inoculants struggle to compete with naturally occurring microbes in the rhizosphere and rarely survive for extended periods of time in the field ( Piromyou et al., 2011 ).
+- Few studies to date have addressed the relationship between plant genetics and rhizobiomes in field settings, mainly because large-scale rhizosphere sampling (as opposed to leaf microbiome sampling) and DNA sequence analysis of microbial communities in diverse plant hosts is time-consuming, expensive, and poses significant logistical and technical challenges.
+- It has been shown that plant genetics can explain variation in both root architecture ( Bray and Topp, 2018 ) and exudation ( Mönchgesang et al., 2016 ).
+- If these factors in turn shape microbial communities ( Sasse et al., 2018 ), variation in the root-associated microbial groups (hereafter referred to as rhizobiome traits) may also result from genetic factors.
+- However, it remains unclear to what extent these heritable microbes are affected by the plant host and contribute to variation in the crop phenotype.
+- To explore this idea, previous efforts have been directed towards identifying plant genetic loci that are associated with rhizobiome traits.
+- Initial studies have shown that rhizosphere microbial communities differ between distinct genotypes of the same host species, which has been shown in a study on 27 maize genotypes ( Peiffer et al., 2013 ; Walters et al., 2018 ) and more recently, in a diversity panel of 200 sorghum lines ( Deng et al., 2021 ).
+- Genome-wide association study (GWAS) has successfully revealed associations between plant genes and rhizobiome traits at high-level measures of rhizosphere community dissimilarity (i.e.
+- In rhizospheres, however, only a subset of the observed changes can be attributed to direct effects of nitrogen (N) fertilization, while particular microbial groups may be subject to indirect effects induced by the plant host in response to N availability or deficiency ( Meier et al., 2021 ).
+- This population has previously been used to determine the heritability of leaf microbiome traits and to perform genome-wide association studies (GWAS) on a number of different phenotypes ( Wallace et al., 2018 ).
+- For 150 microbial groups present in the rhizosphere (referred to as ‘rhizobiome traits’), which were abundant and consistently reproducible, we quantify the degree to which variation is subject to plant genetic control, and test for evidence of selection under either or both N conditions.
+- Using a set of 20 million high-density single-nucleotide polymorphisms (SNPs), we perform GWAS for each rhizobiome trait identifying genomic loci that are associated with one or more rhizobiome traits.
+- Through comparison with gene expression data generated for the same population, we determine whether genes near microbe-associated plant loci are preferentially expressed in root tissue.
+- Lastly, we evaluate whether the abundance of each microbial group in the rhizosphere is correlated with plant performance traits measured in the field, and whether microbe abundance and plant performance depend on the allele variant at selected microbe-associated plant loci.
+- Results Characterization of the rhizobiome for diverse maize genotypes under two different N conditions 3,313 rhizosphere samples from 230 replicated genotypes of the maize diversity panel ( Flint-Garcia et al., 2005 ) were collected from field experiments conducted under both +N and -N conditions (Materials and methods).
+- At the time of sampling, visible phenotypic differences were observable between +N and -N plots as measured through aerial imaging (details are reported in Rodene et al., 2022 using the same experimental field).
+- Diversity, phylogenetics, and heritability of rhizobiome traits.
+- ( B ) Phylogenetic tree of 150 taxonomic groups of rhizosphere microbiota (‘rhizobiome traits’) generated by clustering 3626 ASVs.
+- ( A ) Phylogenetic tree of 150 microbial groups.
+- A positive correlation is observed in both environments, indicating that more abundant microbes in the rhizosphere also tend to be more heritable.
+- An initial analysis looking at high-level rhizobiome traits (Principal Components and alpha diversity metrics derived from the ASV table) shows the same pattern of divergent microbial communities between N treatments, and in particular under the -N treatment there is evidence for the association of plant genomic loci and microbiome composition ( Figure 1—figure supplement 1 ).
+- To study changes in rhizobiome composition more accurately, the final 3626 ASVs were clustered into n=150 distinct microbial groups (‘rhizobiome traits’), spanning 19 major classes of rhizosphere microbiota ( Figure 1B , Supplementary files 2 and 3 ) using a method previously described ( Meier et al., 2021 , Supplementary Methods ).
+- These include four groups of ASVs assigned to the order Burkholderiales (the genus Pseudoduganella , an unknown genus in the Comamonadaceae family, the family A21b , and Burkholderia oklahomensis ) and two groups in the Sphingomonadales order ( Sphingobium herbicidovorans 1 and an unknown genus in the Sphingomonadaceae family).
+- As heritabilities and responses to treatments can vary considerably within families, genera, and lower taxonomic ranks, this underscores the importance of adequate taxonomic resolution when analyzing rhizosphere microbial communities.
+- We further observed that more abundant microbes in the rhizosphere also tend to be more heritable.
+- Genes underlying microbe-associated plant loci are preferentially expressed in root tissue The observation that many rhizobiome traits are both under significant host genetic control and targets of selection suggests it may be possible to detect individual large effect loci controlling rhizobiome traits.
+- This analysis was done separately for the -N and +N conditions, as N deficiency induces dramatic changes in plant metabolism, including changes in root gene expression ( Singh et al., 2013 ) and root exudation ( Zhu et al., 2016 ), and because N applied to the field directly impacts soil and rhizosphere microbiomes ( Meier et al., 2021 ).
+- We focused on ‘hotspots’ along the genome where we find the highest cumulative density of significant associations between SNPs and any rhizobiome traits under either N treatment, because morphological (i.e.
+- root architecture) or physiological (root exudation) changes may simultaneously affect several rhizobiome traits.
+- This analysis revealed 622 genomic regions containing at least one significant GWAS signal, and we refer to these regions as microbe-associated plant loci (MAPLs) (Materials and methods).
+- Out of 150 microbial groups, 104 were associated with at least one of the 622 loci.
+- Of the 150 rhizobiome traits evaluated here, 35 were associated with at least one of the 119 MAPLs, with 21 rhizobiome traits associated with 69 MAPLs under the +N treatment and 17 rhizobiome traits with 50 MAPLs under the -N treatment.
+- Three rhizobiome traits ( f_Chitinophagaceae Unknown Genus , Sphingoaurantiacus , and f_Vicinamibacteraceae ) showed significant associations under both N treatments, albeit with different plant loci.
+- No loci were found that had associations with rhizobiome traits under both N treatments, which is expected as GWAS analyses were done separately for different N treatments and the microbial groups studied here were partly distinguished based on differential abundance in response to N treatments.
+- Microbe associated plant loci (MAPLs) contain genes expressed in roots.
+- ( A ) GWAS of 150 rhizobiome traits reveals microbe-associated plant loci across the maize genome.
+- Circles on top of peaks at each MAPL indicate the number of rhizobiome traits associated with each locus.
+- Each MAPL is annotated with the associated rhizobiome trait(s) that showed significant GWAS signals.
+- We hypothesized that many plant genes underlying MAPL hotspots may exert control over the rhizosphere microbiome via changes in root physiology, architecture, and exudate composition ( Vandenkoornhuyse et al., 2015 ) and may therefore be preferentially expressed in root tissue.
+- No strong physiological response to N deficiency was expected for 2-week-old seedlings and no significant differences were observed in the pattern of MAPL gene expression between the two N treatments.
+- Heritable and adaptively selected rhizobiota are associated with plant phenotypes We investigated the correlation of microbe abundance with 17 plant traits, including leaf physiology, leaf micronutrient traits, and traits extracted from aerial images (Materials and methods) to identify potential plant phenotypic consequences of variation in the abundance of specific rhizosphere microbes.
+- Several rhizobiome traits were significantly correlated (p&lt;0.01) with measures of plant performance, such as leaf area, leaf dry weight and fresh weight, and with several measures of leaf micronutrients such as nitrogen, sulfur, and phosphorus ( Figure 4—figure supplement 1 ).
+- In total, 62 microbial groups – more than expected by chance (permutation test, p&lt;0.001) – were significantly (Pearson correlation test, p&lt;0.01) associated with CC (marked in Figure 4 in green for positive correlation and in red for negative correlation).
+- 15 microbial groups were associated with CC under +N treatment, 18 under -N treatment, and 29 showed a significant association under both N treatments ( Figure 4A ).
+- Under both N treatments, we observe an association between heritability and the correlation with CC, which was statistically significant (Pearson correlation coefficient r =0.39, p=4 × 10 –6 ) for +N and even more significant ( r =0.49, p=1.7 × 10 –9 ) under the -N condition ( Figure 4B ).
+- 12, 2019; CHL: chlorophyll content, DW: dry weight, FW: fresh weight, LA: leaf area.
+- For the 62 listed rhizobiome traits, colored dots summarize various statistics that indicate association with the host plant genetics and performance.
+- 56/62 (90%) show strong GWAS signals in 174/467 (39%) of the MAPLs identified here, which contain 255/395 (65%) of possibly microbe-associated genes.
+- Four microbial groups, Sphingoaurantiacus , Bacillus fumarioli , f_Comamonadaceae Unknown Genus, and Burkholderia pseudomallei are of particular interest as they overlap in all performed assays, showing evidence of heritability and selection, a strong GWAS signal in associated plant genomic loci, and positive correlation with canopy coverage.
+- Overall, our data show a clear trend that the 62 microbial groups associated with plant performance also tend to be associated with host genetics, and the datasets provided here can be used to design more targeted experiments to confirm associations of rhizosphere microbial groups with plant genetics and performance on a case-by-case basis.
+- Allelic differences at microbe-associated plant loci predict microbe abundance We identified several strong GWAS signals that link plant genomic loci to rhizobiome traits ( Figure 3A ).
+- the genetic architecture) has a large magnitude of effect attached to the abundance of the associated microbial groups.
+- Next, we sought to determine whether a particular allele (either the major or the minor variant) in our maize population is associated with an increased or decreased abundance of the corresponding microbe.
+- A linkage disequilibrium block was observed between 23.90 and 23.96 MB on maize chromosome 10, spanning the set of significantly associated SNPs and three candidate genes Zm00001d023838, Zm00001d023839, and Zm00001d023840 ( Figure 5C ).
+- Next, we used the haplotype information at the target SNP to mark genotypes that carry the major allele or the minor allele, respectively, and the abundance of the f_Comamonadaceae genus was significantly higher in rhizosphere samples collected from maize genotypes carrying the major allele than in samples collected from maize genotypes carrying the minor allele ( Figure 5E ).
+- ( A ) Results of a genome wide association study conducted using values for the rhizobiome trait ( f_Comamonadaceae Unknown Genus ) observed for ~230 maize lines grown under nitrogen deficient conditions.
+- The example discussed here shows a three-way association of the abundance of a particular microbial group in the rhizosphere, a corresponding locus on the maize genome, and plant performance in the field.
+- The datasets provided alongside this publication contain several such associations and may serve as the basis for more targeted experiments to establish a direction of causation between microbe abundance and plant performance, and to shed light on the genetic mechanisms that shape symbiotic relationships between the plant host and associated rhizosphere microbes.
+- Discussion This study profiled the rhizosphere inhabiting microbiota of several hundred maize genotypes under agronomically relevant field conditions.
+- The phylogenetic tree in Figure 1B may deviate from the consensus microbial phylogeny since only the 350 bp ribosomal V4 region was used to establish the relationship between groups, and more accurate phylogenetic clustering should be considered in future studies with emphasis on the evolution of plant-microbe associations.
+- This may indicate that plant genetics have a stronger influence on rhizosphere colonizing microbes than on leaf colonizing microbes.
+- N insufficiency in maize induces dramatic changes in physiology ( Ciampitti et al., 2013 ), gene expression ( Chen et al., 2011 ; Singh et al., 2013 ), root architecture ( Gaudin et al., 2011 ), and root exudation ( Baudoin et al., 2003 ; Haase et al., 2007 ; Zhu et al., 2016 ).
+- Consistent with this, N fertilization or the lack thereof has substantial consequences on plant-microbe associations.
+- In this study, 12% of rhizobiome traits were only significantly heritable under the +N treatment, and 18% only under the -N condition, and GWAS revealed plant-microbe associations at different genomic loci depending on the N treatment.
+- Previous observations have also reported that rhizosphere microbial communities are highly sensitive to environmental conditions, in particular to N deficiency ( Meier et al., 2021 ; Zhu et al., 2016 ).
+- This finding emphasizes the need to optimize microbial communities not only for a specific host but also for specific levels of N fertilization.
+- Our results suggest that the capacity of maize plants to encourage or discourage colonization of the rhizosphere by specific microbiota has been a target of selection.
+- This method detects signatures of natural selection on SNPs associated with microbiome traits but is not directly indicative of selection acting on the particular microbes.
+- Indeed, we observed purifying selection acting on genetic variants associated with the abundance of nine rhizosphere traits, 7 in the +N and 7in the -N environment, respectively.
+- Several rhizosphere denizens whose abundance showed evidence of being a target of purifying selection in the host genome have been linked to plant growth promoting activities, most notably Pseudomonas ( Oteino et al., 2015 ; Preston, 2004 ) and Burkholderia ( Bernabeu et al., 2015 ; Kurepin et al., 2015 ).
+
+## PRJEB21590 (maize) 2018 
+TITLE: Large-scale replicated field study of maize rhizosphere identifies heritable microbes.
+DOI: 10.1073/pnas.1800918115  PMCID: PMC6048482
+- From a very large-scale longitudinal field study of 27 maize inbred lines planted in three fields, with partial replication 5 y later, we identify root-associated microbiota exhibiting reproducible associations with plant genotype.
+- Plant genetic effects were significant amid the large effects of plant age on the rhizosphere microbiome, regardless of the specific community of each field, and despite microbiome responses to climate events.
+- U.S.A 2 pnas 7505876 PNAS Proceedings of the National Academy of Sciences of the United States of America 0027-8424 1091-6490 National Academy of Sciences PMC6048482 PMC6048482.1 6048482 6048482 29941552 10.1073/pnas.1800918115 201800918 1 Biological Sciences Ecology Large-scale replicated field study of maize rhizosphere identifies heritable microbes Walters William A.
+- Significance In this very large-scale longitudinal field study of the maize rhizosphere microbiome, we identify heritable taxa.
+- These taxa display variance in their relative abundances that can be partially explained by genetic differences between the maize lines, above and beyond the strong influences of field, plant age, and weather on the diversity of the rhizosphere microbiome.
+- If these heritable taxa are associated with beneficial traits, they may serve as phenotypes in future breeding endeavors.
+- maize rhizosphere soil microbiome heritability field study National Science Foundation (NSF) 100000001 IOS-1343020 Jeffery L.
+- Furthermore, although small-scale studies can assess the effect of plant genotype on abstracted measures of the microbiome, such as within (alpha-diversity) and between (beta-diversity) samples, they lack the power to quantify the effect of plant genotype on abundances of specific taxa comprising the microbiome.
+- Heritable microbes of the rhizosphere (the region of soil surrounding, and chemically influenced by, plant roots) should exhibit, across a plant population, differential abundances significantly influenced by variation in plant genotype ( 13 , 14 ).
+- Maize possesses exceptional phenotypic diversity that is influenced by genotype, which has the potential to influence the rhizosphere microbiome.
+- For instance, maize lines with mutations affecting their carbon storage patterns have been shown to harbor distinct rhizosphere microbiomes; mutant lines with the sugary endosperm su1 gene have been associated with higher fungal and Gram-positive bacterial biomass compared with lines with the shrunken endosperm sh2 gene, and their overall communities differed ( 7 ).
+- Maize lines can also differ in their root structures, with effects on the rhizosphere microbiome ( 17 ).
+- Heritable microbiota of the maize rhizosphere remain to be identified.
+- The largest set of public maize germplasm used to dissect genetically complex traits (i.e., lines developed for nested association mapping, so-called NAM lines) ( 18 ) consists of ∼5,000 recombinant inbred lines.
+- Analysis of genotype–phenotype relationships using NAM lines has revealed the genetic architecture underlying a variety of complex quantitative traits, such as flowering time, height, stalk strength, and disease resistance ( 19 ).
+- In a previous study of the maize rhizosphere microbiome of NAM parent lines, we analyzed ∼500 samples derived at flowering time from 27 NAM parental lines planted in a randomized block design replicated in five fields ( 20 ).
+- This analysis was sufficient to show that plant genotype drove subtle differences in rhizosphere bacterial diversity.
+- Microbial diversity was assessed with Illumina sequencing of the V4 region of the 16S rRNA gene for all samples, resulting in an extremely large assessment of rhizosphere microbial community membership.
+- We report well-powered identification of heritable taxa of the maize rhizosphere, over and above the prior beta-diversity differences observed in ref.
+- Results and Discussion Maize Rhizosphere Core Microbiome.
+- The rhizosphere microbiome examined here includes bacteria and archaea inhabiting the combined “rhizosphere” and “rhizoplane” ( 21 ) of maize.
+- Across all samples, we detected 55 bacterial phyla, which represent a sizable fraction of the current ∼92 named phyla ( 22 ).
+- As expected, maize rhizosphere and bulk soil microbiome differed, but all phyla were detected in both sample types.
+- As microbes that are consistently present across samples likely provide critical ecological functions ( 23 ), we searched for a core microbiome, defined here using a stringent criterion: the set of operational taxonomic units (OTUs) common to all rhizosphere microbiome samples.
+- All seven were taxonomically assigned to the phylum Proteobacteria, including three Alphaproteobacteria ( Agrobacterium , Bradyrhizobiaceae, Devosia ), two Betaproteobacteria (both Comamonadaceae), and two Gammaproteobacteria ( Pseudomonas and Sinobacteraceae; SI Appendix , Dataset S1 ).
+- The core microbiome for OTUs shared across 95% of samples included 251 OTUs from a wider diversity of phyla.
+- However, the observation that seven OTUs were present in all maize rhizosphere samples, in five fields across three states, and across a 5-y timespan, implies that these taxa are highly persistent and ubiquitous in agricultural soil.
+- Plant Age and Field Are the Main Drivers of Rhizosphere Microbiome Diversity.
+- To identify factors that shape the differences between maize rhizosphere microbiomes (beta diversity), we applied the phylogenetically aware UniFrac metrics, which provide a measure of dissimilarity between any two microbiomes based on shared membership (unweighted UniFrac), and also take into account the abundances of the lineages (weighted UniFrac).
+- Principal coordinates analysis (PCoA) of unweighted UniFrac distances showed that regardless of field, rhizosphere microbiomes showed a strong patterning according to plant age ( Fig.
+- Environment and age strongly structure the rhizosphere microbial community.
+- PCoA of unweighted ( A and B ) and weighted ( C and D ) UniFrac distances for maize rhizosphere and bulk soil samples.
+- Additionally, we analyzed the data for clustering of samples by Adonis testing with unweighted and weighted UniFrac distances, which revealed that plant age is the strongest factor shaping these rhizosphere communities, followed by field, and then plant genetics [R 2 of 0.10363, 0.08684, and 0.00770 (unweighted UniFrac); 0.38644, 0.07716, and 0.00724 (weighted UniFrac), for age, field, and inbred maize line, respectively, P value &lt; 0.001 for all tests].
+- We used a distance matrix for the maize genotypes ( 24 ) to ask if the overall genetic dissimilarity of any two maize lines was predictive of the dissimilarity of their rhizosphere microbiomes.
+- This implies that the overall genetic differences between the maize lines mostly fail to predict the overall diversity differences in their rhizosphere microbiomes (i.e., the most genetically distant NAM lines of maize do not have the largest UniFrac distances between microbiomes).
+- Thus, any plant genetic effects on the diversity of the rhizosphere microbiome will likely manifest at the level of specific taxa.
+- Compared with other maize groups, the sweet-corn group had a strong tendency to enrich for taxa that have been associated with nitrogen fixing activities (e.g., Bradyrhizobiaceae, Burkholderia , Rhizobium , Sphingomonas , and Oxalobacteraceae).
+- Again, maize lines with characteristics likely impacting exudate profiles shaped the rhizosphere microbiome differentially.
+- For instance, members of the Chloracidobacteria and Pedosphaerales orders, and the Opitutaceae family, were enriched on the non-stiff-stalk Oh43 maize line, which has a defective invertase for sucrose uptake in the root system ( 27 ).
+- Microbiome richness (alpha diversity) varied between broad maize groups and between inbred lines.
+- Differences in richness replicated 5 y later; compared with other maize lines, the non-stiff-stalk Mo17 had higher alpha diversity, and the sweet-corn IL14H had lower diversity in both years ( SI Appendix , Dataset S3 ).
+- Mapping the heritable OTUs onto a common phylogeny revealed some clusters of related taxa ( Fig.
+- The heritable OTUs are diverse, including 26 Alphaproteobacteria, 9 Betaproteobacteria, 12 Actinobacteria, 6 Verrucomicrobia, and 8 Bacteroidetes.
+- Others belong to WS3, Beta- and Gammaproteobacteria, Planctomycetes, Firmicutes, Chloroflexi, Acidobacteria, Gemmatimonadetes, and interestingly, the Archaeal phylum Crenarchaeota (candidatus Nitrososphaera).
+- Although the Alpha, Beta, Delta, and Gammaproteobacteria were well represented among the heritable OTUs, the genus Pseudomonas was not (except one OTU, classified as Pseudomonas viridiflava ).
+- Phylogeny of heritable OTUs.
+- The tree shows the phylogenetic relationships of OTUs found in 80% of all rhizosphere samples.
+- Major phyla are color-coded in the outer circle, and the deepest named taxonomy is given for each OTU.
+- (Scale bar indicates inferred mutation rate per site.) The heritability of individual rhizosphere OTUs was lower than for most traditional agronomic traits (0.15–0.25, whereas the heritability of plant yield is around 0.3 and flowering time can be 0.9 or higher).
+- Since plant genotype selects on microbial phenotypes, heritable taxa likely encode functions that are phylogenetically restricted, with function manifested at the taxon level.
+- The age gradient allowed a weekly view of rhizosphere microbiome development over the growing season.
+- Of note, Pseudomonas has previously been shown to dominate the maize rhizosphere microbiome ( 29 – 31 ).
+- Bray–Curtis dissimilarity clustering revealed that the Pseudomonas community structure differed by field ( SI Appendix , Fig.
+- In 2015, Pseudomonas were slightly more abundant in rhizosphere compared with bulk soil samples (2.0% versus 0.3%; SI Appendix , Fig.
+- Intriguingly, when we correlated the relative abundances of all unique 100% identity Pseudomonas OTUs between the 2010 and 2015 datasets, we observed a strong relationship (R 2 of 0.91 for the 10 most abundant OTUs and R 2 of 0.94 for all data), even though the 2010 data included three geographically distinct fields and the 2015 data only one.
+- A subset of the rhizosphere microbiome is responsive to weather: their relative abundances were associated with climate variables.
+- We modeled the effects of weather, as recorded from the National Centers for Environmental Information, on the rhizosphere microbiome across the 2010 and 2015 season ( SI Appendix , Dataset S6 ).
+- For instance, Nocardioidaceae, Caulobacteraceae, and Sphingobacteriaceae responded positively (across more than 80% of OTUs) to temperature, whereas members of the Ellin515 and Opitutaceae, Solibacteraceae, and Oxalobacteraceae responded negatively.
+- For same-day precipitation, Sphingobacteriaceae and Cytophagaceae families responded positively 100% of the time, while the Verrucomicrobia Ellin517 and Ellin515, Hyphomicrobiaceae, Chthoniobacteraceae, and Chitinophagaceae responded negatively to precipitation at least 80% of the time.
+- Chitinophagaceae, Hyphomicrobiaceae, Sphingomonadaceae, Comamonadaceae, Gaiellaceae, Nocardioidaceae, Microbacteriaceae, and Opitutaceae responded positively to long-term precipitation for both 2- and 3-d sums.
+- The weather-responsive subset of the rhizosphere microbiome adds variability to the age-gradient trends and underscores the importance of multiple time measurements in field studies.
+- Of note, members of the family Hyphomicrobiaceae responded negatively to temperature in both years.
+- In addition, several taxa showed a positive response to precipitation in both years (2- and 3-d precipitation sums), including Saprospiraceae, Hyphomicrobiaceae, Verrucomicrobia, A4b (Anaerolineae), Ellin6075 (Chloracidobacteria), Sphingomonadaceae, and Chitinophagaceae.
+- Interestingly, while many of the heritable OTUs belonged to the same families, these also included taxa responsive to weather events (e.g., members of the Oxalobacteraceae, Nocardioidaceae, Sphingomonadaceae, and Chitinophagaceae).
+- This well-powered study revealed the heritable components of the maize rhizosphere under field conditions.
+- The present work was conducted in part to ascertain if the NAM population might exhibit enough variance in the rhizosphere microbiome to warrant an expanded study using the NAM RILs, aimed at mapping plant genes that drive aspects of the rhizosphere microbiome.
+- A next step is to discern the plant genes that associate with these taxa and to better characterize their functions.
+- It remains to be seen if immune-related phenotypes ( 33 ) are as important in shaping the maize rhizosphere microbiome.
+- The rhizosphere microbiome phenotypes could also be defined closer to the root surface (e.g., rhizoplane or endosphere), but then the impact of the plant on the soil may be lost.
+- Another possibility is to incorporate the rhizosphere microbiome as a factor in determining desirable traits in maize, such as yield or drought tolerance, and to assess how plant genotype interacts with the rhizosphere microbiome to shape host phenotype.
+- From the replicate field study, we obtained 45 rhizosphere samples, which we processed similarly to the 2010 set.
+- Beta diversity, Adonis testing, core microbiome, and raw alpha-diversity values were calculated with the QIIME ( 34 ) software package.
+- Differential abundance, alpha-diversity significance tests, microbial response to weather, and heritability results were generated using the lme4 ( 35 ) mixed-model package.
+- Supplementary Material Supplementary File Supplementary File Supplementary File Supplementary File Supplementary File Supplementary File Supplementary File We thank Sherry Flint-Garcia, Stephen Moose, Ayme Spor, and Lynn Marie Johnson for assistance.
+- Support was provided by the Howard Hughes Medical Institute and the Gordon and Betty Moore Foundation (J.L.D.), NSF Grants IOS-0820619 and IOS-1238014 (to J.P., J.G.W., and E.S.B.), the United States Department of Agriculture Agricultural Research Service (E.S.B.), the University of Georgia (J.G.W.), the David and Lucile Packard Foundation, and the Max Planck Society (R.E.L.
+- is a cofounder, shareholder, and member of the Scientific Advisory Board of AgBiome, a corporation with the goal to use plant-associated microbes to improve plant productivity.
+- Soil Biol Biochem 89 210 216 29 Ofek M Voronov-Goldman M Hadar Y Minz D 2014 Host signature effect on plant root-associated microbiomes revealed through analyses of resident vs.
+
+## PRJNA816337 (maize) 2022 
+TITLE: <i>Sphingomonas</i> sp. Hbc-6 alters physiological metabolism and recruits beneficial rhizosphere bacteria to improve plant growth and drought tolerance.
+DOI: 10.3389/fpls.2022.1002772  PMCID: PMC9650444
+- Sphingomonas is an important microbiota genus that is extensively distributed in the plant or rhizosphere.
+- In this study, we investigated the effects of PGPB Sphingomonas sp.
+- Hbc-6 also promoted seed germination, maintained stomatal morphology and increased chlorophyll content so as to enhance photosynthesis of plants.
+- Moreover, Hbc-6 reshaped the maize rhizosphere bacterial community, increased its richness and diversity, and made the rhizosphere bacterial community more complex to resist stress; Hbc-6 could also recruit more potentially rhizosphere beneficial bacteria which might promote plant growth together with Hbc-6 both under normal and drought stress.
+- Our findings lay a foundation for exploring the complex mechanisms of interactions between Sphingomonas and plants, and it is important that Sphingomonas sp.
+- Frontiers in Plant Science 1664-462X Frontiers Media SA PMC9650444 PMC9650444.1 9650444 9650444 36388485 10.3389/fpls.2022.1002772 1 Plant Science Original Research Sphingomonas sp.
+- plant growth-promoting bacteria Sphingomonas sp.
+- Generally, water scarcity leads to a series of physiological and metabolic changes in plants, such as limiting photosynthesis and increasing levels of superoxide radicals ( O 2 – or H 2 O 2 ) and malondialdehyde (MDA) which threaten plant health ( Ma et al., 2020 ; Yang et al., 2021 ) and lead to wilting, dwarfing, and reduction of biomass in plants ( Li et al., 2020 ; Yang et al., 2021 ).
+- Some PGPB regulate primary metabolites (amino acids, etc.) to promote plant growth ( Curzi et al., 2008 ; Hardoim et al., 2008 ; Aguiar et al., 2016 ), and improve plant stress resistance by regulating secondary metabolites, such as phenolic compounds, alkaloids, and terpenoids ( Planchamp et al., 2015 ; Xie et al., 2019 ; Cappellari et al., 2020 ; Kousar et al., 2020 ).
+- Moreover, the application of PGPB could affect the rhizosphere microbiome of plants ( Zuluaga et al., 2021 ); however, the PGPB-mediated interaction between plants and their rhizosphere microbiome is still unclear.
+- The rhizosphere microbiome is crucial for plant productivity due to its essential functions in improving plant nutrient acquisition, disease suppression, and stress tolerance ( Santos et al., 2021 ; Shao et al., 2021 ).
+- Nevertheless, our understanding of the interactions within the complex maize rhizosphere microbiome and how PGPB mediate these relationships under drought still remains unclear.
+- Most species of Sphingomonas possess the ability to degrade a variety of aromatic compounds and industrial pollutants ( Leys et al., 2004 ; Gong et al., 2016 ; Liu et al., 2017 ), thus contributing significantly to environmental remediation and industrial production.
+- Recent studies have found that some strains of Sphingomonas have the capacity to promote plant growth ( Sukweenadhi et al., 2015 ) and alleviate abiotic stresses ( Chen et al., 2014 ; Khan et al., 2014 ; Asaf et al., 2018 ; Luo et al., 2019 ).
+- However, the knowledge of the interaction between Sphingomonas and plants, metabolites, and the rhizosphere microbiome under drought stress is limited.
+- Sphingomonas sp.
+- Hbc-6, isolated from Nitraria tangutorum in the desert area of Minqin, Northwest China, is an endophytic bacterium with plant growth-promoting properties and promoting the root development of Arabidopsis thaliana .
+- In this study, we investigated the effects of Hbc-6 on maize phenotype, biomass, physiological metabolism, the rhizosphere bacterial communities and the correlation between metabolome and microbiome under normal conditions and drought stress.
+- We found that Sphingomonas sp.
+- Hbc-6 could regulate physiological metabolism, recruit beneficial rhizosphere bacteria, promote plant growth, and ultimately increase plant biomass and drought tolerance.
+- Material and methods Cultivation of bacteria Sphingomonas sp.
+- The leaves from each treatment were observed every five days to determine their physiological indices.
+- The content of chlorophyll was physiologically detected by the method described by Wellburn (1994) , and the permeability of the plasma membrane was measured using a conductivity meter ( Yang et al., 2011 ).
+- The third leaf from the top of the maize plant was used for observing stomatal morphology according to the method described by Wu et al.
+- Bacterial DNA extraction and MiSeq sequencing The maize rhizosphere soil from normal conditions and medium drought treatment on the 26th day after inoculation were collected and used for high-throughput sequencing.
+- After extracting the DNA of each sample, it was subjected to 1% agarose gel electrophoresis.
+- The reaction products were detected using 2% agarose gel electrophoresis.
+- Statistical analysis Graphpad Prism 8.0 software (Graphpad software Inc., California, USA) was used for statistical analysis of experimental data (including biomass and physiological data), and two-way analysis of variance (ANOVA) and one-way analysis of variance was performed for significant difference analysis.
+- Results Hbc-6 improved seed germination, maintained leaf stomatal morphology and increased biomass of maize Different concentrations of PEG 6000 were applied to simulate drought gradient for exploring the effect of Hbc-6 on seed germination.
+- Here, we observed the stomatal morphology of maize leaves, wherein both ends of the stomatal subsidiary cells began to sharpen after drought treatment ( Figure 1A ), the more severe the drought, the more serious the sharpening of guard cells ( Figure S1A ).
+- However, after inoculation with Hbc-6, the stomatal morphology of leaves was restored, the sharpening degree was reduced, and the stomatal aperture was moderately increased ( Figures 1A, B ; S1 ).
+- Figure 1 Effects of Sphingomonas sp.
+- Hbc-6 inoculation on the stomatal morphology and above- and below-ground biomass of maize under four different treatments, on the 26th day after inoculation with Hbc-6.
+- D, drought as factor; H, Sphingomonas sp.
+- Hbc-6 improved the drought tolerance of maize by affecting the plant’s physiology and metabolism The results of physiological and biochemical examination of maize leaves showed that MDA content and conductivity increased under normal conditions and drought stress, but compared with the control, inoculation with Hbc-6 effectively reduced the MDA content and conductivity at each time point ( Figures 2A–D ).
+- After inoculation, the content of chlorophyll, soluble sugar, and the activities of three antioxidant enzymes of leaves increased at each time point under normal conditions and drought stress ( Figures 2E–K ).
+- Figure 2 Physiological and antioxidant system responses of maize to Sphingomonas sp.
+- Changes in (A, B) MDA content, (C, D) relative conductivity, (E, F) soluble sugar levels, and (G, H) chlorophyll content in maize during the following treatments: MC, WH, DMC, and MH.
+- Metabolites such as flavonoids, organic acids and derivatives, amino acids and derivatives, nucleotides and derivatives, vitamins and derivatives, lipids, alkaloids, phenylpropanoids, terpenes, polyphenols, phenolic amines, and quinones were the main differential metabolites both under two conditions ( Tables S2 , S3 ).
+- Figure 3 Response of maize metabolites to Sphingomonas sp.
+- Hbc-6 altered bacterial community structure of rhizosphere soil and recruited beneficial bacteria Bacterial communities in the rhizosphere soil were monitored to investigate the effect of the Hbc-6 on the maize microbiome structure under normal conditions and medium drought stress.
+- The OTUs of rhizosphere soil increased after inoculation with Hbc-6 compared with non-inoculated plants ( Figure 4C ).
+- In particular, the richness and diversity of bacterial communities was significantly lower in non-inoculated rhizosphere soil than in inoculated soil under normal conditions, whereas the richness of bacterial communities significantly increased after inoculation with Hbc-6 under drought stress ( Figures 4A, B ; S3A, B ).
+- Additionally, inoculation affected the relative abundance of dominant microflora in the rhizosphere soil.
+- The proportions of Actinobacteria and Acidobacteria in the two inoculated groups (WH and MH) were higher than those in the non-inoculated groups (MC and DMC), while the relative abundance of Proteobacteria in the WH and MH groups was lower than that in the non- inoculated groups at phylum level ( Figure 4D ).
+- Analysis of bacterial differential abundance showed that Streptomyces and Cellulomonas were significantly enriched in inoculated rhizosphere soil under normal conditions ( Figures 4E , S3C ), while Streptomyces , Sphingomona s, Burkholderia - Paraburkholderia , Saccharibacteria , Pseudomonas , Methylobacterium , Variovorax , Pedobacter , and Comamonas were enriched more under drought stress compared with DMC ( Figures 4E , 5 ).
+- Figure 4 Effects of Sphingomonas sp.
+- Hbc-6 on rhizosphere soil bacterial community diversity and composition.
+- (A) Shannon index, (B) Chao index, and (C) Venn diagram of OTU level of rhizosphere bacterial community under normal and medium drought conditions.
+- Relative abundance of rhizosphere soil bacterial community at (D) phylum level and (E) genus level.
+- Figure 5 Species difference abundance in rhizosphere soil of inoculated (with Hbc-6) and non-inoculated (control) plants under medium drought at the genus level.
+- Correlations between bacterial communities and metabolites We further performed Spearman correlation analysis to assess the impact of Hbc-6 on rhizosphere bacterial interactions with the maize plant metabolites.
+- The data showed a significant correlation between different metabolites of maize and some bacteria in the rhizosphere.
+- For example, resveratrol was significantly positively correlated with Actinocatenispora , Cytophaga , Dactylosporangium , and Geobacter ( p &lt; 0.05) in the inoculated group under normal conditions ( Figure 6A ), while resveratrol was significantly positively correlated with beneficial bacteria Pedobacter ( p &lt; 0.05), Pseudoclavibacter , and TM6- Dependentiae under drought stress ( Figure 6B ).
+- Glutathione was negatively correlated with Labiltrix , Chitinophagaceae , Sphingomonadaceae , and other bacteria ( p &lt; 0.05) under normal conditions, while glutathione was only significantly positively correlated with Cellulomonas ( p &lt; 0.05) under drought stress ( Figure 6 ).
+- Collectively, these results suggested that Hbc-6 mediated the interactions between rhizosphere microorganisms and maize metabolites.
+- Discussion It was confirmed that inoculation with PGPB regulated plant physiological metabolism and improved plant growth and development ( Marasco et al., 2013 ; Etesami and Maheshwari, 2018 ).
+- Our study demonstrated that the phenotype, physiology, metabolism, and rhizosphere microbial community of maize significantly changed after inoculation with Sphingomonas sp.
+- Physiological and metabolic response mechanism of maize to Hbc-6 Drought is a major threat to crop growth, leading to changes in plant physiological metabolism.
+- Here, Hbc-6 also promoted plant growth by increasing the activities of SOD, POD, CAT, chlorophyll, soluble sugar, and other beneficial substances under drought stress ( Figures 2 ; S2 ).
+- Resveratrol, as a natural plant polyphenol, plays an important antioxidant role with utility in scavenging free radicals, antagonizing pathogens and treating human diseases ( Hain et al., 1993 ; Aziz et al., 2003 ; Howitz et al., 2003 ; Kiskova et al., 2020 ).
+- Overall, the results of physiology and metabolism suggested that Hbc-6 could improve the adaptability of plants to drought by increasing levels of beneficial substances that promote plant growth and resist stress or by decreasing levels of harmful substances.
+- Hbc-6 increased bacterial diversity and recruited more beneficial bacteria in maize rhizosphere soil Much attention has been drawn to PGPB affecting plant root architecture and physiological metabolism.
+- However, the synergistic effects of PGPB and the rhizosphere microbiome on plants have been rarely studied.
+- Here, we studied the effects of different treatments on the bacterial community structure of the maize rhizosphere via high-throughput sequencing of 16S rRNA amplicons.
+- This finding suggested that Hbc-6 could make the bacterial community structure of the rhizosphere more complex and diverse, in order to help plants adapt to adversity and grow well.
+- Some recent researches attributed similar benefits to Sphingomonas , including plant growth promotion and improvement of resistance to abiotic stress ( Asaf et al., 2017 ; Luo et al., 2019 ; Wang et al., 2020 ).
+- After inoculation with Hbc-6 under drought stress, the abundance of Sphingomonas significantly increased compared with that in non-inoculated controls.
+- Contrary to previous study results ( Qiao et al., 2017 ), we found that Sphingomonas maintained high abundance even after prolonged inoculation ( Figure 4E , 5 ).
+- These results indicated that Hbc-6 might promote plant growth and improve drought tolerance by recruiting and enriching beneficial bacteria from the rhizosphere.
+- Hbc-6 mediated the interaction between plant metabolites and rhizosphere bacteria Recent studies have focused on the interaction between plant-related microorganisms and plant secondary metabolites ( Korenblum et al., 2020 ; Sun et al., 2021 ; Xia et al., 2021 ).
+- Some bacterial communities in the leaf layer of Cunninghamia lanceolata were closely related to some types of leaf metabolites, such as alkaloids, aldehydes, vitamins, azoles, and phenols, as reported by Sun et al.
+- Citraconic acid was reported to be an intermediate key product of TCA cycle ( Zhang et al., 2018 ), and metabolites of TCA cycle were proved to be able to recruit PGPB in the rhizosphere ( Rudrappa et al., 2008 ; Yuan et al., 2018 ).
+- These results revealed the Hbc-6-mediated interaction between plant metabolites and rhizosphere microorganisms.
+- Specifically, on the one hand, Hbc-6 promoted seed germination and root development, improved plant photosynthesis (maintenance of stomatal morphology and increase of chlorophyll content), improved antioxidant enzyme activity (SOD, CAT and POD), and increased beneficial osmotic substance content (proline, soluble sugar) under normal conditions and drought stress.
+- These differential metabolites may attract potentially beneficial rhizosphere bacteria, thus promoting plant growth.
+- On the other hand, Hbc-6 reshaped the rhizosphere bacterial community, increased the OTUs and richness and recruited more potentially beneficial bacteria.
+- Figure 7 Mechanism of Sphingomonas sp.
+- Conclusion In this study, Sphingomonas sp.
+- Hbc-6increased maize biomass, maintained stomatal morphology and regulated physiological metabolism both under normal conditions and drought stress.
+
+## PRJNA554261 (rice) 2019 
+TITLE: The effects of Rhodopseudomonas palustris PSB06 and CGA009 with different agricultural applications on rice growth and rhizosphere bacterial communities.
+DOI: 10.1186/s13568-019-0897-z  PMCID: PMC6823419
+- In recent years, the photosynthetic bacteria have been used widely in agriculture, but the effects of different agricultural applications on crop rhizosphere microorganism and crops are lack.
+- In this study, we provide new insights into the structure and composition of the rice root-associated microbiomes as well as the effect on crop of the Rhodopseudomonas palustris(R.
+- In the study, the dominant phyla were Proteobacteria (51.95-61.66%), Bacteroidetes (5.40-9.39%), Acidobacteria (4.50-10.52%), Actinobacteria (5.06-8.14%), Planctomycetes (2.90-4.48%), Chloroflexi (2.23-5.06%) and Firmicutes (2.38-7.30%), accounted for 87% bacterial sequences.
+- palustris CGA009 and PSB06 had significant effects on rice rhizosphere bacterial communities (p < 0.05).
+- Dissimilarity test and canonical correspondence analysis (CCA) results showed that the TN and pH were the key factors affecting rice rhizosphere bacterial community in the seedling stage.
+- This study will provide some guidance advices for the study of the microecological regulation of photosynthetic bacteria on crops.
+- 1591 ambex AMB Express AMB Express Springer PMC6823419 6823419 6823419 31673871 10.1186/s13568-019-0897-z The effects of Rhodopseudomonas palustris PSB06 and CGA009 with different agricultural applications on rice growth and rhizosphere bacterial communities Luo Luyun 1 2 Wang Pei 2 Zhai Zhongying 2 Su Pin 2 Tan Xinqiu 2 Zhang Deyong 2 Zhang Zhuo 2 ✉ Liu Yong 2 ✉ 1 College of Bioscience &amp; Biotechnology, Hunan Agricultural University, Changsha, China 2 Hunan Plant Protection Institute, Hunan Academy of Agricultural Science, Changsha, China ✉ Corresponding author.
+- Abstract In recent years, the photosynthetic bacteria have been used widely in agriculture, but the effects of different agricultural applications on crop rhizosphere microorganism and crops are lack.
+- In the study, the dominant phyla were Proteobacteria (51.95–61.66%), Bacteroidetes (5.40–9.39%), Acidobacteria (4.50–10.52%), Actinobacteria (5.06–8.14%), Planctomycetes (2.90–4.48%), Chloroflexi (2.23–5.06%) and Firmicutes (2.38–7.30%), accounted for 87% bacterial sequences.
+- palustris CGA009 and PSB06 had significant effects on rice rhizosphere bacterial communities (p &lt; 0.05).
+- Keywords: Photosynthetic bacteria, PSB06, CGA009, Rhizosphere microorganism, Rice status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2019 Aug 30; Accepted 2019 Oct 15; Collection date 2019.
+- 2013 ), suggesting that soil may be the main source of the phyllosphere microbial populations.
+- 2012 ; Philippot et al.
+- In general, plants drive the composition and structure of rhizosphere bacterial communities through root exudates (Bais et al.
+- In turn, rhizosphere microorganisms can promote the overall health of plant species by promoting crop growth and participating root surface defense protection (Berg et al.
+- The pathogenic bacteria associated with plant diseases often cause great economic losses to agricultural production.
+- The applications of BCAs on plant have primarily focused on the rhizosphere, which can be obtained by manipulating the rhizosphere microorganisms (Janvier et al.
+- Inoculation BCAs can change the composition of resident microbial communities in the rhizosphere, thereby affecting the soil community’s ecological and functional properties (You et al.
+- Therefore, the control of plant disease could be more direct and effective by applying BCAs on the rhizosphere.
+- palustris CGA009 (ATCC BAA-98), was obtained from the American Type Culture Collection (ACTT, USA), a different physiological subspecies of the R.
+- palustris CGA009 on rice growth and rhizosphere microorganisms.
+- In this experiment, the effects of root irrigation and seed soaking on rice growth and rhizosphere microorganisms were evaluated at seedling stage.
+- palustris PSB06 and CGA009 can change the rhizosphere bacterial community and affect the rice seedling growth with seed immersion and root irrigation.
+- palustris PSB06 on the indigenous rhizosphere bacterial community using 16S rRNA amplicon sequencing and growth of seedling rice with seed immersion and root irrigation.
+- palustris CGA009 on rhizosphere bacterial community using 16S rRNA amplicon sequencing and growth of seedling rice by carrying out in-depth studies on the soil micro-environment.
+- The seeds were soaked with different treatments for 3 h: Control (CK): sterile water; treatment A (BP): the photosynthetic bacteria agent R.
+- palustris PSB06 (CCTCC NO:M2012518); treatment B (BC): the photosynthetic bacteria agent R.
+- Root irrigation with PSB06 and CGA009 after 15 days when transplanting the rice seedling: treatment C(GP): root irrigation with the photosynthetic bacteria agent PSB06, treatment D(GC): root irrigation with the photosynthetic bacteria agent R.
+- The soil samples were divided into two parts, some soil samples were used to determine soil physicochemical properties, while the other soil samples were stored at − 80 °C for DNA extraction.
+- Physicochemical properties of rice seedling and soils The length of root and stalk were measured through a ruler.
+- The activities of superoxide dismutase (SOD) and peroxidase (POD) in rice seedling leaves were determined by the NBT photoreduction method (Min et al.
+- The pH of soil samples was detected in aqueous extract (soil: deionized water = 1:5) using a multiparameter water quality monitoring instrument.
+- The content of total nitrogen (TN) (modified kjeidahi method, HJ/T 707-2014), available kalium (AK) (flame atomic absorption spectrophptprnetry method, GB 9836-1998), available phosphorus (AP) (sodium hydrogen carbonate solution-Mo-Sb anti spectrophotometric method, HJ/T 704-2014), and organic matter (OM) (Method for determination of soil organic matter, GB9834-1988) were measured by Institute of Soil Science, Chinese Academy of Sciences (Nanjing, China).
+- The student t test was conducted to compare the growth properties, physicochemical properties, and alpha diversity indices between two groups using the software SPSS 21.0 (IBM Co., Armonk, NY, USA).
+- Correlation analysis between physicochemical properties and bacterial populations were also analyzed with the Spearman method using the software SPSS 21.0 (IBM Co., Armonk, NY, USA).
+- Results Growth properties and physicochemical properties of different treatment group The length of root and stalk were showed in the Fig.
+- Control (CK): sterile water; treatment BP: the photosynthetic bacteria agent PSB06; treatment BC: the photosynthetic bacteria agent CGA009; treatment GP: root irrigation with the photosynthetic bacteria agent PSB06; treatment GC: root irrigation with the photosynthetic bacteria agent CGA009 The physicochemical properties of the 30 samples are summarized in Fig.
+- Soil pH varied from 6.99 to 7.32.
+- The Soil pH in other four treatment groups was higher significantly than the CK group (Student t-test, p &lt; 0.001).
+- 2 Physicochemical properties of rice soils.
+- OM: organic matter, TN: total N, TP: total P, AK: available K, AP: available P.
+- Control (CK): sterile water; treatment BP: the photosynthetic bacteria agent PSB06; treatment BC: the photosynthetic bacteria agent CGA009; treatment GP: root irrigation with the photosynthetic bacteria agent PSB06; treatment GC: root irrigation with the photosynthetic bacteria agent CGA009 Response of bacterial communities among three groups A total of 2,182,639 high-quality 16S rRNA gene sequences were obtained from 18 samples by Hiseq sequencing.
+- The dominant phyla and class were visualized in the Additional file 2 : Figure S1 and the top 30 genera showed in the Additional file 2 : Figure S2.
+- In brief, the dominant phyla were Proteobacteria (51.95–61.66%), Bacteroidetes (5.40–9.39%), Acidobacteria (4.50–10.52%), Actinobacteria (5.06–8.14%), Planctomycetes (2.90–4.48%), Chloroflexi (2.23–5.06%) and Firmicutes (2.38–7.30%), accounted for 87% bacterial sequences.
+- Proteobacteria and Bacteroidetes were the second most dominant phyla in the CK, BC and GP group while Proteobacteria and Acidobacteria in the BP and GC group.
+- In the class level, the relative abundance of Gammaproteobacteria (35.62–44.88%), Alphaproteobacteria (7.35–12.73%), Bacteroidia (5.32–9.26%), Deltaproteobacteria (4.01–5.26%), Subgroup 6 (2.30–5.85%) and Actinobacteria (2.92–4.41%) were observed in the three group with higher relative abundance (Additional file 2 : Figure S2).
+- The significant difference of alpha diversity between two groups was showed in the Table 1 .
+- In addition, it was further verified by the dissimilarity tests (MRPP, ANOSIM, and PERANOVA) based on Bray–Curtis distance and Jaccard distance among five groups (Additional file 1 : Table S2, p &lt; 0.05).
+- 3 Principal coordinate analysis (weighted_PCoA) of microbial communities based on Bray–Curtis dissimilarity matrices.
+- Control (CK): sterile water; treatment BP: the photosynthetic bacteria agent PSB06; treatment BC: the photosynthetic bacteria agent CGA009; treatment GP: root irrigation with the photosynthetic bacteria agent PSB06; treatment GC: root irrigation with the photosynthetic bacteria agent CGA009 The taxonomic abundance of dominant genera The difference genera among the top 30 genera between two groups were assessed and showed in the Additional file 2 : Figures S3, S4, S5.
+- Among these genera, the relative abundance of Klebsiella, Methyloversatilis, Anaerosinus Delftia, Massilia, Flavobacterium, Pseudomonas, Phenylobacterium, Dechloromonas and Rhodanobacter have a significant difference between treatment groups and CK group.
+- Relationships among dominant phyla, physicochemical properties and bacterial communities Canonical correspondence analysis (CCA) was used to investigate the relationships between dominant phyla, physicochemical properties and bacterial communities.
+- Significant negative correlation was observed between the TN and the relative abundance of Acidobacteria and Thaumarchaeota (p &lt; 0.01), while the opposite trend was observed for the phylum Proteobacteria (r = 0.393, p &lt; 0.05) (Additional file 1 : Table S4).
+- The pH was negative correlated with the relative abundance of Gemmatimonadetes (r = − 0.381, p &lt; 0.05).
+- Control (CK): sterile water; treatment BP: the photosynthetic bacteria agent PSB06; treatment BC: the photosynthetic bacteria agent CGA009; treatment GP: root irrigation with the photosynthetic bacteria agent PSB06; treatment GC: root irrigation with the photosynthetic bacteria agent CGA009 FAPROTAX analysis All OTUs loaded 90 groups comprising 7820 members and established 2701 assignments of records to groups.
+- Discussion In this study, we provide new insight into the structure and composition of the root-associated microbiomes as well as showed the effect of the photosynthetic bacteria agent R.
+- The previous study indicated that habitat, climate and geographical location, can affect the growth of crop and the formation of rhizosphere microorganisms (Wang et al.
+- Sequencing of 16S rRNA gene amplicons provided especially a deeper look into the root-associated microbiomes of the rice at seedling stage, we were able to assess the variation of the microbial composition by different treatments.
+- In our study, we showed that PSB06 have not only a significant impact on plant growth, but also on the structure and composition of the root-associated microbiome.
+- palustris PSB06 belongs to photosynthetic bacteria, which has been studied as an efficient biocontrol agent.
+- To compare the effects of different agricultural application patterns on rhizosphere microorganisms at seedling stage, we analyzed the population among different groups at the genus level.
+- The physicochemical properties of soil were considered to be one of the important factors to change plant rhizosphere microorganisms in previous studies (Zhou et al.
+- Although the soil physicochemical properties were similar when seeds were first planted, the surface environment of rice seedlings may change greatly after a long period of growth treated with the R.
+- palustris PSB treatment, and then affect the rhizosphere environment.
+- In this study, the relationships between physicochemical properties, dominant populations and microbial communities were discussed.
+- The mantel test and CCA results showed that pH, TN and OM were significantly correlated with microbial communities (Additional file 1 : Table S3, Fig.
+- The soil pH value has been considered as an important factor affecting plant rhizosphere microorganisms, and plays an important role in changing microbial community diversity and structure (Zhou et al.
+- The results showed that the pH of the treatment group was significantly higher than the CK group (Fig.
+- 2 , Additional file 1 : Table S1), indicating that the treated group consumed less soil organic matter or the crops produced more organic matter.
+- There was a significant difference in total nitrogen between the treatment group and CK group.
+- Interestingly, the total nitrogen content of the GC, GP and BP group was lower than the CK group, while the total nitrogen content of BC group was significantly higher than the CK group.
+- There was a significant difference in total nitrogen between two treatments of the R.
+- We also analyzed the correlation between physical and chemical properties and the dominant population, and the results showed that TN, AK and OM were significantly correlated with the dominant population.
+- The TN was negatively correlated with the relative abundance of Acidobacteria and positively correlated with the phylum Proteobacteria (Additional file 1 : Table S4).
+- The pH was negatively correlated with the relative abundance of Gemmatimonadetes (r = − 0.381, p &lt; 0.05).
+- New Phytol.
+- In vitro antagonists of Rhizoctonia solani tested on lettuce: rhizosphere competence, biocontrol efficiency and rhizosphere microbial community response.
+- The role of root exudates in rhizosphere interactions with plants and other organisms.
+- The rhizosphere as a reservoir for opportunistic human pathogenic bacteria.
+- Impact of root exudates and plant defense signaling on bacterial communities in the rhizosphere.
+
+## PRJNA858795 (rice) 2023 
+TITLE: Microbial communities in paddy soils: differences in abundance and functionality between rhizosphere and pore water, the influence of different soil organic carbon, sulfate fertilization and cultivation time, and contribution to arsenic mobility and speciation.
+DOI: 10.1093/femsec/fiad121  PMCID: PMC10630088
+- Abiotic factors and rhizosphere microbial populations influence arsenic accumulation in rice grains.
+- Here, we tested if original unplanted soil, rhizosphere soil and pore water represented distinct ecological microniches for arsenic-, sulfur- and iron-cycling microorganisms and compared the influence of relevant factors such as soil type, sulfate fertilization and cultivation time.
+- In rice open-air-mesocosms with two paddy soils (2.0% and 4.7% organic carbon), Illumina 16S rRNA gene sequencing demonstrated minor effects of cultivation time and sulfate fertilization that decreased Archaea-driven microbial networks and incremented sulfate-reducing and sulfur-oxidizing bacteria.
+- Different compartments, characterized by different bacterial and archaeal compositions, had the strongest effect, with higher microbial abundances, bacterial biodiversity and interconnections in the rhizosphere vs pore water.
+- Higher percentage contributions of rhizosphere dissimilatory arsenate- and iron-reducing, arsenite-oxidizing, and, surprisingly, dissimilatory sulfate-reducing bacteria, as well as pore water iron-oxidizing bacteria in the lower organic carbon soil, supported previous chemistry-based interpretations of a more active S-cycling, a higher percentage of thioarsenates and lower arsenic mobility by sorption to mixed Fe(II)Fe(III)-minerals in this soil.
+- Abstract Abiotic factors and rhizosphere microbial populations influence arsenic accumulation in rice grains.
+- Rice paddy pore water and rhizosphere soil host completely different microbial populations, which drive arsenic concentration and thiolation.
+- The reactions controlling the extent of arsenic dissolution and conversion into different chemical species depend on soil geochemical and physical factors and are often microbially mediated.
+- Particularly, the plant rhizosphere in the paddy fields is characterized by steep gradients of redox conditions and physicochemical characteristics (pH, organic matter content and redox-sensitive elements, such as arsenic, sulfur and iron) that shape microbial community, even at microscale level.
+- 2017a , b , 2019 ), while in aerobic rice field soil the predominance of ferrous iron- and arsenite-oxidizing bacteria leads to arsenic immobilization on the solid phase, lowering its concentrations in the pore water and in rice grains (Xu et al.
+- synthesis of phytochelatins) and at the soil level (Dahlawi et al.
+- The decreased concentration of arsenic in the pore water of sulfate-amended rice paddy soil was positively related to the presence of rhizospheric dissimilatory sulfate-reducing microorganisms (DSRM) (Jia et al.
+- 2015 ) that, by producing sulfide in anoxic conditions at circumneutral pH, contribute to the removal of arsenic by secondary iron sulfides (Hu et al.
+- ( 2020b ) suggested that soil organic carbon (C) content plays an important role in the biogeochemistry of arsenic by fueling microbial activity.
+- In fact, it is not clear whether arsenic, sulfur and iron transformations occur in solution or in the solid phases and which types of microbial populations are crucial in regulating these reactions.
+- bulk soil, rhizosphere soil, rhizoplane, endosphere) have been revealed by several authors (Somenahally et al.
+- The mesocosms were set up in the open air in 0.83 m 2 plastic tanks filled with 30 cm of soil from two distinct paddy fields located in Cascina Fornazzo and Cascina Veronica (Pavia, hereafter referred to as "Fornazzo" and "Veronica" soils, respectively).
+- Before seeding, mesocosms were fertilized with 100 kg ha −1 of either ammonium sulfate [(NH 4 ) 2 SO 4 ] or urea (CH 4 N 2 O) as control nitrogen fertilizer.
+- The physicochemical analyses were performed in the pore water over time by Wang et al.
+- Rhizosphere soil separation and DNA isolation To analyze the microbial communities inhabiting the rice rhizospheric compartment, rhizosphere soil (i.e.
+- These three rice life stages are considered crucial for both the development of rhizospheric microbial communities on expanding roots (Edwards et al.
+- Roots were shaken in tetrasodium pyrophosphate and the rhizosphere soil was separated from roots according to Zecchin et al.
+- Pore water was sampled with 15 µm-pore size Rhizon samplers (Rhizon SMS 5 cm, Rhizosphere, Wageningen, The Netherlands) and planktonic cells were collected on cellulose acetate filters (0.2 µm pores) with a vacuum pump.
+- The quality of the isolated DNA was checked under UV light by agarose gel electrophoresis on a 1% Tris-acetate-EDTA (TAE) agarose gel stained with GelRed (Biotium, CA, USA).
+- Illumina 16S rRNA genes libraries From DNA isolated from the original soils, rhizosphere soil and pore water samples, bacterial and archaeal 16S rRNA genes were sequenced with primers 341F/806R (5′- CCTACGGGAGGCAGCAG-3′/5′- GGACTACHVGGGTWTCTAAT-3′) and 344F/806R (5′-CCCTAYGGGGYGCASCAG-3′), respectively (Rago et al.
+- Sequencing was performed on 1 and 0.1 µg of DNA for rhizosphere soil and pore water, respectively, at the DNA Services (DNAS) facility, Research Resources Center (RRC), University of Illinois at Chicago (UIC, USA).
+- Alpha diversity was estimated upon rarefaction of the datasets.
+- Representative sequences were aligned with mafft (Katoh and Standley 2013 ) and phylogenetic analysis of the representative sequences was performed with FastTree (Price et al.
+- MA) were retrieved using the PhyMET 2 database ( http://phymet2.biotech.uni.wroc.pl/ , Burdukiewicz et al.
+- 2020 ) was used to infer the presence of genes related to arsenic, sulfur and iron metabolisms, as well as to methanogenesis and methanotrophy.
+- Quantification of microorganisms involved in arsenic, sulfur and iron transformations by RT-qPCR To further analyze microorganisms putatively involved in arsenic cycling in rice rhizosphere and in pore water, the 16S rRNA genes of total bacteria and archaea and genes encoding the A subunit of arsenite oxidase ( aioA ), arsenate reductase ( arsC ), the A subunit of dissimilatory arsenate reductase ( arrA ), arsenite methyltransferase ( arsM ) and the A subunit of dissimilatory bisulfite reductase ( dsrA ) were amplified and quantified by real-time qPCR (RT-qPCR).
+- The correct size of qPCR amplicons was checked by agarose gel electrophoresis.
+- With the R base program, one-way analysis of variance (ANOVA), Tukey's b, Duncan and t-test at P ≤ 0.05 were used for comparisons in the analysis of the alpha diversity, of the abundance of microorganisms related to arsenic, sulfur and iron cycles and of the qPCR amplifications.
+- The alpha diversity was analyzed by gathering the samples in different groups to evaluate the “compartment effect” (i.e.
+- original unplanted soil vs rhizosphere soil vs pore water), the “soil type effect” (i.e.
+- Positive and negative correlations were tested by grouping original unplanted soil, rhizosphere soil and pore water samples collected according to the compartment (i.e.
+- original unplanted soil vs rhizosphere soil vs pore water), soil type (i.e.
+- To investigate links between chemistry and microbial populations involved in arsenic, sulfur and iron cycles, linear Pearson correlations were calculated between the relative abundance of the different microbial populations in the rhizosphere soil and in the pore water and pore water physicochemical parameters [i.e.
+- total arsenic, ferrous iron, total sulfur, methylated arsenic, methylated oxyarsenates, total thioarsenates, inorganic thioarsenates, methylated thioarsenates, total organic carbon (TOC), total inorganic carbon (TIC), pH and Eh] at each time point.
+- Possible statistically significant correlations between the bacterial and archaeal community compositions, the functional predictions, the physicochemical parameters measured in the pore water (i.e.
+- total arsenic, ferrous iron, total sulfur, methylated arsenic, methylated oxyarsenates, total thioarsenates, inorganic thioarsenates, methylated thioarsenates, TOC, TIC, pH and Eh) and qPCR data were evaluated by applying redundancy analysis (RDA; Legendre and Legendre 2012 ) and the Mantel test (permutations = 999), both implemented in the vegan package (Legendre and Legendre 2012 ).
+- Bacterial and archaeal genera abundance data, the relative abundance of microorganisms involved in arsenic, sulfur and iron cycles (as indicated in Supplementary Dataset 1 ) and the relative abundance of enzymes involved in arsenic, sulfur and iron cycles (as indicated in Supplementary Datasets 2 and 3 ) were Hellinger-transformed to calculate Bray–Curtis dissimilarities, while the physicochemical and qPCR data were log-transformed to calculate Euclidean dissimilarities (Legendre and Gallager 2001 ).
+- On average, the rhizosphere soil showed a higher number of ASVs than the pore water.
+- Accordingly, bacterial and archaeal 16S rRNA genes biomarkers were higher in the higher organic C soil in both rhizosphere soil and pore water (data not shown).
+- Both bacterial species richness (Chao1 index) and evenness were significantly lower in the pore water with respect to the original unplanted soil, while an opposite trend was observed for Archaea, which were significantly richer and more uniform in the pore water samples compared with the original unplanted soil and with the rhizosphere soil (Fig.
+- Archaeal Chao1 index negatively responded to sulfate amendment, being lower in all rhizosphere soil and pore water samples where sulfate was supplied, compared with the controls ( Supplementary Figure 1B , P ≤ 0.001).
+- In the rhizosphere soil, both bacterial and archaeal Chao1 index significantly decreased, while in the pore water the trend was more variable ( Supplementary Figure 1C , P ≤ 0.05).
+- Alpha and beta diversity by means of Chao1 index and Pielou's evenness (A) and of weighted UniFrac dissimilarities of bacterial and archaeal communities in the original unplanted soil, rhizosphere soil and pore water.
+- original unplanted soil and rhizosphere soil) and pore water samples, a significant “soil type effect” was observed in both bacterial and archaeal communities in all compartments, while sulfate amendment and time effects were significant only in soil samples ( P ≤ 0.05, Supplementary Figure 2A and B ).
+- Composition of rice rhizosphere bacterial and archaeal communities Soil and pore water samples showed highly different composition in both bacterial and archaeal communities, evidencing a strong compartment effect (Fig.
+- In soil samples, the predominant bacterial phyla were Proteobacteria, Actinobacteriota (formerly Actinobacteria ) , Firmicutes, Acidobacteriota (formerly Acidobacteria ) and other uncharacterized Bacteria (relative abundance 20–30%; Fig.
+- Relative abundance of bacterial (A) and archaeal (B) ASVs at phylum and class levels, respectively, retrieved in original unplanted soil, rhizosphere soil and pore water from Fornazzo and Veronica soils without (C) and with (S) sulfate amendment, at different time points (before seeding, stem elongation, flowering and dough).
+- Nitrososphaeria , Fig.
+- In the pore water, uncharacterized archaeal phyla were dominant (relative abundance 50–70%), followed by Methanomicrobia, Woesearchaeia and Nitrososphaeria .
+- 35 genera belonging to the Acidobacteriota, Actinobacteriota, Bacteroidota (formerly Bacteroidetes ), Cyanobacteria, Firmicutes, Nitrospirota (formerly Nitrospirae ), Alphaproteobacteria, Gammaproteobacteria, Methanomicrobia, Thermoplasmata and Nitrososphaeria ] were significantly driven by soil type rather than by sulfate fertilization (Fig.
+- Sulfate fertilization significantly decreased the abundance of uncharacterized Elsterales in Veronica and of Methanoregula in Fornazzo in the rhizosphere soil, while in the pore water uncharacterized Campylobacterales and Burkholderiaceae, Ferritrophicum, Methylomonas, Methanobacterium and Candidatus Nitrosotalea significantly increased in sulfate-amended samples ( P ≤ 0.05).
+- Bacterial and archaeal ASVs classified at genus level that significantly responded to soil type and sulfate amendment in the original unplanted soil, in rhizosphere soil and in pore water samples at the flowering time point ( P ≤ 0.05).
+- In fact, (1) the number of connections was higher in unplanted original soil and in rhizosphere soil than in pore water (i.e.
+- Co-occurrence network analysis of original unplanted soil, rhizosphere soil and pore water samples.
+- Significant positive and negative correlations ( P ≤ 0.05) were investigated by grouping the samples according to the compartment (original unplanted soil vs rhizosphere soil vs pore water), soil type (Fornazzo vs Veronica), sulfate amendment (control vs sulfate) and timing (stem elongation vs flowering vs dough), resulting in six different networks (A).
+- The number of positive connections between classes/phyla were investigated to highlight possible syntrophic or antagonistic interactions, as well as the establishment of ecological niches (B).
+- The networks based on the rhizosphere soil, the pore water and the stem elongation showed the lowest proportion of genera responsible for the loss of at least one connection ( Supplementary Figure 5 ), suggesting the presence of a lower number of potential keystone genera in these samples if compared with the others.
+- This might indicate that the trophic networks and the ecological niches in the samples characterized by the same soil type and by the same fertilization type and the ones established at the flowering and dough stages are likely more stable, probably because the same functions can be completed by different microbial genera.
+- The highest number of positive and negative connections was observed between Alphaproteobacteria, Patescibacteria and Actinobacteriota , followed by Thaumarchaeota, Acidobacteriota, Bacteroidota and Chloroflexi (Fig.
+- The genera with the highest number of positive connections were mostly affiliated to archaeal phyla, such as Thaumarchaeota, Euryarchaeota and Crenarchaeota , together with uncharacterized members of the Acidobacteriota family Blastocatellaceae ( Supplementary Dataset 6 ).
+- Nitrospirota showed the highest number of connections in proportion to the number of genera present in the phylum ( Supplementary Figure 6 ), explained by the presence of only one uncharacterized genus within the order Thermodesulfovibrionia , significantly positively related to Proteobacteria genera (i.e.
+- Rhizobiales genera, Myxococcales genera, Sphingomonas, Comamonas, Desulfobacterium and Acinetobacter ).
+- In the sulfate-amended samples, a lower number of connections was mostly ascribable to a lower number of connections related to all archaeal phyla, concomitant to a higher number of connections of the genera Desulfobacterium, Comamonas and Pseudomonas when sulfate was applied ( Supplementary Dataset 6 ).
+- All the retrieved genera involved in arsenic, sulfur and iron cycles were in general more abundant in the rhizosphere soil than in the pore water ( Supplementary Figure 7A ), indicating that microbial populations of this compartment contribute mostly to those elemental cycling.
+- A significant effect was exerted by the soil type on DAsRB/DFeRB and on AsOB in the rhizosphere soil, and on pore water SOB and FeOB (Fig.
+- Relative abundance of genera putatively involved in arsenic, sulfur and iron transformation, and in methanogenesis in rhizosphere soil and pore water samples collected at the flowering time point.
+- Bacillus, Acidiphilium, Azospirillum, Methylobacterium, Bradyrhizobium, Rhodopseudomonas, Paracoccus, Acidithiobacillus, Comamonas and Polaromonas ) with respect to DSRB ( Supplementary Figure 6 , Supplementary Dataset 1 ).
+- unclassified Thermodesulfovibronia, Desulfobacterium, Desulfovibrio and unclassified Desulfobulbaceae ), which were generally within the “rare biosphere” (i.e.
+- relative abundance &lt;1%), although significantly more abundant in sulfate-amended rhizosphere soil samples (Fig.
+- arsenate reductase ArsC, arsenite efflux pump ArsB) was detected in the pore water and in rhizosphere soil, where arsC was of the order of 10 4 and 10 8 copies per g of mL/dry soil, respectively, reflecting the ability of the Arsenate reductase to use soluble arsenic (Fig.
+- Arsenite oxidase coded by aioA gene was present only in rhizosphere soil at 10 8 copies per g of dry soil, together with arsenite methyltransferase arsM , which was also retrieved in the pore water of higher organic C soil Fornazzo (Fig.
+- Relative abundance quantified by RT-qPCR of genes involved in arsenic and sulfur transformation (A) and of bacterial families involved in the iron cycle (B), in the rhizosphere soil and pore water of Fornazzo and Veronica soils, with and without sulfate amendment, at the flowering stage.
+- Data of arsenic- and sulfur-transforming genes were normalized with respect to the total number of 16S rRNA gene copies of Bacteria and Archaea, while data of iron-cycling bacteria were normalized to total Bacteria only.
+- Sulfur cycle-related enzymes showed a compartment-dependent pattern, with sulfur oxidase (SoxAB) and thiosulfate reductase more abundant in rhizosphere soil samples, and enzymes involved in dissimilatory sulfate respiration (DsrAB) and respective biomarker dsr being absent in the pore water (Fig.
+- Sulfate amendment increased the abundance of enzymes involved in dissimilatory sulfate respiration (DsrAB) in the rhizosphere sample of the lower carbon soil Veronica, and SoxAB in the pore water (Fig.
+
+## PRJNA611687 (rice) 2023 
+TITLE: Community- and genome-based evidence for a shaping influence of redox potential on bacterial protein evolution.
+DOI: 10.1128/msystems.00014-23  PMCID: PMC10308962
+- Locally, Z C of community reference proteomes (i.e., all the protein sequences in each genome, weighted by taxonomic abundances but not by protein abundances) is positively correlated with Eh corrected to pH 7 (Eh7) for the majority of data sets for bacterial communities in each type of environment, and global-scale correlations are positive for bacterial communities in all environments.
+- IMPORTANCE The identification of environmental factors that influence the elemental composition of proteins has implications for understanding microbial evolution and biogeography.
+- pmc mSystems mSystems 3105 msys 101680636 mSystems mSystems 2379-5077 American Society for Microbiology (ASM) PMC10308962 PMC10308962.1 10308962 10308962 37289197 10.1128/msystems.00014-23 00014-23 msystems.00014-23 1 Research Article open-peer-review Open Peer Review environmental-microbiology Environmental Microbiology Community- and genome-based evidence for a shaping influence of redox potential on bacterial protein evolution https://orcid.org/0000-0002-0687-5890 Dick Jeffrey M.
+- 1 Conceptualization Data curation Formal analysis Investigation Writing – original draft jeff@chnosz.net Meng Delong 2 Funding acquisition Investigation Writing – review and editing delong.meng@csu.edu.cn 1 Key Laboratory of Metallogenic Prediction of Nonferrous Metals and Geological Environment Monitoring of Ministry of Education, School of Geosciences and Info-Physics, Central South University , Changsha , China 2 Key Laboratory of Biometallurgy of Ministry of Education, School of Minerals Processing and Bioengineering, Central South University , Changsha , China Editor Schadt Christopher W.
+- KEYWORDS protein evolution oxidation state redox potential Eh–pH diagram global analysis geochemistry thermodynamics Key Research and Development Program of Hunan Province 2020WK2022, 2022SK2076 Meng Delong Natural Science Foundation of Changsha kq2202089 Dick Jeffrey M.
+- pmc-status-qastatus 0 pmc-status-live yes pmc-status-embargo no pmc-status-released yes pmc-prop-open-access yes pmc-prop-olf no pmc-prop-manuscript no pmc-prop-legally-suppressed no pmc-prop-has-pdf yes pmc-prop-has-supplement yes pmc-prop-pdf-only no pmc-prop-suppress-copyright no pmc-prop-is-real-version no pmc-prop-is-scanned-article no pmc-prop-preprint no pmc-prop-in-epmc yes pmc-license-ref CC BY cover-date May/June 2023 Elemental stoichiometry of biomolecules affects elemental fluxes and trophic interactions in microbial ecosystems.
+- For example, within various genomes of opisthokonts (a major group of eukaryotes), the carbon oxidation states ( Z C ) of proteins with gene ages assigned by phylostratigraphy—a technique in which conservation levels of orthologous genes among species are used to estimate ages of gene families—increase after the origin of cellular organisms at ca.
+- The signal of oxidation derived from the elemental composition of protein sequences is consistent with the rise of atmospheric oxygen on Earth.
+- Reference proteomes, or potentially expressed proteins, depend only on genome sequences, but metaproteomes, or actually expressed proteins, depend on genome sequences as well as on cellular physiology.
+- By using reference proteomes, the analysis is focused on differences that emerge over evolutionary rather than physiological timescales.
+- The specific aims of this study are first, to develop a multiscale (local to global) perspective on differences of carbon oxidation states of community reference proteomes in relation to redox potential; second, to characterize these differences in phylogenetic domains (bacteria and archaea); and finally to examine practical issues such as whether Eh or O 2 concentration is a better predictor of carbon oxidation state, the robustness of the results to different primer sets for the 16S rRNA gene, and comparison with metaproteomic data.
+- MATERIALS AND METHODS Thermodynamic calculations We used group additivity parameters that include pH-dependent ionization of sidechain and terminal groups ( 10 ) as implemented in the CHNOSZ package ( 11 ) to calculate standard Gibbs energies from amino acid compositions of reference proteomes.
+- Chemical formulas of reference proteomes were normalized by the total number of amino acids, thus eliminating protein length as a variable in the calculations.
+- We modified the previously described QEC basis species (glutamine, glutamic acid, cysteine, H 2 O, and O 2 ) ( 12 ) by substituting H + and e − for O 2 ; the addition of electronic charge is needed for calculating an Eh–pH diagram.
+- The chemical activities ( a ) of some of the basis species were assigned constant values (log a Gln = −3.2, log a Glu = −4.5, log a Cys = −3.6, and log a H 2 O = 0), leaving Eh and pH as variables for making a relative stability diagram.
+- Data sources We used literature searches to find field-based data for different environments and field- and laboratory-based data (including mesocosms) for soils and sediments; experiments described as bioleaching were not included.
+- All published data sets that we could find as of July 2022 were included in our compilation if (i) there were sufficient metadata to match sample names to database accession numbers, (ii) demultiplexed 16S rRNA gene sequences were available in the NCBI Sequence Read Archive (SRA) ( 13 ), and (iii) there were at least 20 biological samples with an associated Eh range of at least 100 mV before correction to pH 7.
+- Bold text is used for laboratory or mesocosm experiments.
+- Abbreviations: AMD, acid mine drainage; CROMO, Coast Range Ophiolite Microbial Observatory; nZVI, nanoscale zero-valent iron.
+- Temperature ( T ) and pH were also tabulated if available; otherwise their values were assumed to be 25°C and pH 7 for the conversion to Eh7 (see below).
+- Where there are extreme values of temperature and pH, such as in hot springs and hyperalkaline systems, these variables are routinely reported; for the few data sets for non-extreme environments where neither T nor pH was reported (river &amp; seawater: 1, lake &amp; pond: 1, sediment: 4, soil: 2; see Table S1 ), their effects on Eh7 are likely to be relatively small.
+- Correction of Eh to pH 7 Because of the dependence of electrochemical potential on pH, known as the Nernst slope or Nernst factor, reported Eh values were corrected to pH 7 with ( 88 ) (1) E h 7 = E h + d E h d p H × ( 7 − p H ) where Eh7 denotes the corrected value and d Eh/ d pH is the theoretical slope, which is equal to −59.16 mV/pH unit at 25°C.
+- The theoretical relationship between pH and Eh as expressed in Equation 1 may not hold for all natural systems ( 89 ), so correcting Eh to pH 7 is not recommended for reporting primary results ( 90 ).
+- Concentrations reported as percent saturation (%) were converted to micromoles per liter by first combining Henry’s constant for O 2 at the reported sample temperature, or 25°C if not available, with the partial pressure of O 2 in the atmosphere at sea level (0.21 atm = 0.2128 bar) to calculate saturated O 2 concentration, which was then multiplied by the percentage value to obtain concentration in micromoles per liter.
+- The complete New Zealand Hot Springs data set consists of 925 samples ( 15 ); we used data for 42 randomly selected acidic samples (pH &lt; 3) and 39 randomly selected circumneutral to alkaline samples (pH &gt; 6).
+- The lowest assigned taxonomic level (from genus to phylum) for each remaining sequence was mapped to the NCBI taxonomy represented in RefSeq by automatic matching of both rank and taxon names or by manual mapping for particular taxa as described previously ( 5 ).
+- The following within-level manual mappings were used (RDP → NCBI): genus, Escherichia / Shigella → Escherichia , Gp1 → Acidobacterium , Gp6 → Luteitalea , GpI → Nostoc , GpIIa → Synechococcus , GpVI → Pseudanabaena ; family, Family II → Synechococcaceae , Ruminococcaceae → Oscillospiraceae ; order, Clostridiales → Eubacteriales , Rhizobiales → Hyphomicrobiales ; class, Planctomycetacia → Planctomycetia ; phylum, Cyanobacteria / Chloroplast → Cyanobacteria .
+- Several cross-level manual mappings were also used: genus Subdivision3_genera_incertae_sedis → family Verrucomicrobia subdivision 3, genus Spartobacteria_genera_incertae_sedis → class Spartobacteria , class Cyanobacteria → phylum Cyanobacteria , and class Actinobacteria → phylum Actinobacteria .
+- Samples with less than 100 sequences with lowest-level taxonomic assignments from genus to phylum level for either bacteria or archaea were excluded from downstream analysis.
+- We used previously compiled reference proteomes ( 5 ) for archaeal and bacterial taxa at levels from genus to phylum derived from the NCBI RefSeq database release 206 ( 94 ).
+- Analogously, the mean amino acid compositions of all species in each family, order, class, and phylum were averaged to obtain the reference proteomes for taxa at those levels.
+- Metaproteomes Publicly available processed metaproteomic data were used.
+- A common reason for using OTUs or ASVs is to generate diversity metrics, including various metrics for alpha and beta diversity.
+- To overcome the limitations of a taxonomy-based approach, future work should consider whether phylogenetic inference methods, which are currently available for inferring functional traits ( 99 ), could be modified to infer amino acid composition.
+- However, phylogenetic inference requires a reference database of traits, so limited knowledge of protein expression levels would still be an issue.
+- The model described here is defined in terms of thermodynamic components (see reference [ 100 ]), which are mathematical abstractions that theoretically relate the elemental composition of reference proteomes to chemical variables such as Eh and pH but do not necessarily reflect actual mechanisms of protein synthesis or evolution.
+- These species represent a diverse phylogeny, including both Class I and Class II methanogens, but they are all mesophiles with optimal growth temperatures of 30°C–40°C.
+- We wrote overall formation reactions for the reference proteomes from thermodynamic components, calculated the Gibbs energies of the reactions as a function of pH and Eh at 25°C, then identified the reference proteome with the lowest Gibbs energy to plot relative stability fields ( Fig.
+- ( a ) Eh–pH diagram for reference proteomes of five selected methanogen species.
+- All proteomes are unstable relative to the basis species used in the calculations (glutamine, glutamic acid, cysteine, H 2 O, H + , and e - ); the relative stability fields, therefore, represent the proteome that is least unstable at particular values of Eh and pH.
+- ( b ) Carbon oxidation state of relatively stable reference proteomes as a function of Eh or Eh7 at three pH values.
+- The upper plot shows Z C of the most stable reference proteome at three pH values, corresponding to the vertical dashed lines in ( a ).
+- Note, for instance, that the reference proteome for Mvo, which is relatively stable at pH = 5, has Z C that is intermediate between those of Mma and Msm, which are relatively stable at pH = 9.
+- The first plot shows theoretical equilibrium values of Z C sampled at equal intervals of Eh7, taken from the profile for pH = 7 in ( b ).
+- The reference proteomes with the lowest and highest Z C are relatively stable at low and high Eh, respectively, and cross sections of the Eh–pH diagram at discrete values of pH exhibit a stepwise increase of Z C with increasing Eh ( Fig.
+- Because of the negative slopes of the stability-field boundaries on the Eh–pH diagram, lower pH is associated with higher Eh, and vice versa.
+- To allow comparing observations at different pHs, a quantity known as Eh7 can be used ( 88 ); it is calculated by moving along a line of constant slope from a given pH to pH = 7 ( equation 1 ).
+- Values of Z C in the metastable equilibrium calculation are widely dispersed along the Eh scale at three pHs from 5 to 9 but overlap when plotted against Eh7 ( Fig.
+- It should be noted that the relative stabilities of proteomes depend on both pH and Eh; the correction to Eh7 is independent from the metastable equilibrium calculation and is only used to illustrate how values of Eh obtained at different pH values can be compared.
+- To generalize from this model, thermodynamic considerations predict a positive association between Z C and Eh7.
+- Although the hypothesis of chemical adaptation presupposes a sufficient period of genome evolution under steady redox conditions, the prediction may also be applicable to short-term experimental interventions because of the phenomenon of species sorting—that is, environmental selection for preadapted species ( 103 ).
+- This list is predominated by bacteria, with two archaeal genera present in RefSeq ( Methanobrevibacter and Methanosphaera ).
+- Because they are enriched in hydrophobic amino acids, membrane proteins tend to be more reduced than cytoplasmic proteins ( 107 ).
+- This result shows that the highly reducing environment associated with hydrothermal fluids corresponds to relatively reduced community reference proteomes.
+- In Winogradsky columns made with non-acidic sediment from ponds in Massachusetts, USA, relatively high abundances of Alphaproteobacteria and Betaproteobacteria occur near the tops of the columns, and more abundant Firmicutes , particularly Clostridia , are found in the lower parts ( 16 ).
+- ( 90 ), our analysis includes samples with higher pH in hyperalkaline fluids, lower Eh at near-neutral pH in some soils and freshwater systems, and lower Eh at acidic conditions in some geothermal areas ( Fig.
+- 5a show that geographically separated sediment samples from the Bay of Biscay, Spain ( 65 ), and sediment and soil samples in Hunan Province, China ( 71 ), exhibit positive correlations between Eh7 and bacterial Z C , but samples from different depths of sediment cores in Daya Bay, China ( 60 ), have a negative correlation.
+- Fig 4 Sample locations and Eh–pH diagram.
+- If the location of source material for laboratory or mesocosm studies was not specified, the institutional address was used.
+- ( b ) Eh–pH diagram for all environment types.
+- Fig 5 Associations between Eh7 and Z C at local scales.
+- Numbers for data sets are (1) acidic and (2) circumneutral to alkaline New Zealand hot springs ( 15 ), (3) Eastern Tibetan Plateau ( 36 ), (4) Uzon Caldera (including nine samples for acidic water and sediment and one high-pH sample) ( 37 ), and (5) Southern Tibetan Plateau ( 38 ).
+- We analyzed seven soil data sets from laboratory or mesocosm studies in which treatments included water management (flooding and draining), amendment with organic or silicon-rich compounds, and anaerobic soil disinfestation; all of these data sets yield a positive correlation between Eh7 and bacterial Z C (see Table S1 ).
+- Fig 6 Global-scale associations between Eh7 and Z C .
+- Furthermore, bacterial Z C is more strongly correlated with Eh7 than with values of Eh that have not been corrected to pH 7 ( r = 0.29).
+- N neg , number of data sets with negative regression slope; N pos , of data sets with positive regression slope; N tot , total number of data sets analyzed;.
+- To test the hypothesis that protein sequences coded by genomes in microbial communities are chemically adapted to redox conditions, we assessed the sign of correlations between Z C of community reference proteomes and environmental redox potential corrected to pH 7 for more than 60 publicly available data sets.
+- The consistently positive correlations for geothermal areas despite differences in pH and sample type ( Fig.
+- 5c ) suggest that bacterial metacommunities can attain a low-energy state with respect to redox gradients in a complex physicochemical milieu.
+- Soils exhibit low phylogenetic diversity despite high species-level diversity; in contrast, sediments have higher phylogenetic diversity than many other environments ( 117 ).
+- 6a ), suggesting that the magnitude of the sampled redox gradients is less in those systems; this may reduce the power to detect an association, if there is one, between Eh7 and Z C .
+- In the global pan-environmental comparison, the carbon oxidation state of reference proteomes for bacterial communities is more strongly associated with Eh7 than either Eh or O 2 concentration.
+- A significant association with Eh7 is absent from the global pan-environmental comparison for archaea ( Fig.
+- 6b ), but limiting the analysis to samples with reported oxygen concentrations reveals a positive association for archaea that is stronger for O 2 than for Eh7, in contrast to bacteria ( Fig.
+- However, we consider the results for archaea to be more uncertain because of limitations of archaea-specific primers (e.g., see reference 32 ) and the absence from the RefSeq database of representatives of the DPANN superphylum such as Woesearchaeota and Pacearchaeota that are abundant in some environments ( 118 ).
+- Our findings imply that redox gradients may be major chemical drivers of community structure, in addition to previously recognized physicochemical factors including temperature and pH ( 120 ).
+- Because of the negative or non-existent association between Z C and Eh7 in some individual data sets and the scatter in the global-scale analysis, we infer that geochemistry modulates, rather than controls, the underlying evolutionary and ecological processes that alter genome sequences and relative abundances of taxa.
+- 10.1128/msystems.00014-23.SuF4 TABLE S1 msystems.00014-23-s0004.xlsx Data set summaries: Bibliographic key, name, 515F/806R primer set (yes/no), number of samples with bacterial and archaeal sequences, sample type (soil, sediment, water, or biological), ranges of T (°C), pH, Eh (mV), Eh7 (mV), sign of Z C –Eh7 correlation for bacteria, sources of Eh and O 2 data, notes.
+- Phylogenomics suggests oxygen availability as a driving force in Thaumarchaeota evolution .
+- Conceptual exchanges for understanding free-living and host-associated microbiomes .
+
+## PRJNA454003 (wheat) 2018 
+TITLE: Inorganic Nitrogen Application Affects Both Taxonomical and Predicted Functional Structure of Wheat Rhizosphere Bacterial Communities.
+DOI: 10.3389/fmicb.2018.01074  PMCID: PMC5986887
+- The effects of fertilizer regime on bulk soil microbial communities have been well studied, but this is not the case for the rhizosphere microbiome.
+- The aim of this work was to assess the impact of fertilization regime on wheat rhizosphere microbiome assembly and 16S rRNA gene-predicted functions with soil from the long term Broadbalk experiment at Rothamsted Research.
+- 16S rRNA gene amplicon sequencing was performed with the Illumina platform on bulk soil and rhizosphere samples of 4-week-old and flowering plants (10 weeks).
+- Phylogenetic and 16S rRNA gene-predicted functional analyses were performed.
+- Fertilization regime affected the structure and composition of wheat rhizosphere bacterial communities.
+- Acidobacteria and Planctomycetes were significantly depleted in treatments receiving inorganic N, whereas the addition of high levels of inorganic N enriched members of the phylum Bacteroidetes, especially after 10 weeks.
+- Understanding the impact of different fertilizers on the structure and dynamics of the rhizosphere microbiome is an important step toward developing strategies for production of crops in a sustainable way.
+- Abstract The effects of fertilizer regime on bulk soil microbial communities have been well studied, but this is not the case for the rhizosphere microbiome.
+- Keywords: wheat, rhizosphere, bacterial communities, fertilizer, functional diversity, sustainable intensification status released display-pdf yes is-olf no is-manuscript no is-preprint no is-journal-matter no is-scanned no is-retracted no Received 2018 Mar 28; Accepted 2018 May 4; Collection date 2018.
+- However, current agricultural practices rely on unsustainable levels of inorganic nitrogen and phosphorus fertilizers, pesticides and other chemical inputs which are environmentally harmful ( Rees et al., 2013 ; van Grinsven et al., 2013 ).
+- Rhizosphere microorganisms can benefit crop plants in several ways including improved plant nutritional status and protection against biotic and abiotic stresses ( Bloemberg and Lugtenberg, 2001 ; Mendes et al., 2013 ; Turner et al., 2013 ; Choudhary et al., 2016 ; Ahkami et al., 2017 ).
+- The Broadbalk experiment at Rothamsted Research in the United Kingdom, established in 1843, is the longest running scientific experiment in the world, and is suitable to study interactions between agricultural fertilization practices, the wheat rhizosphere microbiome and wheat yields.
+- However, little work has investigated the effects of fertilization regime on the structure and stability of rhizosphere bacterial communities.
+- Here, next generation Illumina 16S rRNA gene amplicon sequencing was used to assess how the rhizosphere bacterial microbiome of wheat is shaped over time in soil from the continuous wheat strips of Broadbalk which have received inorganic fertilization, organic nitrogen as farmyard manure or no N fertilizer treatment continuously for more than 170 years.
+- Materials and Methods Soil Sampling, Experimental Setup, Harvesting and Chemical Analyses We evaluated the rhizosphere collected from wheat plants grown under four nitrogen regimes: organic N, zero N, medium inorganic N and high inorganic N, at two time points: 4 and 10 weeks.
+- As reference and to evaluate the rhizosphere effect, an equivalent number of bulk soil samples related to the same treatments were also collected.
+- P, 35 kg as triple superphosphate.
+- (P), Since 2001, P has not been applied to all strips as the levels of plant-available P are high.
+- All strips apart from the FYM strip have been treated with triple superphosphate at 35 kg per hectare, potassium sulfate at 90 kg per hectare, sodium sulfate at 16 kg per hectare until 1973 and Mg as kieserite at 12 kg per hectare.
+- Three pots containing seedlings from each treatment were harvested after 4 weeks of incubation, and a further three pots were harvested at the start of flowering stage (Zadoks growth stage 61) ( Zadoks et al., 1974 ) (after 10 weeks) for all treatments except organic N treatment which contained four pots, resulting in 25 rhizosphere samples.
+- Loose soil was discarded and non-rhizosphere soil gently removed.
+- After vigorously shaking the roots to release tightly attached soil, which was considered as rhizosphere, it was mixed to homogenize and soil was stored at -80°C prior to soil DNA extraction.
+- For 4-week old plants around 2 g of soil was recovered, whereas flowering plants typically yielded around 5 g of rhizosphere soil.
+- Bulk soil and rhizosphere samples were collected after 4 and 10 weeks.
+- Soil chemical analyses were performed as described by Hirsch et al.
+- Soil pH was measured in a 10 g soil:25 mL 18MΩ deionised water suspension.
+- Inorganic carbon (IC) was determined using a Primacs inorganic carbon analyser and N and C were determined using a LECO TruMac Combustion Analyser.
+- Soil DNA Extraction and Quantification For each sample, DNA was extracted from 0.25 g rhizosphere soil using the MoBio PowerSoil TM DNA Isolation Kit (Carlsbad, CA, United States).
+- DNA purity and concentration were determined by NanoDrop spectrophotometry (Thermo Scientific, Wilmington, DE, United States) as well as a Qubit 2.0 Fluorimeter using ds DNA HS assay kit (Thermo Fisher), respectively.
+- Illumina Bacterial 16S rRNA Gene Sequencing The bacterial 16S rRNA gene was amplified from soil and rhizosphere DNA samples, using barcoded universal prokaryotic primers 515F (5′-GTGCCAGCMGCCGCGGTAA-3′) and 806R (5′-GGACTACHVGGGTWTCTAAT-3′) for paired-end microbial community ( Caporaso et al., 2011 ) targeting the V4 region and subjected to Illumina ® sequencing using the MiSeq platform to generate 2 × 150 bp paired-end reads at the High-throughput Genome Analysis Core (HGAC), Argonne National Laboratory (Lemont, IL, United States).
+- (2015) , where the command alpha_diversity.py in QIIME was used on the functional table obtained with Tax4Fun, which was previously converted into biom format.
+- Results The Influence of Fertilizer Treatment on Bacterial Community Structure in the Bulk Soil and Rhizosphere Mantel test indicated that relative abundance of OTUs assigned to bacterial communities correlated with soil parameters such as pH, %N, %C, %IC (inorganic carbon) and C:N ratio ( R = 0.6328, p = 0.0001) ( Table 2 ).
+- Relative abundance of some phyla was positively and negatively correlated with particular parameters ( Supplementary Table S1 ).
+- Acidobacteria, Chloroflexi, Fibrobacteres, Latescibacteria, Nitrospirae, Planctomycetes, and Verrucomicrobia were all positively correlated with high pH, %IC and C:N ratio.
+- The phylum Bacteroidetes was negatively correlated with high %IC and C:N, Cyanobacteria was negatively correlated with high %N and %C, whereas Gemmatimonadetes was negatively correlated with high C:N.
+- Lastly, Firmicutes was positively correlated with high %N and %C and negatively correlated with high pH.
+- Table 2 Values obtained from soil chemical analyses.
+- Treatment pH %N %C %IC C:N Organic N 7.27 0.295 3.21 0.04 10.88136 Zero N 7.57 0.096 0.98 0.04 10.20833 Medium inorganic N 6.35 0.116 1.06 0.02 9.137931 High inorganic N 5.74 0.161 1.14 0.01 7.080745 To assess the structure of bacterial communities associated with wheat plants grown in soils with different fertilization regimes collected at two stages, from both bulk soil and rhizosphere, OTU abundances were used to compute Bray-Curtis similarity matrix, which was used to perform principal coordinate analysis (PCoA).
+- FIGURE 2 PCoA plot based on Bray-Curtis distance matrix of bacterial communities associated with wheat grown under different fertilization regime (organic N, zero N, medium inorganic N, and high inorganic N), showing treatment as the main factor driving the structure of bacterial communities for bulk soil and rhizosphere samples collected at two stages: 4 and 10 weeks.
+- For all fertilization regimes bulk and rhizosphere soil communities were distinguishable ( Figure 3 ) and two-way ANOSIM values for each treatment corroborate that.
+- However, the addition of inorganic nitrogen fertilizer resulted in the strongest discrimination of sample types and the application of the highest amount of inorganic nitrogen fertilizer resulted in the most pronounced temporal community shifts for both rhizosphere and bulk soil samples ( Figures 3C,D ).
+- FIGURE 3 PCoA plots based on Bray-Curtis distance matrix of bacterial communities associated with wheat grown in soils under different fertilization regime.
+- Solid squares represent rhizosphere collected after 4 weeks; solid circles represent rhizosphere samples collected after 10 weeks; open squares indicate bulk soil samples collected after 4 weeks and open circles indicate samples collected after 10 weeks.
+- Bacterial Richness, Diversity and Functional Diversity in the Rhizosphere We further analyzed rhizosphere samples to determine the drivers of these shifts in terms of abundance, richness and diversity of bacterial taxa as well as bacterial functional diversity ( Table 3 ).
+- Bacterial richness (observed OTUs) was highest for strips receiving farmyard manure regardless of sampling time and decreased significantly with the addition of inorganic nitrogen, the lowest recorded OTU complexity being for rhizosphere samples from inorganic N-treated soil of 10-week-old plants.
+- Rhizosphere samples derived from zero N strip had lower bacterial species richness than the equivalent samples from organic-treated soil, but greater species richness than rhizospheres derived from strips which had received inorganic N.
+- For all samples with the exception of those cultured in FYM treated soil, there was a decrease in bacterial species richness in the rhizospheres of 10 week relative to 4-week-old plants.
+- Table 3 Data are presented as means ± standard errors calculated for observed OTUs and Shannon diversity and functional indexes of rhizosphere bacterial communities associated with wheat grown in soils under different fertilization regimes (organic N, zero N, medium inorganic N, and high inorganic N), collected after 4 and 10 weeks.
+- Bacterial taxonomical diversity was highest for rhizosphere samples derived from soil receiving farmyard manure, regardless of sampling time as well as for rhizospheres of 4-week-old plants grown in zero N-treated soil.
+- Rhizosphere samples derived from inorganic N-treated soil had the lowest bacterial taxonomical diversity.
+- Log-transformed counts obtained with DESeq2 of the dominant bacterial taxa in the rhizosphere varied over time as well as in accordance with soil fertilization regime ( Figure 4 ).
+- Sequences assigned to Acidobacteria, Latescibacteria and Planctomycetes were significantly more abundant ( p &lt; 0.01) in rhizosphere samples where soil had received farmyard manure or zero N inputs regardless of sampling time.
+- Generally, inorganic N application resulted in a significant reduction in abundance of these groups in the rhizosphere.
+- The reverse trend was found for members from the phylum Bacteroidetes as these were the most abundant in response to the highest level of fertilizer, especially after 10 weeks.
+- Among the phylum Firmicutes, many genera belonging to the order Clostridiales ( Caldicoprobacter, Peptoclostridium, Garciella, Mobilitalea, Dethiobacter , and Clostridium ) and the order Bacillales ( Planifilum, Thermobacillus, Lysinibacillus, Caldalkalibacillus, Thermoflavimicrobium, Sinibacillus , and Brevibacillus ) were more abundant in organic-N treated samples.
+- FIGURE 4 Extended error plots showing the proportion of sequences (%) that were statistically different ( p &lt; 0.01) for the major bacterial phyla (relative abundance &gt; 1% for most of the samples) obtained from rhizosphere of wheat grown in soils under different fertilization regime (organic N, zero N, medium inorganic N, high inorganic N), collected at two stages: 4 weeks and 10 weeks.
+- Based on the obtained F values, for all the analyzed phyla, except for Fibrobacteres, the effect of fertilization regime was higher ( p = 0.0001) than growth stage effect and both factors were significantly higher than their interaction ( Table 5 and Figure 5 ), agreeing with the community level findings in Figure 2 .
+- Table 5 Values obtained for Two-Way PERMANOVA for each phylum calculated to check the importance of fertilization regime (organic N, zero N, medium inorganic N and high inorganic N), sampling stage (4 and 10 weeks) and their interaction on the structure of rhizosphere bacterial communities.
+- FIGURE 5 PCoA plots generated for each phylum based on Bray-Curtis distance of rhizosphere bacterial communities associated with wheat grown in soils under different fertilization regime (orange = organic N, gray = zero N, turquoise = medium inorganic N, and dark blue = high inorganic N), collected at two stages (4 and 10 weeks).
+- Furthermore, in response to farmyard manure application (organic N treatment), rhizosphere bacterial communities from all phyla, except for Cyanobacteria, were more closely clustered, demonstrating less variation over time.
+- Additionally, when receiving farmyard manure, composition of the phylum Firmicutes is distinct from the other treatments, indicating that the amendment has created conditions favoring the growth of resident Firmicutes, or that there is a direct input of Firmicutes into the soil from the manure.
+- When inorganic nitrogen was applied, a clear distinction across two sampling stages of members from all phyla, except for Chloroflexi and Fibrobacteres, was observed, suggesting a decrease in community stability over time.
+- 16S rRNA Gene-Predicted Functional Composition in the Rhizosphere Although 16S rRNA gene-predicted functional alpha diversity based on Shannon index did not vary significantly as previously shown, growth stage had major effects on the structural composition of predicted functions than fertilization regime (Two-Way PERMANOVA, Stage: F = 13.061, p = 0.0001; Treatment: F = 4.4602, p = 0.0002) ( Figure 6 ).
+- Young seedlings showed a higher abundance of predicted functions related to energy metabolism, whereas ABC transporters are much more abundant in the rhizosphere of older plants ( Figure 7A ).
+- The addition of inorganic N affected predicted functional structure of rhizosphere samples, which became evident when looking at the 3rd axis of the PCoA plot ( Figure 6 ).
+- In general, rhizosphere samples not receiving any sources of inorganic N were enriched in predicted functions related to the metabolism of terpenoids and polyketides and energy metabolism, such as the pathways of methane and nitrogen metabolism.
+- On the other hand, rhizosphere samples receiving both medium and high levels of inorganic N were enriched in predicted functions related to metabolism of other amino acids and carbohydrates.
+- FIGURE 6 PCoA plots based on 16S rRNA gene-predicted functions for rhizosphere bacterial communities of wheat grown in soils under different fertilization (orange = organic N, gray = zero N, turquoise = medium inorganic N, and dark blue = high inorganic N), collected at two stages (4 and 10 weeks).
+- (A) – comparison between two developmental stage (rhizosphere collected after 4 weeks and rhizosphere collected after 10 weeks); (B) – comparison between addition of inorganic N, with “no inorganic N” group represented by rhizosphere samples from organic N and zero N treatments and “inorganic N,” representing rhizosphere samples from both medium and high inorganic N treatments.
+- The results clearly show that fertilizer treatment influenced bulk and wheat rhizosphere soil bacterial community structure.
+- However, until now, little was known about their effect on the wheat rhizosphere community and associated 16S rRNA gene-predicted functional diversity.
+- When analyzing each fertilization treatment separately, temporal shifts in community structure were more pronounced in the rhizosphere, than in the bulk soil, the implication being that there is a temporal selection of the rhizosphere microbiome, though it is unclear if this is driven by the plant or microbial community.
+- The FYM soil and rhizosphere samples were very similar for both time points indicating that organic amendment provided the most stable system.
+- This might be due to the improved soil properties, nutrients and structure ( Karami et al., 2012 ; Ai et al., 2015 ), or through addition of persistent spore forming Firmicutes to soil.
+- The bulk soil at this site has previously been assessed ( Zhalnina et al., 2013 ), and so we chose to focus on rhizosphere samples in this study.
+- It is widely known that several factors influence rhizosphere bacterial community structure, such as soil type, plant species, season, climate, agricultural management and practices ( Buée et al., 2009 ).
+- Rhizosphere bacterial communities receiving different N treatments were clearly distinct from each other, however, it is not possible to assign these changes to direct or indirect effects of long-term fertilization practices or a combination of both.
+- Fertilizers can directly influence the rhizosphere microbiome through the provision of nutrients, however indirect effects are also likely to be important and include alterations of soil characteristics such as pH ( Zhang et al., 2017 ) and the plant’s response to fertilizer application via adjusted root architecture, which could provide altered microbial niche colonization sites ( Geisseler and Scow, 2014 ).
+- Modulation of the rhizosphere community structure might also be due to fertilizer-induced changes in composition and/or quantity of root exudates ( Zhu et al., 2016 ).
+- It is well established that some compounds are imperative for legume-rhizobia symbiosis ( Menéndez et al., 2017 ) and arbuscular mycorrhizal associations with plants ( Basu et al., 2018 ) and although these examples are for secondary metabolite-mediated communication between some plant hosts and specific members of the soil microbiome, application of high levels of nitrogen fertilizers negatively influence their establishment ( Grillo et al., 2016 ; Verzeaux et al., 2017 ).
+
+## PRJNA601112 (wheat) 2020 
+TITLE: Wheat dwarfing influences selection of the rhizosphere microbiome.
+DOI: 10.1038/s41598-020-58402-y  PMCID: PMC6989667
+- We studied the effect of these changes on root traits and on the assembly of rhizosphere bacterial communities by comparing eight wheat cultivars ranging from tall to semi-dwarf plants grown under field conditions.
+- Rhizosphere bacterial communities from tall cultivars were distinct from those associated with semi-dwarf cultivars, with higher differential abundance of Actinobacteria, Bacteroidetes and Proteobacteria in tall cultivars, compared with a higher differential abundance of Verrucomicrobia, Planctomycetes and Acidobacteria in semi-dwarf cultivars.
+- Taken together, results suggest that the development of semi-dwarf plants might have affected the ability of plants to recruit and sustain a complex bacterial community network in the rhizosphere.
+- 23 , studying the impact of root system architecture on rhizosphere and root microbiome, found that fine roots harboured higher microbial richness than secondary and primary roots of nicotiana cultivars.
+- The selective breeding of wheat cultivars led to structural changes in wheat 24 , 25 , which could also have affected associated microbial communities.
+- We hypothesize that wheat breeding has affected root morphological traits, impacting bacterial community structure, diversity and 16S rRNA gene-predicted functions in the wheat rhizosphere.
+- We tested this hypothesis by comparing the rhizosphere bacterial communities from a range of tall and semi-dwarf wheat plants grown under field conditions.
+- Material and Methods Rhizosphere sampling of wheat accessions A “heritage wheat” experiment at Rothamsted Research consisted of hexaploid wheat varieties planted in triplicate in 1 m 2 plots randomly designed with approximately 350 seeds per plot.
+- Three plants at flowering stage were harvested from each plot in July (2014), and rhizosphere soil was collected by gently discarding loose soil and vigorously shaking the roots inside a polythene bag to release tightly attached soil, which was considered as rhizosphere 16 .
+- Rhizosphere soil was homogenized, and a 5 g subsample was taken and stored at −80 °C prior to soil DNA extraction.
+- Root morphological traits Wheat seeds were surface sterilised following the protocol by Robinson et al .
+- Analysis of root morphology was performed according to Bai et al .
+- Soil DNA extraction and quantification For each sample, DNA was extracted from 0.25 g of rhizosphere soil using the MoBio PowerSoil™ DNA Isolation Kit (Carlsbad, CA, USA).
+- DNA purity and concentration were determined by NanoDrop spectrophotometry (Thermo Scientific, Wilmington, DE, USA) as well as a Qubit 2.0 Fluorimeter using ds DNA HS assay kit (Thermo Fisher).
+- Statistical analyses of alpha diversity indexes were performed in R as described by Pérez-Jaramillo et al .
+- Phylogenetic molecular ecological networks (pMENs) were visualised using Cytoscape (v.3.4.0) 42 .
+- Results and Discussion Effect of wheat breeding on root morphological traits Breeding process appears to have altered some root traits, especially root diameter and specific root length (SRL).
+- Effect of breeding process on bacterial structure, richness, diversity and differential recruitment of bacterial taxa Bacterial communities from the wheat rhizosphere were mainly represented by Proteobacteria (36–41.7%), followed by Actinobacteria (12.1–16.1%), Bacteroidetes (11.1–16%) and Acidobacteria (8.7–13%) (Supplementary Fig.
+- The PCoA plot shows rhizosphere bacterial communities from tall cultivars differ from those associated with semi-dwarf cultivars (PERMANOVA, F = 0.827, p = 0.0001), with the first PCoA axis corresponding to 22.47% of the variation (Fig.
+- Figure 1 PCoA based on Bray-Curtis similarity distance matrix showing the structure of wheat rhizosphere bacterial communities associated with tall (dark red, red and pink) and semi-dwarf cultivars (green and blue).
+- 2, 29.3% of OTUs belonging to the phylum Proteobacteria were significantly more abundant in the rhizosphere of tall cultivars, as opposed to 8.6% associated to semi-dwarf cultivars (Fig.
+- Figure 2 Doughnut charts showing the values (%) of differentially abundant OTUs grouped at phylum level, from a total of 140 detected among tall and semi-dwarf cultivars.
+- Tall cultivars also showed a higher percentage of differentially abundant OTUs belonging to the phyla Bacteroidetes (16.4%), Actinobacteria (12.9%) and Gemmatimonadetes (1.4%).
+- On the other hand, semi-dwarf cultivars showed a larger proportion of OTUs belonging to the phyla Verrucomicrobia (7.9%), Acidobacteria (2.9%), Planctomycetes (2.1%) and Chloroflexi (1.4%).
+- Additionally, OTUs differentially abundant and assigned to Armatimonadetes and Nitrospirae were only observed in semi-dwarf cultivars (0.7% in both cases) and significantly more OTUs assigned to Cyanobacteria and FBP were only detected in association with tall cultivars (0.7% and 2.1%, respectively).
+- The rhizospheres of semi-dwarf cultivars are enriched in members belonging to the phyla Acidobacteria and Verrucomicrobia, which are typically more associated with bulk soil rather than the wheat rhizosphere 16 .
+- Although some differentially recruited OTUs within tall rhizospheres have been assigned to genera commonly related to plant growth promotion, these abilities are normally strain-specific, thus caution must be taken when analysing the results.
+- Table 2 Proteobacteria genera assigned to OTUs which were found to be enriched in the rhizosphere of tall and semi-dwarf cultivars.
+- The correlation that the rhizosphere of short plants with decreased gibberellin sensitivity is associated with an increased colonisation of bacteria normally associated with bulk soil and a decrease of microbial phyla associated with plant growth promotion, suggests that gibberellin sensitivity influences the composition of the root microbiome.
+- It is known that some microbes, such as PGP members of Rhizobiaceae family 61 as well as some Sphingomonas spp 53 .
+- produce this hormone, and we find these bacteria to be differentially more abundant in tall cultivar rhizospheres.
+- Furthermore, microbes have been shown to be capable of producing a range of phytohormones 65 .
+- It will be interesting to determine if the plant breeding process has influenced the plant hormone status for other classes of phytohormones including abscisic acid, auxins, brassinosteroids, ethylene, jasmonates, salicyclic acid and strigolactones, as there is a strong interaction among them 66 and whether their levels influence microbiome composition.
+- 67 showed that even though soil type dramatically changed the composition of root exudates, domestication and breeding also had major effects on root exudates in the rhizosphere of ten tetraploid wheat genotypes.
+- Effect of wheat breeding on key rhizosphere taxa and network complexity We found that for both tall and semi-dwarf networks, zero network hubs were identified and that most nodes were categorised as peripherals (Fig.
+- Connectors were also detected in both cases, however, semi-dwarf cultivars displayed only four connectors, identified as belonging to genera Asticcacaulis and Pseudohongiella , both from phylum Proteobacteria, genus Luedemannella (Actinobacteria) and one Acidobacteria genus (RB41).
+- Members of the phylum Proteobacteria were found to be the most prominent putative keystone taxa, accounting for more than 30% of all module hubs and connectors in both tall and semi-dwarf cultivar networks.
+- Module hub and connector OTUs have been proposed as putative keystone taxa and ecological generalists, critical for maintaining community structure and function; peripherals on the other hand being considered isolated specialists 41 , 69 – 74 .
+- As such, Proteobacteria seem to be critical in maintaining the structure and functionality of bacterial communities in wheat rhizosphere for both tall and semi dwarf cultivars and these results are in accordance with data provided by Oberholster et al .
+- 71 , who also found Proteobacteria to be important keystone taxa for sorghum and sunflower rhizospheres.
+- Figure 3 Classification of nodes (OTUs) to identify putative keystone OTUs within rhizosphere networks from tall (A) and semi-dwarf (B) cultivars.
+- Node topologies are placed into four categories: module hubs ( Zi &gt; 2.5) are highly connected nodes within modules; connectors ( Pi &gt; 0.62) are nodes responsible for connecting modules; network hubs ( Zi &gt; 2.5 and Pi &gt; 0.62) are highly connected nodes within the entire network and peripherals ( Zi &lt; 2.5 and Pi &lt; 0.62) are nodes connected in modules with few outside connections.
+- Each node (dot) represents an OTU and each colour indicates one respective phylum.
+- Phylogenetic molecular ecological networks (pMENs) were obtained for both tall and semi-dwarf cultivars and the overall structure of each pMEN is presented in Supplementary Table S1 .
+- This index ranges from 0 to 1, with values close to 1 indicating a highly-connected graph 41 .
+- In the present study, tall cultivars showed bacterial lower diversity than semi-dwarf cultivars as well as a more complex bacterial network structure in the rhizosphere.
+- The third module in tall cultivars show one module hub (OTU 575 – classified as belonging to the genus Chryseobacterium ) which has previously been described in the rhizosphere of wheat [14, 82;], and these bacteria have been shown to display plant growth-promotion 82 and are enriched in the presence of 2,4-DAPG-producing species, such as Pseudomonas fluorescens 83 .
+- When comparing both networks, only two OTUs (601 and 118) assigned to the genus RB41 (Blastocatellaceae family from the phylum Acidobacteria) were commonly found and were identified as keystone species.
+- Effect of wheat breeding on 16S rRNA gene-predicted functions NSTI values obtained for 16S rRNA gene-predicted functions on rhizosphere soil samples are on average 0.1679 ± 0.013 for all samples and this value is in accordance to what is observed for soils 44 and is lower when compared to other rhizosphere soils 86 .
+- Rhizosphere samples collected from tall cultivars, on average have a NSTI value of 0.1534 ± 0.007 which is lower than NSTI value obtained from the rhizosphere of semi-dwarf cultivars (0.1766 ± 0.006).
+- Seven 16S rRNA gene-predicted pathways were significantly enriched in rhizosphere bacterial communities of tall cultivars, as opposed to nine pathways enriched in the rhizosphere of semi-dwarf cultivars (Fig.
+- The breeding process may have affected the quality and quantity of root exudates, impacting predicted functions in the rhizosphere.
+- When analysing specific KOs, tryptophan metabolism was also predicted to be enriched in bacterial communities from the rhizosphere of tall cultivars (Fig.
+- 4B ) and this suggests higher production of indole-3-acetic acid (IAA) hormone, as tryptophan is the main precursor for IAA biosynthesis, acting as a signalling molecule between plants and microbes as well as for plant growth promotion 88 .
+- It could also mean that tall wheat plants are secreting more tryptophan upon colonization by specific bacterial groups 89 .
+- 16S rRNA gene-predicted functions of streptomycin, novobiocin, tetracycline and vancomycin biosynthesis were significantly enriched in the rhizosphere of semi-dwarf cultivars (Fig.
+- 4B ) and this might have some relation to the decrease in keystone taxa which resulted in a more hostile, less coordinated environment compared with tall cultivars, where microbes compete with one another in a less structured manner to gain access to rich nutrients in the rhizosphere.
+- Figure 4 Statistical comparison using Welch’s t-test between the 16S rRNA-predicted functions of rhizosphere samples associated to tall and semi dwarf cultivars using Benjamini-Hochberg FRD correction (p &lt; 0.05), showing the significant pathways ( A ) and specific selected KOs ( B ).
+- Collectively, our results showed that wheat breeding from tall to semi-dwarf plants resulted in plants less able to select and sustain a complex rhizosphere.
+- We also thank Bilateral BBSRC-Embrapa grant on “Exploitation of the rhizosphere microbiome for sustainable wheat production” (BB/N016246/1); “Optimization of nutrients in soil-plant systems: How can we control nitrogen cycling in soil?” (BBS/E/C/00005196) and “S2N – Soil to nutrition – Work package 1 – Optimizing nutrient flows and pools in the soil-plant-biota system” (BBS/E/C/000I0310).
+- Alison Lovegrove from Plant Sciences department at Rothamsted Research for providing wheat seeds and for allowing rhizosphere collection from wheat plants in the field.
+- Caihong Bai from Plant Sciences department at Rothamsted Research for kindly showing how to set up and analyse root morphological traits of wheat seedlings.
+- Identification of QTLs associated with seedling root traits and their correlation with plant height.
+- Root traits and phenotyping strategies for plant improvement.
+- Community structure, species variation, and potential functions of rhizosphere-associated bacteria of different winter wheat (Triticum aestivum) cultivars.
+- Inorganic nitrogen application affects both taxonomical and predicted functional structure of wheat rhizosphere bacterial communities.
+- Land management and microbial seed load effect on rhizosphere and endosphere bacterial community assembly in wheat.
+- Long-term irrigation affects the dynamics and activity of the wheat rhizosphere microbiome.
+- Endophytic bacterial community composition in wheat (Triticum aestivum) is determined by plant tissue type, developmental stage and soil nutrient availability.
+- The wheat microbiome under four management strategies, and potential for endophytes in disease protection.
+- Phytobiomes J.
+- Linking rhizosphere microbiome composition of wild and domesticated Phaseolus vulgaris to genotypic and root phenotypic traits - scripts for statistical analysis and graphs.
+- Impact of root system architecture on rhizosphere and root microbiome.
+- Rhizosphere.
+- doi: 10.1016/j.rhisph.2018.02.003.
+- The role of root exudates and allelochemicals in the rhizosphere.
+- Taxonomic diversity of bacteria associated with the roots of modern, recent and ancient wheat cultivars.
+- Physiological Breeding II: A Field Guide to Wheat Phenotyping .
+- Wheat seed embryo excision enables the creation of axenic seedlings and Koch’s postulates testing of putative bacterial endophytes.
+- Impacts of repeated glyphosate use on wheat-associated bacteria are small and depend on glyphosate use history.
+
+## PRJNA1189047 (wheat) 2026 
+TITLE: Synthetic bacterial community colonizes wheat roots grown in soil and mimics the assembly pattern of a field community in a cultivar dependent manner.
+DOI: 10.1093/ismeco/ycag028  PMCID: PMC12978650
+- Hence, we developed a SynCom consisting of 13 different strains from 13 genera with varying phenotypes originating from the roots of winter wheat ( Triticum aestivum cv.
+- Published by Oxford University Press on behalf of the International Society for Microbial Ecology.
+- In the rhizosphere, this is primarily due to the high chemical complexity [ 6 ] and microbial diversity [ 7 ].
+- The seed carries the starting members of the rhizosphere microbiome, yet the largest proportion originates from the soil [ 8 , 9 ], with the initial assembly of the rhizosphere community being primarily driven by stochastic effects such as dispersal and drift [ 10 ].
+- SynCom studies have been used to elucidate plant-microbe interactions on Arabidopsis thaliana [ 14–16 ], Lotus japonicus [ 15 ], maize [ 17 ] and tomato [ 18 ] revealing interesting results of priority effects [ 14 , 15 ], the importance of bacterial-fungal interaction in pathogen suppression [ 18 ], and the identification of Enterobacter cloacea as a keystone species in the maize rhizosphere [ 17 ].
+- Despite the importance of these studies for fundamental understanding of mechanisms involved in root-microbe interactions, they have been performed solely in media [ 19 ], gnotobiotic systems [ 15 , 20 , 21 ] or artificial soil mixtures [ 18 ], thereby omitting the complexity of soil with varying niches, physical hindering for motility and chemical gradients.
+- While SynComs do not represent the full microbial diversity of a given environment, individual and rhizo-compatible strains can be used as representatives for a genus in studies of rhizosphere community assembly, as carbon utilization spectrum and growth rate are important factors governing bacterial success and deterministic outcomes in plant colonization [ 27 , 28 ], and is strongly conserved at the genus level [ 29 ], even though high microdiversity is found within genera colonizing the rhizosphere [ 30 ].
+- Recent studies have shown that even closely related wheat genotypes assemble rhizosphere microbial communities differently [ 30 , 32 ].
+- These genera comprised both rare and core members of the wheat rhizosphere [ 31 ].
+- A top-down approach for designing our SynCom, with the aim to mirror the complexity of the community in the wheat rhizoplane, was then used for strain selection based on two criteria: (i) High abundance in rhizoplane/rhizosphere communities based on previously published data from the same wheat genotype [ 32 , 33 ] ( Table 1 ), (ii) rare taxa, due to their potential important role in microbial communities [ 34 ].
+- The two genera, Pseudomonas and Arthrobacter , were included as they were classified as core members of the wheat rhizosphere [ 31 ].
+- The SynCom strains’ abilities of phosphate solubilization, phytate degradation, nitrate reduction and siderophore production were determined ( Supplementary methods ).
+- Day 14 (Guan et al., 2024; n = 5) Day 142 (Zervas et al., 2022; n = 10) Genus Relative abundance (%) Rank abundance Relative abundance (%) Rank abundance Flavobacterium 0.09 78 6.3 1 Pedobacter ND 3.7 6 Pararhizobium 0.4 39 1.91 9 Bacillus 7.9 2 0.73 24 Stenotrophomonas 0.31 44 0.57 31 Pseudomonas 1.5 11 0.50 34 Microbacterium 0.27 52 0.20 77 Variovorax ND 0.14 95 Arthrobacter 1.0 16 0.10 126 Paenarthrobacter 0.07 83 0.07 167 Ensifer ND 0.04 259 Agrobacterium ND ND Peribacillus ND ND Total 11.5 14.2 Rank abundance of the SynCom genera found in the total community.
+- The field is classified as a sandy loam soil, and composed of 164 g kg −1 clay, 173 g kg −1 silt, 333 g kg −1 fine sand, 312 g kg −1 coarse sand and 17 g kg −1 organic matter [ 36 ].
+- After collection the soil was lightly dried and exposed to gamma radiation (2 × 18 kGy, 10 MeV electron beam) at Sterigenics A/S, Denmark, to avoid the release of phytotoxins through heating, and stored at room temperature in sealed plastic bags until use.
+- Gamma irradiated soil (sieved 4 mm) was mixed with sand of grain size of 0.4–0.9 mm (Dansand, Denmark) in a 3:2 soil:sand ratio.
+- The sand was dried for 24 h at 105°C and autoclaved twice at 121°C for 15 min prior to mixing.
+- Subsequently, the Alpha diversity (Shannon index) was determined using the plot_richness function phyloseq v1.40 [ 45 ].
+- Beta diversity was calculated using Bray–Curtis dissimilarities with the avgdist() function in vegan v.
+- The difference in Bray–Curtis dissimilarities within groups between SynCom and NatCom inoculated plants were compared using a Wilcoxon rank-sum test, and corrected for multiple testing with Bonferroni correction.
+- The selected strains were tested for various phenotypic traits to ensure a diverse functional potential of relevance for plant-microbe interactions ( Table S1 , Figs S3 – S5 ).
+- In addition, none of the six genera, Agrobacterium, Microbacterium, Paenarhtrobacter, Pedobacter, Pseudomonas and Stenotrophomonas ) were detected in the gamma-irradiated soil.
+- This is despite an observed high diversity of Pseudomonas seed endophytes ( Table S3 ).
+- The SynCom community decreases in variability over time The alpha diversity (Shannon index) determined based on all ASVs (i.e.
+- Despite the initial difference in diversity between SynCom and NatCom inocula, no difference in alpha diversity between NatCom and SynCom treated plants was observed at any of the sampling days, although the variation among replicates was higher for NatCom inoculated samples ( Fig.
+- Figure 4 (A) BrayCurtis dissimilarities of 16S rRNA amplicons among replicates of SynCom (blue) or NatCom (brown) communities at the four sampling days.
+- (B) PCoA plot showing beta-diversity of bacteria at 7 (circles), 14 (triangles), 21 (squares) and 28 (plus) days after sowing in SynCom (blue) or NatCom brown) based on Bray–Curtis dissimilarities (ASV level).
+- While Massilia was not found in the soil, we isolated seed endophytic Massilia ( Table S3 ).
+- Overall, our data show that despite a lower alpha diversity of the inoculated SynCom compared to the NatCom ( Fig.
+- Furthermore, the data indicate that seed endophytes comprise a large proportion of the rhizoplane microbiome during early plant development, before SynCom members are recruited and colonize the roots.
+- The fifth and sixth column specify P -values and associated false discovery rates for scientific hypothesis of equal signs (first 9 rows) and different signs (last 4 rows).
+- Expectedly, the alpha diversity was higher in the field soil than in the SynCom or NatCom inocula ( Fig.
+- This was also true for the alpha diversity if the rhizoplane communities of both cultivars grown in the field at all sampling time points ( Fig.
+- Previous studies using single strains in gnotobiotic systems with wheat, barley and maize have shown that there is a maximum colonization potential, even without competition from other than seed endophytes [ 54 ].
+- Bacillus is a known wheat seed endophyte [ 55 ], but was also present in the gamma-irradiated soil.
+- Similarly, Pedobacter, although not found in the soil, has been identified as a seed endophyte in barley [ 56 ].
+- This suggests that seed endophytes of Bacillus and Pedobacter had the ability to preempt niche space from the SynCom strains [ 57 ].
+- Contrastingly, Pseudomonas and Stenotrophomonas strains were not outcompeted by seed endophytes from the same taxa [ 58 ].
+- Seed endophytic and copiotrophic Massilia [ 59 ] are thus hypothesized to use early seed and root exudates resulting in niche pre-emption, and affect the colonization of fast-growing Pseudomonas , but this warrants further studies.
+- Given the low abundance of bacteria in the gamma-irradiated soil, and that SynCom members were actively growing, we conclude that seed endophytes are more important for the development of the rhizoplane microbiome than taxa present in the gamma-irradiated soil in the current experiment.
+- While this might have implications for plant responses, a strong colonization stability at the genus level enables studies on more intimate intra-species variation and its impact on plant physiology possible.
+- This finding of different temporal dynamics of bacterial genera between two cultivars emphasizes the difficulties in generalization based on plant-microbiome studies even within a plant species.
+- The rhizosphere microbiome: significance of plant beneficial, plant pathogenic, and human pathogenic microorganisms .
+- New Phytol 2015 ; 206 : 1196 – 206 .
+- 10.1111/nph.13312 25655016 3.
+- The chemical interaction between plants and the rhizosphere microbiome .
+- Understanding the impact of cultivar, seed origin, and substrate on bacterial diversity of the sugar beet rhizosphere and suppression of soil-borne pathogens .
+- Assembly patterns of the rhizosphere microbiome along the longitudinal root Axis of maize (Zea mays L.) .
+- Synthetic microbiota reveal priority effects and keystone strains in the Arabidopsis phyllosphere .
+- Phytobiomes J 2024 ; 8 : 155 – 67 .
+- Synthetic bacterial community derived from a desert rhizosphere confers salt stress resilience to tomato in the presence of a soil microbiome .
+- Synthetic community improves crop performance and alters rhizosphere microbial communities .
+- New Phytol 2023 ; 239 : 752 – 65 .
+- 10.1111/nph.18943 37149890 25.
+- Microbial alliances: unveiling the effects of a bacterial and fungal cross-kingdom SynCom on bacterial dynamics, rhizosphere metabolites, and soybean resilience in acidic soils .
+- New Phytol 2025 ; 245 : 496 – 502 .
+- 10.1111/nph.20250 39501565 27.
+- Growth rate is a dominant factor predicting the rhizosphere effect .
+- Pseudomonas taxonomic and functional microdiversity in the wheat rhizosphere is cultivar-dependent and links to disease resistance profile and root diameter .
+- Influence of plant genotype and soil on the wheat rhizosphere microbiome: evidences for a core microbiome across eight African and European soils .
+- The potential of Pseudomonas fluorescens SBW25 to produce viscosin enhances wheat root colonization and shapes root-associated microbial communities in a plant genotype-dependent manner in soil systems .
+- mSphere 2024 ; 9 : e00294 – 24 .
+- 10.1128/msphere.00294-24 38904362 PMC11288004 33.
+- Diversity and structure of bacterial communities in different Rhizocompartments (rhizoplane, rhizosphere, and bulk) at flag leaf emergence in four winter wheat varieties .
+- Where less may be more: how the rare biosphere pulls ecosystems strings .
+- Performance of 16s rDNA primer pairs in the study of rhizosphere and Endosphere bacterial microbiomes in metabarcoding studies .
+- ggplot2: Elegant Graphics for Data Analysis .
+- mSphere 2024 ; 9 : e00354 – 23 .
+- 10.1128/msphere.00354-23 PMC10900887 38251877 45.
+- Phyloseq: an R package for reproducible interactive analysis and graphics of microbiome census data .
+- J Pharmacokinet Biopharm 1987 ; 15 : 657 – 80 .
+- Berns AE , Philipp H , Narres H-D .
+- Effect of gamma-sterilization and autoclaving on soil organic matter structure as studied by solid state NMR, UV and fluorescence spectroscopy .
+- Transmission of synthetic seed bacterial communities to radish seedlings: impact on microbiota assembly and plant phenotype .
+- Colonization potential of bacteria in the rhizosphere .
+- Wheat seeds harbour bacterial endophytes with potential as plant growth promoters and biocontrol agents of fusarium graminearum .
+- Debray R , Herbert RA , Jaffe AL .
+- Seed endophytic bacterial profiling from wheat varieties of contrasting heat sensitivity .
+- Stochastic processes shape the biogeographic variations in core bacterial communities between aerial and belowground compartments of common bean .
+- Phytopathology 2023 ; 113 : 1369 – 79 .
+
+## PRJNA1301106 (wheat) 2026 
+TITLE: Characterization of DBP contamination in a soil-wheat system and variety-specific tolerance associated with rhizosphere microbial communities.
+DOI: 10.1186/s12870-026-08762-w  PMCID: PMC13237972
+- Phthalate esters (PAEs) are a class of widely prevalent environmental pollutants that pose a serious threat to farmland ecosystems and agricultural product safety.
+- The results of this study showed that dibutyl phthalate (DBP) and di(2-ethylhexyl) phthalate (DEHP) were the main PAEs in wheat field soils.
+- Rhizosphere bacterial community structure of RC69 remained stable under DBP stress, but significant shifts in ZM7698, which was manifested in the decrease in the abundance of key taxa such as Proteobacteria and Pseudomonas, and the enrichment of DBP-tolerant taxa such as Gemmatimonadetes.
+- Functional prediction analysis indicated that DBP stress significantly altered the potential ecological functions of rhizosphere bacteria in ZM7698, especially those associated with carbon and nitrogen cycling.
+- This study provides a theoretical basis and a potential technical approach for harnessing rhizosphere microbial regulation to enhance crop stress resistance, offering a promising strategy for the safe utilization of contaminated soils and the clean production of agricultural products.
+- Di-n-butyl phthalate (DBP), one of the most common plasticizers in the PAEs family, has been listed as a priority control pollutant by both the United States Environmental Protection Agency (USEPA) and the China National Environmental Monitoring Center [ 2 , 3 ].
+- Studies have shown that DBP can be widely distributed in soil, water, and sediments through pathways such as atmospheric deposition, surface runoff, and sewage discharge [ 5 ].
+- In terms of plants, DBP can inhibit seed germination [ 8 ], destroy root ultrastructure [ 9 ], interfere with photosynthesis [ 10 ], and reduce crop quality [ 11 ].
+- Previous studies have confirmed that DBP exposure is associated with endocrine disruption [ 18 ], thyroid dysfunction [ 19 ], male reproductive impairment [ 20 ], fetal growth retardation [ 21 ], and pulmonary histological lesions [ 22 ], posing a severe challenge to public health.
+- Rhizosphere microbial communities have been regarded as the “second genome” of plants.
+- For example, upon sensing organic pollutants, plant leaves generate long-distance reactive oxygen species (ROS) signals to actively recruit beneficial rhizosphere microbiota, thereby enhancing plant resistance [ 25 ].
+- DEHP stress can specifically enrich PAE-degrading microbial communities in the rhizosphere, driving the formation of complex bacterial interaction networks and thereby improving the degradation efficiency of phthalate esters in soil [ 26 ].
+- In addition, some studies have shown that rhizosphere microorganisms such as Bacillus [ 29 ], Pseudomonas [ 30 ], and Gordonia [ 31 ] can degrade DBP to help plants alleviate stress.
+- Therefore, exploring DBP resistance among wheat varieties and its links to rhizosphere microbial communities is key to understanding plant adaptation to DBP pollution.
+- However, most of these studies focused on physiological responses of single varieties, overlooking the microbiological mechanisms underlying varietal differences in DBP resistance.
+- We hypothesize that different wheat varieties exhibit varying tolerance to DBP, and that the stability and functional integrity of the rhizosphere microbial community are key determinants of DBP tolerance in wheat.
+- In this study, the farmland in central Henan Province was taken as the research object, aiming to: (1) Evaluate the characteristics of DBP pollution in the soil-wheat system and tolerance differences among varieties; (2) Analyze the response mechanisms of rhizosphere microbial communities to DBP stress in a tolerant cultivar (RC69) and a sensitive cultivar (ZM7698); (3) Identify key microbial taxa involved in DBP resistance.
+- This study revealed the synergistic mechanism of wheat variety-microbial interaction against DBP stress for the first time, providing a theoretical basis for enhancing the resistance of sensitive varieties through rhizosphere microbial regulation, which is of great significance for ensuring food security.
+- “Pingdingshan” and “Xuchang” are two cities in Henan Province, China Determination of PAEs content The concentrations of six PAEs (including DMP, DEP, DBP, BBP, DEHP, and DnOP) in soil and wheat grains were determined using gas chromatography-mass spectrometry (GC-MS).
+- GC-MS analysis was performed using a fused-silica capillary column (30 m × 0.25 mm × 0.25 μm) with a 5% phenyl/95% dimethyl polysiloxane stationary phase.
+- Two treatments were set up: (1) Control group: 5 mL of pH 6.0 deionized water was added in per dish; (2) DBP treatment group: 5 mL of 50 g/L DBP was added.
+- This concentration was determined based on preliminary experiments using a range of DBP concentrations (1, 5, 10, 25, 50, and 100 g/L), in which clear phenotypic differences were observed only at concentrations ≥ 50 g/L.
+- The physicochemical properties of the soil were as follows: pH 7.93, organic matter 12.12 g/kg, total nitrogen 0.87 g/kg, total nitrogen 0.87 g/kg, total potassium 14.25 g/kg, alkali-hydrolyzable nitrogen 76.54 mg/kg, available phosphorus 11.51 mg/kg, available potassium 125.20 mg/kg, Readily decomposable organic carbon 519.22 mg/kg, soil protein 2.53 mg/kg, and DBP content 0.21 mg/kg.
+- Environmental conditions were strictly controlled throughout the experiment: the temperature was maintained at 22℃, the relative humidity was controlled at 60%, and the photoperiod was 14/10 hours (light/dark).
+- High-throughput sequencing Rhizosphere soil samples were collected following the method previously described by Yang et al.
+- Total soil DNA was extracted from 18 rhizosphere samples (3 replicates per treatment) using the UltraClean Soil DNA Isolation Kit (Mobio Laboratories, Carlsbad, CA, USA) according to the manufacturer’s instructions.
+- High-throughput sequencing was performed on the Illumina MiSeq platform (Shanghai Majorbio Bio-pharm Technology Co., Ltd).
+- Based on the taxonomic information, statistical analysis of the microbial community structure was carried out at the taxonomic levels of phylum, class, order, family, genus and species.
+- Data analysis In the R environment (version 4.2.3), β diversity (based on Bray-Curtis dissimilarity PCoA) was calculated using the “phyloseq 1.36.0” package.
+- Co-occurrence networks were constructed in R (v4.3.0) using the igraph package (v1.5.0) based on significant pairwise correlations (Spearman’s |ρ| &gt; 0.6, FDR-adjusted p &lt; 0.05) between microbial features.
+- The relative abundance data of differential microbes were standardized using Z-scores, and heatmaps were generated using the pheatmap package in R software (version 4.2.3).
+- Conventional bar charts, stacked plots, and scatter plots were generated using GraphPad Prism 8.
+- The results showed that DBP and di(2-ethylhexyl) phthalate (DEHP) were the main pollutants, accounting for over 75% of the total PAEs (Fig.
+- Note: Data show the percentage proportions of six priority-controlled phthalate esters (PAEs) (DBP, DEHP, DnOP, BBP, DMP, and DEP) relative to total PAEs in surface soils (0–20 cm) collected from 156 representative wheat fields in central Henan Province Accumulation of PAEs in the aboveground tissues of wheat The detection results showed that PAEs contaminants were detected in all samples of wheat aboveground tissues collected from 156 sampling sites.
+- The different letters above the bars indicate significant difference, LSD test, P &lt; 0.05 Analysis of microbial community structure in the rhizosphere soil of DBP-tolerant and DBP-sensitive wheat varieties To explore the microbiological mechanism underlying the differential responses to DBP stress between the tolerant variety RC69 and the sensitive variety ZM7698, the rhizosphere microbiome under different DBP concentration treatments was analyzed by Illumina high-throughput sequencing in this study.
+- Correlation network analysis revealed that the rhizosphere microbiota of wheat variety RC69 maintained a bacterial-dominant structure (the proportion of bacteria in the high-connectivity nodes was &gt; 50%) after DBP treatments.
+- Principal component analysis (PCA) demonstrated that the β diversity of rhizosphere bacteria in variety RC69 was significantly affected by planting effects and almost unaffected by DBP treatment (Fig.
+- 7 C); There was no significant separation of rhizosphere soil fungi in all treatments of the two varieties (Fig.
+- In summary, the rhizosphere bacterial community of the tolerant variety RC69 exhibited greater stability, while DBP stress significantly changed the rhizosphere bacterial community structure of the sensitive variety ZM7698.
+- Note: ( A ) Principal components analysis based on Bray-Curtis dissimilarity of 16S rDNA gene amplicon sequences (V4-V5 region) for variety RC69.
+- B Principal components analysis based on Bray-Curtis dissimilarity of fungal ITS gene amplicon sequences (ITS1 region) for variety RC69.
+- C Principal components analysis based on Bray-Curtis dissimilarity of 16S rDNA gene amplicon sequences (V4-V5 region) for variety ZM7698.
+- D Principal components analysis based on Bray-Curtis dissimilarity of fungal ITS gene amplicon sequences (ITS1 region) for variety ZM7698.
+- Blank, not planting; CK-RC, RC69 rhizosphere soil without DBP treatment; Low-RC, RC69 rhizosphere with low concentration DBP treatment; High-RC, RC69 rhizosphere with high concentration DBP treatment; Low-ZM, ZM7698 rhizosphere with low concentration DBP treatment; High-ZM, ZM7698 rhizosphere with high concentration DBP treatment.
+- Adonis results (R², p) shown in each panel are based on comparisons among CK, Low, and High only (Blank not included) On this basis, the bacterial community structure of rhizosphere soil of wheat variety ZM7698 under different treatments was further analyzed.
+- At the phylum level, the top three dominant bacterial phyla in the control group were Proteobacteria, Gemmatimonadetes, and Bacteroidetes, while in the low DBP and high DBP treatment groups, Acidobacteria replaced Bacteroidetes to rank among the top three (Fig.
+- These results indicate that DBP stress was associated with significant changes in the abundance of dominant bacterial taxa in the rhizosphere of the sensitive wheat variety ZM7698.
+- 8 Abundance analysis of soil bacteria at phylum level and genus level.
+- Note: ( A ) Abundance analysis of soil bacteria at phylum level; ( B ) Abundance analysis of soil bacteria at genus level.
+- Blank, not planting; CK-ZM, not treated with DBP; Low-ZM, low DBP treatment; High-ZM, high DBP treatment Differential microorganisms and differential biomarkers under DBP stress A total of 121 significantly differentiated microbial genera were identified by comparing the rhizosphere microbial communities of wheat variety ZM7698 under different DBP concentration treatments (Fig.
+- These results demonstrate that the abundance of rhizosphere soil microorganisms in ZM7698 varies significantly under different DBP concentrations.
+- Note: ( A ) Heatmap showing the relative abundance of differential microorganisms in the plant rhizosphere under different DBP treatments.
+- The SIMPER analysis quantified the major taxa that drove the microbial community differences between the control group and treatment group, revealing that the Proteobacteria (average contribution 2.80%) and Gammaproteobacteria (average contribution 2.68%) were the key phylum and class that distinguished the DBP-contaminated group from the control group (Fig.
+- Response of rhizosphere soil bacterial community function to DBP stress in wheat variety ZM7698 Functional prediction analysis based on FAPROTAX was performed to infer the potential ecological functions of rhizosphere bacterial communities in the DBP-sensitive wheat variety ZM7698.
+- Results showed that DBP stress significantly altered the predicted functional profiles of the rhizosphere bacterial community.
+- In addition to plastic degradation, several other functional bacterial groups exhibited significantly higher abundance under high DBP stress, including aliphatic non methane hydrocarbon degradation, fumarate respiration, iron respiration, knallgas bacteria, nitrite ammonification, nitrate reduction, and nitrate ammonification (Fig.
+- These results indicate that DBP stress not only affects the composition of the rhizosphere microbiome, but also influences the ecological potential of the rhizosphere soil.
+- Note: The image shows the functional differences in the rhizosphere bacterial community of wheat variety ZM7698 under DBP stress.
+- From a physicochemical perspective, DEHP and DBP possess relatively high molecular weights, low water solubility, and low volatility, making them difficult to biodegradation in soil [ 41 , 42 ].
+- These results are consistent with previous studies on the phytotoxicity of DBP to wheat [ 8 , 32 ] and further elucidate, at the varietal level, the diversity of crop responses to such pollution stress.
+- This phenomenon suggests a possible tolerance mechanism in RC69 involving rhizosphere-assisted reduction of DBP uptake and rapid transport of DBP to leaf tissues for vacuolar sequestration, thereby alleviating root toxicity.
+- Given the role of rhizosphere microbial communities in plant stress resistance [ 47 ], we investigated whether the differential tolerance of wheat varieties to DBP is associated with shifts in their rhizosphere microbiota.
+- Co-occurrence network analysis revealed that under DBP stress, the tolerant variety RC69 maintained a bacterial-dominated and structurally stable rhizosphere microbial community.
+- Previous studies have shown that bacteria-dominated rhizosphere microbial communities are often associated with healthy plants, whereas an increased fungal proportion may indicate stress response or disease occurrence [ 48 – 50 ].
+- Therefore, the maintenance of a bacteria-dominated rhizosphere microbial environment in RC69 may be associated with its DBP tolerance.
+- PCA analysis further confirmed the stability of the rhizosphere microbial community in the tolerant variety RC69.
+- In contrast, the rhizosphere bacterial community of ZM7698 was significantly affected by DBP treatment.
+- One possible explanation is that, compared with bacterial cell walls, fungal cell walls possess a more complex and denser structure (e.g., rich in chitin and β‑glucans), which may act as an effective barrier against hydrophobic DBP molecules and reduce their toxicity toward fungal communities.
+- In-depth analysis of the sensitive variety ZM7698 revealed distinct successional changes in its rhizosphere bacterial community under DBP stress.
+- At the phylum level, the relative abundance of Acidobacteria increased, displacing Bacteroidetes as the dominant group—a shift potentially linked to DBP-induced soil acidification [ 51 ], given the well-documented acid-tolerant nature of Acidobacteria [ 52 ].
+- The former has been reported to disappear from the rhizosphere under DBP stress [ 53 ], while the decline of the latter may be attributed to the inhibition of its metabolic activity by DBP.
+- The Simper analysis further quantified the key driver taxa and identified Proteobacteria, Gammaproteobacteria, and Pseudomonas as the primary phylum, class, and genus distinguishing the DBP-contaminated group from the control group, indicating that they may play an important role in DBP stress response.
+- DBP contamination not only altered the species abundance of the soil microbial community but also affected its ecological functions in the rhizosphere.
+- Functional profiles predicted in this study suggested that DBP stress was associated with significant shifts in the metabolic functions of microbial communities, particularly those related to nitrogen and carbon cycling (Fig.
+- Additionally, the abundance of functional bacteria involved in aliphatic non-methane hydrocarbon degradation, fumarate respiration, and iron respiration also increased notably, indicating that DBP stress may promote the metabolic activity of certain anaerobic or facultative anaerobic microorganisms.
+- Conclusion This study demonstrates that wheat varieties exhibit significant differences in their tolerance to DBP stress, and that these differences are closely related to their genetic backgrounds and the stability of their rhizosphere microbial communities.
+- Under DBP stress, the tolerant variety RC69 maintained stable rhizosphere microbial community structure and related ecological functions, whereas the sensitive variety ZM7698 exhibited significant disruption.
+- This study also identified key differential microbial taxa associated with DBP tolerance, laying a foundation for subsequent functional validation and targeted regulation.
+- Future research should focus on elucidating the ecological functions of these taxa and exploring synthetic biology strategies to engineer rhizosphere microbial communities, thereby improving crop resistance to DBP contamination.
+- Giuliani A Zuccarini M Cichelli A Khan H Reale M Critical review on the presence of phthalates in food and evidence of their biological impact Int J Environ Res Public Health 2020 17 16 5655 10.3390/ijerph17165655 32764471 PMC7460375 Giuliani A, Zuccarini M, Cichelli A, Khan H, Reale M.
+
+## PRJNA1169405 (wheat) 2025 
+TITLE: Seed-borne bacteria drive wheat rhizosphere microbiome assembly via niche partitioning and facilitation.
+DOI: 10.1038/s41564-025-01973-1  PMCID: PMC12055584
+- Reproducible, natural plant-associated microbiomes can help disentangle microbial dynamics across time and space.
+- Here, using a sequential propagation strategy, we generated a complex and reproducible wheat rhizosphere microbiome (RhizCom) to study successional dynamics and interactions between the soil and heritable seed-borne rhizosphere microbiomes (SbRB) in a microcosm.
+- Using 16S rRNA sequencing and genome-resolved shotgun metagenomics, we find that SbRB surpassed native soil microbes as the dominant rhizosphere-associated microbiome source.
+- SbRB genomes were enriched in host-associated traits including degradation of key saccharide (niche partitioning) and cross-feeding interactions that supported partner strains (niche facilitation).
+- 981 npgopen Nature Microbiology Nat Microbiol PMC12055584 12055584 12055584 40140705 10.1038/s41564-025-01973-1 Seed-borne bacteria drive wheat rhizosphere microbiome assembly via niche partitioning and facilitation Garrido-Sanz Daniel 1 ✉ Keel Christoph 1 ✉ 1 Department of Fundamental Microbiology, University of Lausanne, Lausanne, Switzerland ✉ Corresponding author.
+- Main Plant-associated microbiomes carry a wealth of functions that are intrinsically related to the growth and health of the host 1 – 4 and collectively contribute to the functioning of the plant holobiont 5 .
+- In agroecosystems, the rhizosphere microbiome (that is, rhizobiome) plays a critical role in crop productivity 6 , 7 , and approaches to manipulate it hold great promise for meeting increasing agricultural demands without resorting to harmful chemical fertilizers and pesticides.
+- This is not surprising, as soil and rhizosphere microbiomes are among the most complex environments on Earth 13 , 14 , making them particularly challenging for mechanistic studies.
+- Owing to the diffusion of root exudates into the adjacent soil, soil-dwelling bacteria have long been considered the predominant source of rhizosphere microbes.
+- However, recent studies have emphasized that seed-transmitted bacteria are also an important source of the rhizobiome 26 – 28 .
+- Upon germination, seed bacteria may leave the seed tissues and become part of the new plant rhizobiome, that is, seed-borne rhizosphere bacteria (SbRB).
+- In this study, we developed a sequential wheat rhizobiome propagation approach to obtain a stable and reproducible species-rich rhizosphere natural community (RhizCom) resulting from the coalescence of two microbiome sources: the soil microbiome and heritable SbRB transmitted via seeds.
+- Functional analyses revealed the enrichment of plant-interaction traits in the root-associated communities, as opposed to the broader metabolic diversity observed in the soil community.
+- Results Sequential succession drives phylum-specific selection To obtain a tractable wheat rhizobiome, we performed six successive cycles of microbiome propagation in the rhizosphere of wheat ( Triticum aestivum cv.
+- After 7 days of plant development, the rhizosphere was collected, and a rhizosphere cell suspension was obtained and used to re-inoculate the next cycle (Fig.
+- A strong shift from the initial soil microbiome composition was observed, caused by the selection of bacteria mainly belonging to the phyla Proteobacteria and Bacteroidota, and to a lesser extent some members of Firmicutes and Verrucomicrobiota (Fig.
+- 2 ), consistent with a stabilization of phylogenetic diversity (Spearman correlation, R = −0.15, P = 0.49) and colony-forming unit (c.f.u.) counts (Fig.
+- 1h ) and other alpha diversity indices was observed (Supplementary Fig.
+- These data demonstrate the establishment of a stable and diverse wheat rhizosphere community (RhizCom) under the microcosm conditions used, consisting of 464 amplicon sequence variants (ASVs) belonging to 126 distinct genera (Supplementary Table 2 ).
+- The reproducibility of the RhizCom was validated by re-growing the cryopreserved RhizCom at −80 °C in the wheat rhizosphere, which had a similar taxonomic composition, number of ASVs and Shannon diversity as the community of the last propagation cycle (Fig.
+- 1 Sequential succession of a wheat rhizosphere microbiome.
+- a , Experimental design of the microcosm to study the coalescence of soil and seed-borne rhizosphere bacteria (detailed in Extended Data Fig.
+- c , Clustering of Bray–Curtis dissimilarities across sample replicates ( n = 4 per sample) showed a clear distinction of SbRB, soil, soil wash and succession cycles.
+- d , PCoA based on Bray–Curtis dissimilarities across samples.
+- The phylogenetic tree was built using ASVs with a total mean ( n = 4) relative abundance ≥0.005%.
+- enumeration of bacteria on R-2A agar per gram of soil (soil wash n = 28) or rhizosphere (cycle 1 n = 20; cycle 2 n = 21; cycle 3 n = 22; cycle 4 n = 23; cycle 5 n = 15; cycle 6 n = 20; recovered n = 8; SbRB n = 16).
+- g , h , Measures of Faith’s phylogenetic diversity ( g ) and Shannon diversity ( h ) across samples.
+- Inset plots show Spearman correlations between alpha diversity measurements and succession cycles (red line, mean values; dots, replicates ( n = 4)).
+- Both the soil wash and the soil extract were introduced into sterile microcosms consisting of glass tubes containing a soil matrix (0.5-4 mm silt).
+- After seven days of plant growth and microbiome development, the rhizospheres (roots and attached soil matrix) were collected, and the microbial cells were washed.
+- The resulting rhizosphere wash was used to reinoculate the next propagation cycle, to extract total DNA for 16S rRNA amplicons and metagenome shotgun sequencing, and to enumerate c.f.u.
+- The rhizosphere wash obtained at the end of the sixth propagation cycle contained the microbial community considered as the replicable rhizosphere community (RhizCom).
+- Seed endophytes that were able to leave the seed tissues and establish in the wheat rhizosphere in the absence of the soil wash inoculum, were considered the seed-borne rhizosphere bacteria (SbRB).
+- These results demonstrate that SbRB dominate the rhizosphere assembly during early niche development, which can be attributed to a pioneering effect as they are the first to arrive in the developing rhizosphere environment.
+- Dots represent ASVs coloured by phylum and sized according to their relative abundance.
+- 1b and Supplementary Table 3 ), further emphasizing that the overall RhizCom taxonomic composition remains stable after recovery (Fig.
+- Statistical differences between samples were assessed based on Bray-Curtis dissimilarities using ANOSIM (Analysis of Similarities), using 9999 permutations.
+- The results emphasized the enrichment of genes involved in biofilm formation, motility and carbohydrate metabolism in the RhizCom, whereas the soil was characterized by genes involved in the biodegradation and metabolism of a wide range of compounds (Fig.
+- b , Percentage of the total number of reads mapped to MAGs.
+- Phylogenetic tree based on maximum-likelihood (ML) of concatenated conserved amino acid markers, expanding 38,640 aligned positions and using 100 rapid bootstrap inferences followed by a thorough ML search for the best-scoring tree.
+- Seven MAGs lacking sufficient marker gene sequences for phylogenetic inference were discarded.
+- These results suggest that SbRB initiate the assimilation of disaccharides in the wheat rhizosphere, which can then be utilized by a larger number of RhizCom members.
+- This metabolic specialization probably explains their early dominance in the RhizCom, allowing SbRB to efficiently exploit key resources in the developing rhizosphere niche, preemptively consuming simple saccharides for later arrivals.
+- While recent research highlights the superior role of native natural microbiomes over synthetic communities in supporting key plant functions 36 , limitations in obtaining reproducible natural plant-associated microbiomes challenge our ability to experimentally test microbiome manipulation strategies and gain insight into the fundamental principles governing microbial interactions and community dynamics.
+- This is consistent with previous microbiome steady states achieved after sequential growth in the rhizosphere of different host plants 20 , their phyllosphere 37 or soil microbiomes 19 , suggesting robust environmentally mediated microbiome selection across hosts and habitats.
+- 1f ), favouring the proliferation of copiotrophs 38 .
+- The resulting RhizCom was resilient to cryopreservation and regrowth on wheat roots, effectively maintaining a stable and reproducible rhizosphere community.
+- The dominance of seed-transmitted bacteria in the rhizobiome of various young plants has been observed previously 28 , with their influence varying across different soil microbiome compositions 43 , and probably reflects instances of priority effect where pioneer members of the seed microbiota strongly shape the root-associated community 44 , 45 .
+- 6 Priority effects of heritable seed-borne bacteria drive early assembly of the wheat rhizosphere microbiome.
+- Representation of the processes that occur during early assembly of the wheat rhizosphere microbiome.
+- This early colonization leads to the depletion of readily available nutrients in the rhizosphere (niche preemption), preventing early colonization by soil-dwelling bacteria.
+- The resulting accumulation of disaccharide metabolism by-products, glucose and fructose, by SbRB facilitates the colonization of the wheat rhizosphere by both soil and seed-borne bacteria.
+- In addition, the biosynthesis of the vitamins nicotinate and riboflavin by SbRB supports the establishment of auxotrophic bacteria, promoting community coalescence and increasing the complexity of the rhizosphere microbiome.
+- In the soil community, enriched functions characteristic of oligotrophic bacteria 41 , 42 such as Actinobacteria or Planctomycetes, reflected their broad energy metabolism and secondary metabolite production (Fig.
+- In contrast, the RhizCom exhibited a functional profile dominated by enrichment in transcription, signal transduction and other traits characteristic of metabolically active copiotrophs 38 , 50 .
+- In addition, traits required for successful colonization and resource competition in the rhizosphere were enriched in the RhizCom, including biofilm formation, motility, or carbohydrate and amino acid metabolism 51 – 53 (Supplementary Fig.
+- The biosynthesis of extracellular polymeric levan may have additionally supported the effective colonization of the rhizosphere 54 by SbRB (Fig.
+- 5 )—disaccharides commonly exuded by plant roots or produced during cellulose degradation 53 —emphasizes their role as early metabolic specialists, particularly Pantoea and Paenibacillus .
+- As competition for primary resources increases with later-arriving bacteria, specialized disaccharide metabolism by established SbRB would have allowed them to persist in the rhizosphere through niche partitioning.
+- This sequence of niche partitioning and facilitation by saccharide metabolism allows SbRB to maintain their dominance in the rhizosphere at later stages of plant development.
+- This study highlights the key role of SbRB in shaping early rhizobiome assembly, as demonstrated by their ability to facilitate the growth of other rhizosphere bacteria through disaccharide metabolism (Extended Data Fig.
+- Priority effects and niche facilitation through saccharide metabolism of seed-borne bacteria were key determinants for the assembly of the rhizosphere community, highlighting the processes that drive primary succession during early habitat development.
+- The soil matrix, which served as a substrate for plant root and microbiome development, comprised 20 g of 0.5–4 mm silt that had been sieved and autoclaved twice (120 °C, 15 min).
+- The resulting supernatant was filtered through 0.22 µm cellulose acetate filters (Dutscher) and autoclaved twice, and its final pH was 6.48 ± 0.03.
+- The bacterial inoculum was either an initial soil wash containing a bacterial suspension extracted from the soil, or a rhizosphere wash obtained after each re-inoculation cycle (see below).
+- The microcosms were incubated in a Percival PGC-7L2 plant growth chamber at 22/18 °C, 16/8 h light/dark photoperiod (light intensity, 160 μE m −2 s −1 ) and 70% relative humidity.
+- Roots with the adhering soil matrix were cut off at the point of emergence from the seed, representing the rhizosphere, which also encompasses the rhizoplane.
+- The rhizospheres of four plants were pooled and weighed.
+- The samples were then centrifuged at 300 × g for 1 min to pellet soil matrix debris, and the resulting supernatants were considered the rhizosphere wash, which was used for total DNA extraction, c.f.u.
+- The re-inoculation solution was prepared by mixing 10 ml of the rhizosphere wash of 4 replicates (total of 40 ml of rhizosphere wash), which was then centrifuged at 4,500 × g for 5 min.
+- The microcosms were maintained in a Percival PGC-7L2 plant growth chamber at 22/18 °C, 16/8 h light/dark photoperiod (160 μE m −2 s −1 light intensity) and a relative humidity of 70% for 7 days.
+- After 7 days, the rhizosphere wash of pools of 4 plants was recovered and used for c.f.u.
+- enumeration of bacteria, aliquots of the rhizosphere wash were serially diluted in MM and plated on R-2A plates.
+- For DNA extraction, 10 ml of the rhizosphere wash was centrifuged at 7,000 × g for 15 min to pellet bacterial cells, which were cryopreserved at −20 °C until DNA extraction (see below).
+- Finally, another 10 ml of the 4 rhizosphere washes of all 4 rhizosphere pools were combined into a single suspension, which was centrifuged at 7,000 × g and the supernatant discarded.
+- A total of six propagation cycles were performed, after which the final rhizosphere wash was used for c.f.u.
+- The cryopreserved wheat rhizosphere community stored at −80 °C was recovered by thawing and centrifuging two aliquots at 7,500 × g for 1 min to pellet the cells, and then washing the pellet twice with MM.
+- To recover the seed-borne rhizosphere bacteria (SbRB) community, 16 microcosms were set up for a cycle (7 days) of plant growth without addition of soil inoculum.
+- After 7 days, the rhizospheres were collected, pooled by 4 and processed as described above.
+- Samples were spiked with 25% PhiX control DNA and paired-end sequenced using an Illumina MiSeq v.3 instrument running for 600 cycles.
+
+## PRJNA548437 (wheat) 2019 
+TITLE: The Impact of Soil-Applied Biochars From Different Vegetal Feedstocks on Durum Wheat Plant Performance and Rhizospheric Bacterial Microbiota in Low Metal-Contaminated Soil.
+DOI: 10.3389/fmicb.2019.02694  PMCID: PMC6916200
+- Nevertheless, the mechanisms associated with an improved plant biomass and soil microbiome in low metal-contaminated soils are still unclear.
+- In this study, the influence of biochar on soil physico-chemical properties, plant performance, and rhizosphere microbiota in durum wheat was investigated at the above- and belowground levels.
+- Seven weeks after seed germination, (1) the physico-chemical properties of soil, biochars, and mixtures were assessed; (2) the fresh and dry weight of aboveground plant tissues and roots and other morphometric traits were measured; and (3) metabarcoding of the 16S rRNA bacterial gene was performed on rhizosphere soil samples.
+- Rhizosphere bacterial microbiota showed variation in alpha diversity only due to treatment; on the other hand, the differential analysis showed consistent variation among samples with significant effects on amplicon sequence variant (ASV) abundance due to the specific biochar treatment as well as the genotype.
+- Biochar may have variable effects on (i) soil properties, (ii) soil biota, including microbiota ( Lehmann et al., 2011 ), (iii) plant growth and crop yield ( Biederman and Harpole, 2013 ; Jefferey et al., 2015 ; Pandit et al., 2018 ; Sun et al., 2019 ), (iv) roots ( Brennan et al., 2014 ; Prendergast-Miller et al., 2014 ; Xiang et al., 2017 ) and the rhizosphere microbiome ( De Tender et al., 2016 ; Kolton et al., 2017 ), and (v) crop resistance to disease ( Elad et al., 2011 ; Frenkel et al., 2017 ).
+- Biochar has also been proved to be effective in the remediation of soils with both heavy metal and organic pollutants ( Brennan et al., 2014 ; Zama et al., 2018 ), playing a critical role in reducing ecological and human health risks associated with heavy metal contamination.
+- These variable microbial responses are controlled by multiple environmental factors like types and rates of biochar amendment, the initial edaphic conditions, land use and management regimes, and vegetation types.
+- Concerning microbial abundance and activities, pH is one of the soil chemical properties that have a major influence ( Lehmann et al., 2011 ).
+- Also, the cultivar-specific response of the bacterial community to soil-applied biochars in the rhizosphere of certain plant species needs to be further investigated.
+- Moreover, biochar addition to a nutrient-poor, slightly acidic loamy sand pot soil had little effect on durum wheat yield in the absence of mineral fertilization, while it produced a 20–30% increase in grain yield at the highest mineralization rate ( Albuquerque et al., 2013 ).
+- Until now, the effect of soil-applied biochars from different stock biomasses on rhizosphere microbiota, durum wheat plant performance, and soil properties in low metal-contaminated soil has not been investigated.
+- In the present study, two different biochars (i.e., wood and wheat straw), both manufactured at a high pyrolysis temperature (700°C), and two durum wheat varieties exhibiting different behavior and traits, thus reflecting the level of influence of the plant genotype to the biochar treatment, were used with the aim of assessing the effect of biochar type and/or durum genotype on the diversity and composition of microbiota associated with rhizosphere soil, soil properties, and plant growth.
+- This study was designed to establish the relationship of biochar-induced changes in rhizosphere bacterial community structure with soil nutrient composition and the growth promotion of durum wheat in a comprehensive fashion.
+- It had 2.2% SOM and a negligible amount of Pb and Zn, with a total content of both metals of up to 100 ppm; it is classified as sandy loam soil according to U.S.D.A.
+- The soil texture was 8.7% clay (&lt;2 μm), 34.8% silt (2–50 μm), and 56.5% sand (0.05–2 mm); the bulk density (ρ) was 1.21 g cm –3 , and the soil porosity was 0.58, as presented in Jačka et al.
+- Their morpho-physiological characteristics, their tolerant/resistant behavior with respect to major biotic and abiotic stresses, and the main qualitative information regarding them are reported in Supplementary Table S2 in Supplementary Material S2 .
+- Plant seeds were kindly provided by the Società Italiana Sementi (SIS), which describes Duilio as a good-yielding variety in most kinds of soil, an early and highly rustic wheat, very widespread, and reports for Marco Aurelio an excellent productivity, high protein content, high yellow index in semolina, wide adaptability, and tolerance to Septoria.
+- The climatic conditions set in the greenhouse during this experiment were: 24°C/18°C day/night temperature, 70% relative humidity, and a 16 h photoperiod.
+- After planting, 100 g of the washed inert silica sand (&gt;2 mm) was placed over the soil of each pot to minimize water evaporation.
+- Plants were checked regularly, and their phenological phases were assessed on the Feekes scale throughout the experiment.
+- First, bulk soil and soil-biochar mixtures were collected from all of the pots for their chemical-physical characterization at the final time of the experiment (T f ).
+- Third, six biological replicates, randomly chosen out of the nine at the beginning of the experiment, were used for rhizosphere sampling for metagenomics analyses.
+- X-ray diffraction was used in order to study the presence of crystalline phases in the biochar samples.
+- Each soil sample was air dried, homogenized, and again sieved (&lt;2 mm) to remove any residue of silica sand or plant roots.
+- Determination of pH was measured in distilled water and a KCl suspension at a 1:5 ( w / v ) ratio (according to the ISO 10390:2005 standard for soil quality) using a pH meter (inoL a b ® pH 7310, WTW, Germany).
+- CEC was determined using the 0.1 M BaCl 2 (1:5 0 w / v ) protocol ( Carter and Gregorich, 2008 ).
+- Determinations of pH and EC in pore water were performed using standard equipment, as reported above.
+- Major inorganic anions + cations were determined using a Dionex ICS-5000 ion chromatography system (Dionex, United States) and inductively coupled plasma optical emission spectrometry (ICP-OES).
+- At T f , morphometric traits of the plants, namely the PH from the base of the stem up to the end of the emerging spike, FLL, and maximum width (FLMW), were measured in cm .
+- Rhizosphere Sampling for Metagenomics Analysis After the removal of the silica sand on the soil surface with a spatula, pot plants (2 varieties × 4 treatments × 6 replicates, for a total of 48 plants) were turned upside down on filter paper.
+- The entire root (belowground tissue) containing tightly adhering soil was put in a 15-ml Falcon tube containing 10 ml autoclaved 0.9% ( w / v ) sodium chloride (NaCl) solution and then shaken at 50 rpm for 20 min at room temperature in a multirotator (multiRS-biosan) to free root-associated bacterial cells.
+- The derived pellet was highly enriched in root-associated bacteria and stored at −80°C until DNA extraction.
+- DNA Extraction and PCR Amplification DNA was extracted from 500 mg rhizosphere soil samples using a FastDNA ® SPIN Kit for Soil in combination with a FastPrep-24 TM 5G homogenizer (MP Biomedicals), according to the manufacturer’s instructions.
+- The extracted soil gDNA was run on a 1.0% agarose gel and quantified using both a Nanodrop ND-1000 spectrophotometer (NanoDrop Technologies, Wilmington, DE, United States) and a Qubit 4 Fluorometer (Invitrogen by Thermo Fisher Scientific Inc.) ( Supplementary Material S4 ) for quality-quantity check.
+- For each of the 48 collected rhizosphere samples, we performed two independent DNA extractions, and then we pooled them in an equimolar ratio, obtaining a composite root-associated DNA sample for each plant.
+- Fold changes were shrunk using the adaptive shrinkage estimator from the ‘ashr’ package ( Stephens, 2016 ).
+- For the taxonomic distribution of consistent ASVs, samples and taxa were clustered using the unweighted pair group method with arithmetic mean (UPGMA) based on the Bray–Curtis distance.
+- Linear regression was carried out to inspect the relation between the abundance and persistence of bacterial ASVs, whereas one-way analysis of variance (ANOVA) was performed on alpha diversity to inspect the effect of genotype and treatment.
+- Alpha diversity values were inspected without applying any transformation, whereas abundance data were log-transformed before analysis.
+- Consistent taxa (and samples) were clustered using the unweighted pair group method with arithmetic mean (UPGMA) based on the Bray–Curtis distance.
+- A Pearson correlation (bivariate) analysis was performed to determine the existence of a correlation among the average values of the Shannon and Inverse Simpson indexes and the chemical characteristics of the soil (pH, EC, CEC, TC, TOC, TN, and C/N).
+- The results of our study confirm that biochar amendment influences several of the features analyzed related to soil properties, plant growth, and rhizosphere bacterial microbiota ( Figure 1 ), as reported in detail in the three sections below.
+- FIGURE 1 Schematic representation of the main effects of the biochar amendment observed in soil properties, plant growth, and rhizosphere bacterial richness.
+- Effect of Biochar Amendment on Soil Chemical Properties As expected from the physical and chemical features reported in Supplementary Table S1 in Supplementary Material S1 , the two different biochars used exhibited different behavior.
+- On the other hand, they presented a very similar diffraction pattern, with broad peaks at about 3.85 Å, 2.09 Å, and 1.20 Å, which are generally associated with disordered carbons ( Keiluweit et al., 2010 ).
+- The initial pH in water (5.17 at T 0 in the soil alone) showed more than a unit of increase in all of the samples at the end of the experiment (T f ) ( Supplementary Table S1 in Supplementary Material S1 ).
+- The CEC value increased in all samples at T f with respect to the initial soil control, and a higher increase was related to the samples amended with activated wood chip biochar (average CEC value for B1+ samples was 6.02 ± 0.23 cmol/kg).
+- Total phosphorus (TP) was not reported in Table 1 because it was undetectable in all samples.
+- Values in brackets represent available form of the elements using 0.01 M CaCl 2 ; a values containing Ca coming from 0.01 M CaCl 2 ; EC is electrical conductivity; CEC is cation exchange capacity; TC is total (organic plus inorganic) carbon; TOC is total organic carbon; TN is total nitrogen; C/N is the ratio between carbon content and nitrogen content.
+- The values for pH and EC obtained from the pore water samples were comparable with those from the soil samples.
+- Moreover, the contents of dissolved phosphate anions in pore water were very low ( Table 2 ).
+- Responses of Plant Growth and Biomass Production to the Presence of Biochar in Soil At the final time of the experiment (T f ), the phenological stage for all plants according to the Feekes scale of wheat development was assessed at 10, corresponding to boot exposure at the end of stem extension and before heading.
+- As additional traits for the evaluation of plant growth performance, PH, FLL, and maximum width (mFLW) were also measured at the end of the experiment (T f ).
+- Concerning PH, even though exhibiting different heights in the control situation, lower in Duilio and higher in Marco Aurelio, both cultivars showed a similar positive influence from biochar treatment; indeed, the height increases resulting from B1− in a sharper fashion ( p &lt; 0.003 in V1 and p &lt; 0.004 in V2) and B2− in a stronger fashion ( p &lt; 0.000 in both V1 and V2) were highly significant ( Figure 4 , black bars).
+- FIGURE 4 Effect of genotype and treatment on plant height (PH, up) and flag leaf length (FLL, down) in Duilio (V1, on the right ) and Marco Aurelio (V2, on the left ).
+- Lower case letters refer to PH and upper case to FLL.
+- B1– BB1+ B1−V Measured plant growth traits V1 V2 V1 V2 V1 V2 tAGFW − − − − + + tAGDW − − − − + + tBGFW − − − + + + tBGDW − − − − − + PH + + − − + + FLL − + − − − + mFLW N.A.
+- Effect of Biochar Soil Amendment on Rhizosphere Bacterial Community Structure and Diversity To study the composition of bacterial communities in the rhizosphere samples, we used 16S rRNA amplicon sequencing.
+- The ASVs of bacteria belonging to the phyla Proteobacteria, Verrucomicrobia, Acidobacteria, Bacterioides, Actinobacteria, and Firmicutes were the most commonly present, as reported in Figure 5B .
+- FIGURE 5 Abundance of the 16S rRNA gene ASVs in the rhizosphere samples.
+- All ASVs were collapsed at the Phylum level and then plotted.
+- Each bar reports the number of reads assigned for each sample colored according to the Phylum attribution.
+- Alpha diversity was calculated to gain further insights into the complexity of the rhizosphere bacterial communities.
+- The inverse Simpson index was also used: alpha-diversity among treatments, independently on the genotypes, appears to be significantly lower under B1− treatment and to be kept almost stable under B1+ and B2− treatments, these last not varying with respect to the control ( Figure 6A ).
+- In contrast, beta diversity showed a significant effect of treatment as well as genotype, with no significant interaction effect (permutational multivariate analysis of variance using distance matrices with 1000 permutations on the Bray–Curtis index; p = 0.001, p = 0.0009, p = 0.054, respectively).
+- FIGURE 6 Rhizosphere bacterial diversity analysis.
+- (B) Principal coordinate analysis (PCoA) based on the Bray–Curtis index.
+- Differential abundance analysis showed variation in the rhizosphere microbiome due to the treatment used (B1−, B1+, and B2−) with respect to the control as well as between plant genotypes (V2 vs .
+- In particular, the biodiversity loss in B1− samples was confirmed by the reduction of numerous ASVs, especially those related to the classes of Alpha-, Beta-, and Gammaproteobacteria (Proteobacteria phylum), the classes of Cytophagia, Sphingobacteriia, and Flavobacteriia (Bacterioides phylum), and the class of Verrucomicrobiae (Verrucomicrobia phylum) ( Figure 7 , panel B1-/C).
+- The phylum attribution for each ASV is reported on the horizontal axis, whereas colors refer to the Class.
+- Colors are ordered based on the Phylum attribution to help the plot to be understood correctly.
+- Taxa (the rows on the heatmap) were marked with different colors according to Phylum attributions.
+- Colors on the far left of the plot refer to the Phylum attribution of each ASV.
+- The correlation analysis between the Shannon and the inverse Simpson index, chosen as biological indicators of the diversity of microbial communities in the soil rhizosphere ( Kim et al., 2017 ), and the chemical properties of the sampled soils highlighted a few significant strong negative associations ( p &lt; 0.05).
+- In particular, the rhizosphere α-diversity was inversely related to the TC content (Pearson r equals −0.735 with Shannon index and −0.801 with Inverse Simpson index), and also to the TN content (in this case, only with the Inverse Simpson index, Pearson r equals −0.755), as shown in Supplementary Table S9 in Supplementary Material S11 .
+- Discussion According to the research literature and also to experience, biochar amendment of soil may influence soil properties, plant physiology, and other environmental traits, including microbial composition at the levels of plant, soil, and rhizosphere.
+- Here, we focused our attention on three main features – soil chemical composition, plant growth in the early growth stage, and rhizosphere bacterial microbiome – and hypothesized that the likely effects of biochar may be different depending on the biochar and the plant genotype.
+- It is well established that the physicochemical properties of biochar and, for instance, its effects on the environment are strictly linked to the feedstock material used for its manufacture ( Lei and Zhang, 2013 ; Shen et al., 2017b ).
+- Our results showed that the soil, plant, and rhizosphere microbiome are influenced by biochar addition, underlining the complexity of the effects of biochar and the resulting soil and plant reactions.
+- Biochar Amendment Increases Soil Carbon Content, pH, and CEC Our results confirm that biochar amendment has a broad influence on the physical and chemical properties of the soil.
+
+## PRJNA661129 (wheat) 2020 
+TITLE: Characterization and comparison of the bacterial communities of rhizosphere and bulk soils from cadmium-polluted wheat fields.
+DOI: 10.7717/peerj.10302  PMCID: PMC7648459
+- Rhizospheric bacteria play important roles in crop tolerance.
+- However, there is little experimental evidence which demonstrates how various cadmium concentrations affect the bacterial community in wheat fields including rhizosphere microorganisms and nonrhizosphere (bulk) microorganisms.
+- In this study, 16S rRNA amplicon sequencing technology was used to investigate bacterial communities in rhizosphere and bulk soils under different levels of pollution in terms of cadmium concentration.
+- Both the richness and diversity of the rhizosphere microorganism community were higher under nonpolluted soil and very mild and mild cadmium-contaminated soils than compared with bulk soil, with a shift in community profile observed under severe cadmium pollution.
+- This study suggests that cadmium imposes a distinct effect on bacterial community, both in bulk and rhizosphere soils of wheat fields.
+- Wheat 16S rRNA amplicon sequencing Cadmium Microbial community Rhizosphere National Key Research &amp; Development Program of China 2018YFD0800201 Graduate Practice innovation Program of Yangzhou University XSJCX19_096 This research was supported by the National Key Research &amp; Development Program of China (No.
+- Bacteria corresponding to two phyla (Proteobacteria and Firmicutes) were identified as being highly resistant to heavy-metal content in mines ( Zhao et al., 2019 ).
+- Research on plant–bacteria interactions revealed that plants can shape their rhizosphere bacterial communities and recruit environmental-stress-resistant bacteria ( Berendsen, Pieterse &amp; Bakker, 2012 ).
+- Dissection of the bacterial community in the rhizosphere of Baphicacanthus cusia (Nees) Bremek showed that it was remarkably different from that in the bulk soil, and B.
+- cusia can specifically recruit microbes from the bulk soil and host them in the rhizosphere ( Zeng et al., 2018 ).
+- The rhizosphere of rice-root-associated microbiomes was found to be distinct from the endosphere (root interior) and rhizoplane (root surface) ( Edwards et al., 2015 ).
+- It was reported that the shaping of rhizosphere correlated with wheat cultivars ( Mahoney, Yin &amp; Hulbert, 2017 ).
+- Therefore, a better understanding of the diversity of rhizobacteria comparing with those in nonrhizosphere soil (bulk soil) may be an important strategy to eliminate or reduce the effects caused by Cd in various environmental compartments.
+- In this study, the microbial responses to various concentrations of heavy-metal contamination were explored in terms of the composition, diversity, structure, and functional potential of bacterial communities in rhizosphere and nonrhizosphere soils through the sequencing of 16S rRNA gene amplicons.
+- A total of 74 sampling sites were set up to monitor soil physical and chemical properties ( Fig.
+- Within each field environment, rhizosphere and bulk soils were collected as described by Edwards et al.
+- Therefore, a total of 48 samples (4 fields X 6 replicate X 2 soil compartment of bulk or rhizosphere) were collected.
+- Loose soil on the surface of wheat ( Triticum aestivum L.) root was gently removed, and firmly attached soil was collected as rhizosphere soil.
+- Soil chemical characterization and Cd contaminant fraction analysis After the soil samples were air-dried, animal and plant residues were removed.
+- The soil pH value was then measured using a calibrated pH meter (Mettler-Toledo FiveEasy Plus, Columbus, USA) on the basis of an agricultural professional standard (NY/T 1377-2007).
+- Cation-exchange capacity (CEC) was determined using NaOAc flame photometry following the agricultural professional standard NY/T 295-1995.
+- Soil organic matter (SOM) was determined by the K 2 Cr 2 O 7 colorimetric method (agricultural professional standard NY/T1121.6-2006).
+- Total phosphorus (TP) and available phosphorus (AP) were extracted with 0.5 mol/L NaHCO 3 and measured using a spectrophotometer and the agricultural/forestry professional standards (NY/T 88-1988 and LY/T1232-2015).
+- Total nitrogen (TN) and hydrolyzable nitrogen (HN) were estimated according to agricultural/forestry professional standards (NY/T53-1987 and LY/T1228-2015).
+- Total Cd was determined by the graphite-furnace atomic-absorption spectrophotometry following China’s national standard (GB/T17141-1997).
+- Library preparation and sequencing Amplicon quality was visualized using gel electrophoresis, purified with AMPure XP beads (Agencourt), and amplified for another round of PCR.
+- Statistical analysis PD whole tree as well as Chao1 and Shannon indices were applied to evaluate alpha diversity.
+- Bray–Curtis distance was used to evaluate beta diversity in different soil samples.
+- All analyses, from chimera checking to alpha- and beta-diversity calculation, were performed using QIIME (1.8.0) ( Caporaso et al., 2010 ).
+- For Spearman’s correlation analysis, the Spearman correlation coefficient of the species and environmental factors were first calculated using the corr.test function of the psych packet in R, and significance was tested and visualized using the pheatmap function in the pheatmap package.
+- Results Cd geochemical parameters and concentration in sampling sites The parameter pH was first analyzed for all bulk soil samples, and results suggest that the soil was weakly acidic or close to neutral (pH 5.44–6.79).
+- Analysis of soil texture indicated that most of the wheat field was acidic silty clay loam (30 ± 9% clay, 54 ± 8% silt, 16 ± 4% sand).
+- The range of soil cation-exchange capacity (CEC) was 15.87–20.86 cmol kg −1 .
+- Soil total nitrogen (TN, 0.105–0.2 g/kg), hydrolytic nitrogen (HN, 122–349 g/kg), total phosphorus (TP, 0.047–0.087 g/kg), and available phosphorus (AP, 9.83–50.3 g/kg) were assessed ( Table S1 ).
+- Moreover, either total or exchangeable Cd in rhizosphere soil was lower than that in bulk soil, but only significant difference was found under severe pollution condition.
+- Good’s coverage estimator ranged from 0.91 to 0.93, indicating that the sequencing captured the dominant phylotypes ( Table S3 ).
+- 10.7717/peerj.10302/fig-1 Figure 1 Alpha-diversity comparisons of microbiota richness and diversity as measured by (A) Chao1 and (B) Shannon indices observed in the microbiota of bulk (black) and rhizosphere (grey) soils (six samples per each site).
+- In our study, the Chao1 and Shannon indices indicated a significant difference between rhizosphere and bulk soils.
+- 1B ) of rhizosphere microorganisms under CK, VMC, and MC pollution levels was higher than that of bulk microorganisms.
+- Interestingly, rhizosphere soils under severe Cd pollution conditions contained less bacterial-community richness and abundance than those of bulk soils.
+- With an increased pollution degree, the Chao1 and Shannon indices of rhizosphere microorganisms decreased, but the Chao1 and Shannon indices of bulk-soil microorganisms under severe pollution were higher than those of other soil conditions.
+- These results indicate that severe Cd pollution results in significant differences in the bacterial-community structure between bulk and rhizosphere soils.
+- A total of 7,470 and 7,541 operational taxonomic units (OTUs) were obtained on the basis of high-quality sequencing reads (97% sequence similarity) in bulk- and rhizosphere-soil samples, respectively ( Figs.
+- The Venn diagram shows that these OTUs shared 48.2%–68.1% similarity between bulk and rhizosphere soils under the same pollution levels, while 615–1,398 OTUs were only enriched in the bulk soils and 778–1,923 OTUs were unique to the rhizosphere soils ( Figs.
+- Overlaps between different contamination levels were determined for bulk and rhizosphere soil and further compared.
+- S3 , the Venn diagram showed that 2,238 core OTUs existed in the bulk soil, and 2654 core OTUs existed in rhizosphere soil ( Figs.
+- The trend of observed OTU numbers in the bulk group was SC (2130) &gt; CK (2004) &gt; VMC (1695) &gt; MC (1625); in rhizosphere soils, this trend was CK (2153) &gt; MC (1923) &gt; VMC (1863) &gt; SC (1835) ( Table S3 ).
+- Unique OTUs in rhizosphere soils were also observed, with 540(7.2%), 298(4%), 438(5.8%), and 461(6.1%) unique OTUs in the CK, VMC, MC, and SC groups, respectively.
+- 10.7717/peerj.10302/fig-2 Figure 2 Venn diagrams of shared operational taxonomic units (OTUs) between bulk and rhizosphere soils under different contamination levels.
+- Bacterial diversity and distribution in community structure between bulk and rhizosphere soils Beta diversity is an indicator of diversity in microbial communities among groups.
+- Principal co-ordinate analysis (PCoA) was performed to investigate separation patterns of microbial communities between bulk and rhizosphere soils.
+- First, using the Bray–Curtis similarity index, significant differences in beta diversity were observed between bulk and rhizosphere soil for the four groups ( P = 0.002, 0.06, 0.005, and 0.006, respectively; Fig.
+- Second, ADONIS statistics showed an R 2 value of 0.57 between bulk and rhizosphere soils at the CK site.
+- However, a higher R 2 value of 0.67–0.83 was found between bulk and rhizosphere soils at the three other polluted sites ( Fig.
+- These results not only suggest that microbial communities were distinct between bulk and rhizosphere soils, but also indicate that different degrees of Cd pollution have an enhanced effect on altering the diversity of microbial composition compared to the CK site.
+- In addition, PCoA-plot shows the difference among bulk soils or rhizosphere soils under various Cd concentrations.
+- In rhizosphere soils, PC1, PC2 and PC3 accounted for 48.64, 20.17 and 13.02%, respectively ( Fig.
+- Overall, these results indicate a clear division among bulk soils or rhizosphere soils.
+- 10.7717/peerj.10302/fig-3 Figure 3 Bray–Curtis distance principal co-ordinate analysis (PCoA) of bacterial communities with ADONIS statistics P -values ( P &lt; 0.01) between bulk and rhizosphere soils under various pollution levels.
+- Two different soil samples were separately colored, with the same coloring scheme applied to all four graphs.
+- To further analyze bacterial structure and composition, the relative bacterial abundance in bulk and rhizosphere soils at different taxonomic levels was examined.
+- At the phylum taxonomic level, Proteobacteria had the highest abundance in both bulk and rhizosphere soils under various pollution levels.
+- Species of Actinobacteria were the second most abundant bacteria in both bulk and rhizosphere soils, showing an increasing proportion in rhizosphere soil, especially in rhizosphere soil under SC conditions.
+- The microbiome in bulk and rhizosphere soils was characterized by a prominent Acidobacteria, Nitrospirae, Gemmatimonadetes, and Bacteroidetes ( Fig.
+- 10.7717/peerj.10302/fig-4 Figure 4 Bacterial-community composition between bulk and rhizosphere soils based on relative abundance of the top 15 bacterial phyla under various contamination conditions.
+- Bulk soil at the MC site had a significantly greater proportion of Acidobacteria, whereas it was mostly depleted in rhizosphere soil compared with that of bulk soil.
+- The reduction in the relative abundance of these phyla and classes under SC conditions across all contamination levels is consistent with the observation that microbial diversity decreases with an increase in pollution level ( Fig.
+- Bulk samples were clustered together but well separated from rhizosphere samples.
+- Especially, bacterial community composition in rhizosphere soil varied significantly under high Cd concentration compared with other rhizosphere soils as reflected by the axis 1.
+- The results suggested that the effect of higher concentration of total Cd and exchangeable Cd on the bacterial communities in rhizosphere soil was greater than that of bulk soil.
+- (A) Arrows, direction, and magnitude of heavy-metal parameters associated with bacterial-community structures at class taxa.
+- Arthrobacter , Flavisolibacter , Phenylobacterium , and Sphingomonas were significantly positively correlated with exchangeable Cd.
+- Functional-capacity profiling prediction of bulk and rhizosphere microbiomes under severe pollution conditions Linear-discriminant-effect size analysis (LEfSe) was used to evaluate differentially represented OTUs between bulk and rhizosphere soils under severe pollution conditions ( Fig.
+- Analysis revealed that at the severe pollution site, proportions of species corresponding to the genera Nitrospira , Ambiguous _ taxa , Sphingomonas , Anaeromyxobacter , and Haliangium were elevated in bulk soil, whereas most highly represented bacterial species in rhizosphere soil under severe pollution were Marmoricola , Nocardioides, and Sphingomonas .
+- Genera of Chitinophagaceae were found to predominate in rhizosphere soil, whereas genera belonging to Cystobacteraceae were found to predominate in bulk soil.
+- In addition, the differentially represented OTUs between bulk or rhizosphere soils under different pollution conditions were evaluated.
+- S6 and S7 , more taxes were found under server pollution conditions in rhizosphere, but less taxes were found under server pollution conditions compared with other conditions.
+- These results may indicate that the effect of server Cd on rhizosphere was greater.
+- 10.7717/peerj.10302/fig-6 Figure 6 Abundance histogram of major taxonomic units that were significant in bulk and rhizosphere soils under severe cadmium contaminations condition using linear-discriminant-effect size analysis (LEfSe).
+- (A) Cladogram of bacterial communities between bulk and rhizosphere soils under severe cadmium contamination.
+
+## PRJNA1037063 (wheat) 2024 
+TITLE: Long-term conservation tillage with reduced nitrogen fertilization intensity can improve winter wheat health via positive plant-microorganism feedback in the rhizosphere.
+DOI: 10.1093/femsec/fiae003  PMCID: PMC10847717
+- However, it is unclear how agricultural practices affect the rhizosphere microbiome, plant-microorganism interactions and crop performance under field conditions.
+- Shoot biomass, root exudates and rhizosphere metabolites, physiological stress indicators, and gene expression were analyzed together with the rhizosphere microbiome (bacterial/archaeal 16S rRNA gene, fungal ITS amplicon, and shotgun metagenome sequencing) shortly before flowering.
+- Compared to MP, the rhizosphere of CT winter wheat contained more primary and secondary metabolites, especially benzoxazinoid derivatives.
+- Potential copiotrophic and plant-beneficial taxa (e.g.
+- siderophore production, trehalose synthase, and ACC deaminase) were enriched in the CT rhizosphere, suggesting that tillage affected belowground plant-microorganism interactions.
+- In addition, physiological stress markers were suppressed in CT winter wheat compared to MP.
+- In summary, tillage practice was a major driver of crop performance, root deposits, and rhizosphere microbiome interactions, while the N-fertilization intensity was also relevant, but less important.
+- However, it is unclear how agricultural practices affect the rhizosphere microbiome, plant–microorganism interactions and crop performance under field conditions.
+- siderophore production, trehalose synthase, and ACC deaminase) were enriched in the CT rhizosphere, suggesting that tillage affected belowground plant–microorganism interactions.
+- Cultivator tillage combined with reduced nitrogen fertilization intensity resulted in a positive plant–microorganism feedback in the rhizosphere contributing to an improved plant performance compared to conventional management.
+- Furthermore, soil microorganisms represent the reservoir from which the plant assembles its rhizosphere (RH) microbiome (Philippot et al.
+- 2016 ), including the release of root exudates and other organic rhizodeposits, which can account for up to 11% of photosynthetically fixed carbon (Jones et al.
+- Moreover, they can act as metal chelators and can thereby contribute to the mobilization of micronutrients and sparingly soluble phosphorus (P) in soils.
+- Furthermore, they can function as precursors for microbial production of phytohormones, signals in adaptations for N acquisition and as metal chelators (Canarini et al.
+- Exuded secondary metabolites comprise also diverse bioactive compounds (Philippot et al.
+- Aboveground, shoot biomass, plant nutritional status, and physiological stress indicators were monitored to assess plant health.
+- After sorption filter collection, flag leaves of three different plants were sampled and pooled for plant gene expression, phytohormone and stress-related metabolite analysis (see below).
+- Root hair size (RHS) was determined after magnification of high-resolution digital photographs taken from roots growing along the observation windows (Zeiss Axiovision software, Oberkochen, Germany).
+- Calcium (Ca), potassium (K), phosphorus (P), magnesium (Mg), sulphur (S), iron (Fe), manganese (Mn), copper (Cu), and zinc (Zn) concentrations were determined via inductively coupled plasma optical emission spectrometry (ICP-OES, Thermo Fisher Scientific, Waltham, USA); total carbon (C) and N were determined via elemental analysis (Elementary Vario El cube, Elementar, Langenselbold, Germany).
+- After quantification of RNA by NanoDrop spectrophotometer (Thermo Fisher Scientific), cDNA was synthesized from 2 μg of RNA with the High-Capacity cDNA Reverse Transcription Kit with RNase Inhibitor (Applied Biosystems, Foster City, USA).
+- These genes are associated with biotic and abiotic stress responses [e.g.
+- UHPLC-MS analysis of phytohormones in shoots was carried out as described by Moradtalab et al.
+- Total phenolics were determined, after extraction with 80% v/v methanol, spectrophotometrically at 750 nm, using the Folin method (Swain and Hillis 1959 ).
+- Proline analysis was conducted spectrophotometrically at 520 nm after acetic acid and acid ninhydrin derivatization (Moradtalab et al.
+- The 1,1-diphenyl-2-picrylhydrazyl radical method was used to evaluate the free radical scavenging activity of total antioxidants (T-AO; Moradtalab et al.
+- Ascorbate peroxidase (APX, EC 1.11.1.11) activity was recorded by spectrophotometric method (Boominathan and Doran 2002 ).
+- A Spectrophotometer U-3300 (Hitachi, Tokyo, Japan) was used for all spectrophotometric determinations.
+- For phenolic compounds and BXs, identification was performed with positive/negative switching LC-MS on a QExactive Plus Electrospray Mass Spectrometer (Thermo Fisher Scientific) coupled to an Agilent 1290 Ultra Performance Liquid Chromatography System ( Table S2 , Supporting Information ).
+- TC-DNA yield and quality was checked by agarose gel electrophoresis and stored at −20°C.
+- Subsequently, technical replicates were mixed and purified by MinElute PCR Purification Kit (Qiagen) with a final elution volume of 12 μl 10 mM Tris-HCl (pH 8.5).
+- Phred quality = 20.
+- PhiX contamination was removed using bbduk (version 38.93; Bushnell et al.
+- 2019 ), phyloseq (McMurdie and Holmes 2013 ), RColorBrewer (Neuwirth 2014 ), data.table (Dowle and Srinivasan 2023 ), ggplot2 (Wickham 2016 ), pheatmap (Kolde 2019 ), dplyr (Wickham et al.
+- ITS/16S: the effect of tillage practice and N-fertilization intensity on microbial community composition was tested by PERMANOVA (10 000 permutations) based on Bray–Curtis dissimilarity matrix (ITS: count data; 16S: log relative abundance) and nonmetric multidimensional scaling (NMDS) was used for ordination.
+- Alpha-diversity (species richness, Pielou, Shannon) was calculated by 100 times random subsampling to the lowest number of reads (ITS: 51 670; 16S: 18 544).
+- The effects of tillage practice and N-fertilization intensity on alpha-diversity were tested by two way-ANOVA followed by post hoc Tukey’s HSD test ( P &lt; .05).
+- Data were analyzed based on relative abundance of reads by dividing the classified reads by the total number of reads per sample.
+- PERMANOVA analysis (Bray–Curtis dissimilarity, 10 000 permutations) was performed to detect effects of tillage practice, N-fertilization intensity and their possible impact on microbial community and functional composition.
+- Visualization of dissimilarities between samples was carried out with NMDS using the Bray–Curtis distance matrix.
+- PERMANOVA (10 000 permutations) analyses were performed based on Bray–Curtis dissimilarities calculated from ΔCt values of 28 genes and 15 LMW organic compounds and secondary metabolites of the RH soil solution and principal coordinates analysis (PCoA).
+- Phytohormones (SA = salicylic acid and JA = jasmonic acid) and stress-associated metabolites (T-AO = total antioxidants and APX = ascorbate peroxidase) in leaves of winter wheat (cv.
+- PCoA based on (A) the expression of 28 selected genes (ΔCt values) and (B) of 15 low molecular weight (LMW) organic compounds and secondary metabolites of the apical and basal rhizosphere (RH) soil solution as well as the root-affected (RA) soil solution of winter wheat (cv.
+- Taxonomic composition of microbial communities is based on 16S rRNA gene or ITS amplicon sequencing in the root-affected (RA) soil and rhizosphere (RH).
+- Analysis is based on PERMANOVA using Bray–Curtis distances (10 000 permutations).
+- CT treatments had higher levels of specific metabolites like succinic acid, asparagine, tryptophan, and trehalose, compared to MP (Table 5 ; Table S6 , Supporting Information ).
+- Various secondary metabolites including benzoic acid, flavonoids (quercetin and naringenin), phenolic acids (caffeic acid, cinnamic acid, and para-coumaric acid), and a range of BXs were detected.
+- Phylogenetic composition of the microbiome The microhabitat (RA soil or RH) was identified as the driving factor for the bacterial/archaeal and fungal beta-diversity ( R 2 = 27% and R 2 = 40.5%, respectively; both P &lt; .001; PERMANOVA).
+- Typical bacterial/archaeal genera detected in RA soil had the closest affiliation to Nitrososphaeraceae , Acidobacteria subgroup 6 and RB41.
+- For fungi, the genera Mortierella, Chaetomium, Fusarium, Gibellulopsis , and Solicoccozyma dominated the RA soil while in the RH Zymoseptoria, Pseudogymnoascus, Mycosphaerella , and Filobasidium prevailed ( Figure S5B , Supporting Information ).
+- Bacterial and archaeal alpha-diversity was significantly affected by N-fertilization intensity (Shannon, Richness) or tillage and tillage x N-fertilization (Pielou) in RA soil.
+- No significant effects of the agricultural practice on bacterial and archaeal alpha-diversity were observed in the RH ( Table S8 , Supporting Information ).
+- sequences with closest affiliation to Micrococcaceae, Agromyces , RB41, Acidobacteria Subgroup 6, but also to Terrimonas, Nitrospira , and Nitrososphaeraceae (Table 6 ; Table S10 , Supporting Information ).
+- Taxa with higher relative abundance in CT compared to MP belonged to Bacillus, Sphingomonas, Devosia, Pseudoxanthomonas , and Saccharimonadaceae (Patescibacteria) (Table 6 ; Table S10 , Supporting Information ).
+- Bacterial and archaeal species (ASV) with differential relative abundance in the rhizosphere (RH) of winter wheat (cv.
+- In contrast, the identified responders in MP belonged to different phyla like Ascomycota ( Ascomycota sp., Chrysosporium lobatum, Pseudogymnoascus pannorum , and Acremonium persicinum ), Mortierellomycota ( Mortierella fimbricystis and M.
+- and Strophariaceae sp.), and Olpidiomycota ( Olpidium brassicae ).
+- Fungal species (ASVs) with differential relative abundance in the rhizosphere (RH) of winter wheat (cv.
+- Phylum Genus ASV SH-No.
+- Ascomycota sp SH1555467.08FU 2.0 ± 1.0 0.3 ± 0.1 Ascomycota Chrysosporium Chrysosporium lobatum SH1552992.08FU 1.3 ± 0.9 0.5 ± 0.3 Ascomycota Pseudogymnoascus Pseudogymnoascus pannorum SH2267912.08FU 1.4 ± 0.7 0.2 ± 0.1 Ascomycota Acremonium Acremonium persicinum SH1513361.08FU 0.6 ± 0.2 0.1 ± 0 Basidiomycota Strophariaceae_unident .
+- Strophariaceae sp.
+- SH1575137.08FU 1.3 ± 0.7 0.4 ± 0.3 Mortierellomycota Mortierella Mortierella fimbricystis SH1608147.08FU 0.9 ± 0.6 0.1 ± 0 Mortierellomycota Mortierella Mortierella antarctica SH1650287.08FU 0.5 ± 0.4 0.1 ± 0 Olpidiomycota Olpidium Olpidium brassicae SH1519091.08FU 1.0 ± 1.5 0 ± 0 Ascomycota Leptosphaeriaceae_unident .
+- Leptosphaeriaceae sp.
+- Under CT, genes coding for ACC deaminase, siderophore production, spermidine, and trehalose synthase were enriched in RH (Fig.
+- Differentially abundant plant-beneficial functions (customized database) in the rhizosphere (RH) of winter wheat (cv.
+- 4 ), the focus was put on 12 genes associated with functions exclusively increased in CT treatments ( Figure S8 , Supporting Information ).
+- These were genes encoding ACC deaminase and mbtA, mbtB, mbtC, mbtD, mbtE , and mbtF , encoding the siderophore mycobactin, potC involved in spermidine production, as well as otsA, otsB, treT , and treZ involved in trehalose production.
+- Among the ten most detected genera associated with these genes, the majority belonged to Actinobacteria/Actinomycetota, such as Mycolicibacterium, Nocardia, Nocardioides, Rubrobacter , and Streptomyces ( Figure S8 , Supporting Information ).
+- Furthermore, these genes were associated with the genera Devosia, Mesorhizobium , and Microbacterium , which were also detected as positive responders in CT based on 16S amplicon sequencing.
+- Correlation (Kendall) matrix of microbial responders [relative abundance (RelA) &gt; 0.5%] and metabolites in rhizosphere (RH) soil solution of winter wheat (cv.
+- Cluster 1 contained fungal, archaeal, and bacterial taxa that were positively correlated with succinic acid, catechin, MBOA, tryptophan, trehalose, and asparagine.
+- This highlights that wheat compensated the reduced N availability (Ext) by extending the root architecture and physiological properties.
+- Tryptophan was significantly increased in the RH of plants grown under CT (Table 5 ).
+- Many RH microorganisms use tryptophan as a precursor for indole acetic acid (IAA) production (Spaepen and Vanderleyden 2011 , Vurukonda et al.
+- Elevated tryptophan concentrations were also positively correlated with an enrichment of Bacillus in the RH (Fig.
+- Apart from some phenolic acids and flavonoids, the predominant secondary metabolites detected in the RH soil solution were different BXs, derived from the young apical root zones particularly of CT plants.
+- 2023 ), which highlights the stable legacy of tillage practice likely caused by differences in physical soil properties (Schlüter et al.
+- 2021 ) and could be related to the availability of N that influences the activity and growth efficiency, especially of saprotrophic fungi (Di Lonardo et al.
+- Bacterial and archaeal species in the RH of MP plants belonged mainly to Actinobacteria and Acidobacteria (Table 6 ; Table S10 , Supporting Information ), which are typically regarded oligotrophs (Fierer 2017 ).
+- Taxa with higher relative abundance in the RH of CT plants compared to MP plants belonged to typical RH genera such as Bacillus, Sphingomonas, Devosia , and Pseudoxanthomonas (Table 6 ; Table S10 , Supporting Information ), which are known to harbor members with plant-beneficial properties (Chowdhury et al.
+- ACC deaminase activity, siderophore, trehalose, and spermidine production were enriched in the RH of CT plants (Fig.
+
+## PRJNA578725 (wheat) 2021 
+TITLE: Rhizosphere community selection reveals bacteria associated with reduced root disease.
+DOI: 10.1186/s40168-020-00997-5  PMCID: PMC8035742
+- Results In this study, we used a multi-cycle selection system and infection by the soilborne fungal pathogen Rhizoctonia solani AG8 (hereafter AG8) to examine how plants impact the rhizosphere bacterial community and recruit beneficial microorganisms to suppress soilborne fungal pathogens and promote plant growth.
+- Accordingly, analysis of the rhizosphere soil microbial community using deep sequencing of 16S rRNA genes revealed distinct bacterial community profiles assembled over successive wheat plantings.
+- Moreover, the cluster of bacterial communities formed from the AG8-infected rhizosphere was distinct from those without AG8 infection.
+- Interestingly, the bacterial communities from the rhizosphere with the lowest wheat root disease gradually separated from those with the worst wheat root disease over planting cycles.
+- Successive monocultures and application of AG8 increased the abundance of some bacterial genera which have potential antagonistic activities, such as Chitinophaga, Pseudomonas, Chryseobacterium, and Flavobacterium, and a group of plant growth-promoting (PGP) and nitrogen-fixing microbes, including Pedobacter, Variovorax, and Rhizobium.
+- Conclusions Our results demonstrated that successive wheat plantings and pathogen infection can shape the rhizosphere microbial communities and specifically accumulate a group of beneficial microbes.
+- Our findings suggest that soil community selection may offer the potential for addressing agronomic concerns associated with plant diseases and crop productivity.
+- Microbiome Microbiome 2290 microbio 101615147 Microbiome 2049-2618 BMC PMC8035742 PMC8035742.1 8035742 8035742 33836842 10.1186/s40168-020-00997-5 997 1 Research Rhizosphere community selection reveals bacteria associated with reduced root disease Yin Chuntao 1 Casa Vargas Juan M.
+- Successive monocultures and application of AG8 increased the abundance of some bacterial genera which have potential antagonistic activities, such as Chitinophaga , Pseudomonas , Chryseobacterium , and Flavobacterium , and a group of plant growth-promoting (PGP) and nitrogen-fixing microbes, including Pedobacter , Variovorax , and Rhizobium .
+- Moreover, beneficial microbes can protect plants against pathogens through antagonism, competition, or by interfering with the host immunity to establish a mutualistic association with the host [ 8 – 17 ].
+- In return, microbial community establishment in the rhizosphere is not random but rather driven by host plant selection [ 1 , 14 , 15 ].
+- Plants have the capacity to change soil microbiota by secreting bioactive molecules into the rhizosphere.
+- Different plant species can influence microbiome composition and structure, and some species appear to have a much stronger association with specific microbes than others [ 19 , 20 ].
+- Root exudates are released into the rhizosphere where they are crucial in attracting and selecting microorganisms, thus altering the composition and structure of rhizosphere microbial communities in a plant-specific manner [ 32 ].
+- However, the effects of plants on the composition of rhizosphere communities are highly complex and dynamic.
+- Our understanding of how plants shape rhizosphere microorganism assembly is still not fully understood.
+- And similar phenomena appear to occur in different soils from geographically distinct regions that suggests disease suppression is developed through similar mechanisms [ 16 , 36 , 37 ].
+- Microbial network analysis found microbial taxa that were positively associated with the absence of root infection by Rhizoctonia solani [ 40 ].
+- In Dudenhöffer’s study, barley plants manipulated their rhizosphere community to recruit antifungal microbes in response to Fusarium graminearum attack [ 41 ].
+- In this study, we conducted multi-cycle wheat plantings with or without Rhizoctonia solani AG8 infection to address (1) whether multi-cycle wheat plantings and pathogen infection influence the structure of rhizosphere bacterial communities; (2) whether the assembly of rhizosphere bacterial communities affect plant disease development caused by AG8; and (3) whether microbial recruitment is associated with antifungal activities.
+- Overall, we hypothesized that plant rhizosphere succession and interaction of host and soilborne pathogens might manipulate their rhizosphere microbiome structure, and recruit/enrich beneficial or antagonistic microorganisms to suppress pathogens in the rhizosphere, eventually providing a new opportunity to suppress root disease and increase crop production.
+- The soil was a Shano silt loam as described by Sharratt and Schillinger [ 42 ].
+- Two milliliters of the rhizosphere soil slurries from each sample were stored at – 20 °C for rhizosphere soil DNA extraction and designated as cycle 2 samples.
+- Over nine cycles, 2 ml of the rhizosphere soil slurries were stored at − 20 °C for soil DNA extraction and designated as cycle 9 samples.
+- In addition, the other 2 ml of the rhizosphere soil slurries from the cycles 5, 6, 7, 8, and 9 were used for bacteria isolation.
+- CK: control plants without Rhizoctonia solani AG8 infection; B: plants with “bad” treatment (the worst wheat root disease); G: plants with “good” treatment (the least wheat root disease); M: plants with moderate root disease DNA extraction and sequencing DNA was extracted from 2 ml of the rhizosphere soil of cycle 1, 2, and 9 samples using a DNeasy PowerSoil kit (Qiagen, Carlsbad, CA) with the alternative protocol for wet soil samples and a FastPrep bead beater (MP Biomedical, Santa Ana, CA) using the “soil” program.
+- The DNA was quantified using a Nanodrop spectrophotometer (Thermo Fisher Scientific, Waltham, MA) and sent to the University of Minnesota Genomics Center (UMGC) for amplification and sequencing.
+- Then, the amplicons were pooled, size selected, spiked with 20% PhiX and sequenced for paired end (2 × 300 bp) on the Illumina MiSeq platform.
+- Sequences that could not be classified as bacteria and those identified as Streptophyta were removed and OTU tables were subsampled in the place of rarefied sequences for all analyses unless otherwise noted.
+- Isolation and characterization of bacteria from rhizosphere soil Bacteria were isolated from rhizosphere soil collected from cycles 5, 6, 7, 8, and 9, as described by Yin et al.
+- Briefly, the rhizosphere soil slurries were serially diluted to 10-fold in 1.7-ml Eppendorf tubes.
+- The PCR products were analyzed on 1.5% agarose gel electrophoresis and the approximate 600-bp amplicons were purified with the GeneJET PCR Purification Kit (ThermoFisher Scientific, Waltham, MA).
+- The purified amplicons were sequenced by Elim Biopharmaceuticals, Inc (Hayward, CA).
+- Statistical analysis Nonmetric multidimensional scaling (NMDS) and PERMANOVA were performed on Bray-Curtis dissimilarities to assess the significance of planting cycles and R.
+- Differences in the relative abundances of bacterial genera in the rhizosphere soil between “good” (G) (the least wheat root disease) and “bad” (B) treatments (the worst wheat root disease) of successive planting cycles were assessed using DESeq2 analysis started with unrarefied OTU tables [ 49 ].
+- Significance was accepted at an alpha level of ≤ 0.05.
+- CK: control plants without Rhizoctonia solani AG8 infection; B: plants with “bad” treatment (the worst wheat root disease); G: plants with “good” treatment (the least wheat root disease) Soil microbiota were characterized from the rhizosphere soil of the R.
+- Bacterial communities were dominated by phyla Proteobacteria (50.52% ± 0.75%, mean ± SE, relative abundance among all samples), Bacteroidetes (19.87% ± 0.50%), and Actinobacteria (9.54% ± 0.47%) (Fig.
+- The most abundant families included Chitinophagaceae (9.02% ± 0.54%), Sphingobacteriaceae (7.23% ± 0.29%), Oxalobacteraceae (7.21% ± 0.53%), Xanthomonadaceae (7.17% ± 0.56%), Pseudomonadaceae (7.07% ± 0.40%), and Enterobacteriaceae (6.33% ± 0.53%) (Fig.
+- a Heatmap of abundant phyla.
+- CK: rhizosphere soil from control plants without R.
+- solani AG8 infection; R: rhizosphere soil from plants infected with R.
+- solani AG8 in cycle 1; B: rhizosphere soil from plants with “bad” treatment (the worst wheat root disease); G: rhizosphere soil from plants with “good” treatment (the least wheat root disease).
+- The asterisk indicates the most abundant phylum or families Bacterial community responses to multi-cycle plantings and Rhizoctonia solani AG8 infection Bacterial communities clustered clearly by planting cycles and R.
+- The bacterial communities from the AG8-infected wheat rhizosphere formed clusters distinct from those without AG8 infection, and AG8 infection further enhanced bacterial community separation among planting cycles.
+- Interestingly, the bacterial communities from “good” (G) treatment (the rhizosphere with the least wheat root disease) gradually separated from those with “bad” (B) treatment (the worst wheat root disease) over successive planting cycles although there was still overlap in cycle 9 (Fig.
+- solani AG8 in cycle 1; B: rhizosphere soil from plants with “bad” treatment (the worst wheat root disease); G: rhizosphere soil from plants with “good” treatment (the least wheat root disease) Table 1 PERMANOVA of impacts of plantings cycles and R.
+- solani AG8 infection on bacterial communities Factor F value r 2 p value a Cycle (cycle 1, 2, and 9) 17.44 0.19 0.001 *** Treatment (CK, R, B, and G) 18.17 0.29 0.001 *** Cycle (cycle 1, 2, and 9) × treatment (CK, R, B, and G) 5.29 0.06 0.001 *** CK rhizosphere soil from control plants without R.
+- solani AG8 infection, R rhizosphere from plants infected with R.
+- solani AG8 in the cycle 1, B rhizosphere from plants with “bad” treatment (the worst wheat root disease), G rhizosphere soil from plants with “good” treatment (the least wheat root disease).
+- Table 2 Analysis of variance of richness and diversity indices Factors Shannon Simpson Richness Cycle Cycle 1 6.56 ± 0.06 a 245.38 ± 27.44 a 2012.74 ± 30.35 a Cycle 2 5.61 ± 0.06 b 99.11 ± 7.30 b 1202.42 ± 35.63 b Cycle 9 4.98 ± 0.08 c 62.29 ± 6.95 c 784.56 ± 40.50 c Treatment CK 6.44 ± 0.13 a 272.47 ± 50.26 a 1716.67 ± 105.01 a R 6.46 ± 0.04 a 198.95 ± 12.43 b 1982.26 ± 31.42 a B 5.05 ± 0.08 b 70.40 ± 5.60 c 931.03 ± 44.21 b G 5.16 ± 0.08 b 65.05 ± 4.80 c 901.16 ± 47.92 b CK rhizosphere soil from control plants without R.
+- solani AG8 in cycle 1, B rhizosphere from plants with “bad” treatment (the worst wheat root disease), G rhizosphere soil from plants with “good” treatment (the least wheat root disease).
+- The statistical contrasts were performed separately among cycles and treatments Phyla Acidobacteria, Actinobacteria, and Candidate division WPS-1 were more abundant in the wheat rhizosphere without R.
+- 5 a–c), while the phylum Bacteroidetes appeared to follow an opposite trend (Fig.
+- For example, families Gaiellaceae , Planococcaceae , Cryptosporangiaceae , Oxalobacteraceae , Sphingomonadaceae , Bacillaceae_1 , Phyllobacteriaceae , and Micrococcaceae were significantly more abundant from the wheat rhizosphere without AG8 infection (CK) than AG8-infected wheat rhizosphere (R, G, and B) ( p ≤0.05, Tukey’s test).
+- Among them, the abundance of families Planococcaceae , Cryptosporangiaceae , and Bacillaceae_1 in the wheat rhizosphere without AG8 infection (CK) increased over cycles.
+- In contrast, families Pseudomonadaceae , Rhizobiaceae , Rhodospirillaceae , and Cytophagaceae were more abundant in the rhizosphere of R.
+- Intriguingly, the rhizosphere soils of wheat from “good” (G) treatment were more enriched in Flavobacteriaceae than those from “bad” (B) treatment (Fig.
+- 5 Bacterial phyla influenced by planting cycles and Rhizoctonia solani AG8 infection.
+- CK1, CK2, and CK9: rhizosphere soil from control plants without R.
+- solani AG8 infection in cycle 1, cycle 2, and cycle 9, respectively; R: rhizosphere soil from plants infected with R.
+- solani AG8 in cycle 1; G2, G9: rhizosphere soil from plants with “good” treatment (the least wheat root disease) in cycle 2 and cycle 9, respectively; B2, B9: rhizosphere soil from plants with “bad” treatment (the worst wheat root disease) in cycle 2 and cycle 9, respectively.
+- Colored bars at the right-top of the graph presented the planting cycles and R.
+- solani AG8 in cycle 1; B: rhizosphere soil from plants with “bad” treatment (the worst wheat root disease); G: rhizosphere soil from plants with “good” treatment (the least wheat root disease) After five successive plantings, wheat root damage and shoot stunting were relieved, indicating that disease suppression had developed.
+- solani AG8 infection recruited some microbial genera which have potential antagonistic activities against phytopathogens in this study (Fig.
+- For example, the genera Chitinophaga , Pseudomonas , Chryseobacterium , Flavobacterium , Serratia , and Rhodanobacter in the rhizosphere of AG8-infected wheat were more abundant than those without AG8 infection, while genera Bacillus , Lysobacter , Duganella , and Mesorhizobium exhibited an opposite trend ( p ≤0.05, Tukey’s test).
+- Moreover, the abundance of Chitinophaga from AG8-infected wheat rhizosphere and Bacillus from the control samples significantly increased with the planting cycles.
+- Four genera ( Dyadobacter , Kaistia , Herbiconiux , and Phenylobacterium ) were found to be more abundant in AG8-infected wheat rhizosphere, whereas the abundance of six genera ( Fimbriimonas , Sporosarcina , Methylobacterium , Ramlibacter , Bradyrhizobium , and Arthrobacter ) increased in R.
+- solani AG8 in cycle 1; B: rhizosphere soil from plants with “bad” treatment (the worst wheat root disease); G: rhizosphere soil from plants with “good” treatment (the least wheat root disease) DESeq2 analysis identified some OTUs that were differentially abundant between the rhizosphere soils from “good” (G) treatment (the least wheat root disease) and “bad” (B) treatment (the worst wheat root disease) in both cycle 2 and cycle 9 (Fig.
+- In cycle 2, 10 OTUs with relative abundances were enriched in wheat rhizospheres from “good” (G) treatment, whereas nine OTUs were abundant in “bad” (B) treatment.
+- In cycle 9, 11 OTUs were enriched in the rhizospheres from the “good” (G) treatment and four were highly abundant in the “bad” (B) treatment.
+- Notably, OTU 19 belonging to the genus Flavobacterium consistently increased in rhizospheres from “good” (G) treatment in both cycle 2 and cycle 9, while OTU17 ( Sphingomonas ) was more abundant in “bad” (B) treatment in both cycles.
+- Interestingly, the abundance of a group of plant growth-promoting (PGP) microbes, including Rhizobium , Pedobacter , and Variovorax , increased in the rhizosphere from the “good” (G) treatment in cycle 9 (Fig.
+- Together, these data highlighted that multi-cycle wheat plantings dramatically changed the structure of rhizosphere soil microbial communities, and R.
+- 8 Differentially abundant OTUs identified in the rhizosphere soil from plants between “good” treatment (the least wheat root disease) and “bad” treatment (the worst wheat root disease) in cycle 2 ( a ) and cycle 9 ( b ).
+- Values on the x -axis presented the DESeq2-estimated log2-fold difference in the rhizosphere soil from plants between “good” treatment and “bad” treatment samples, where positive values indicate higher abundances in ‘Good ‘ treatment and negative values indicate reduced abundance in “bad” treatment (FDR adjusted p -values of &lt; 0.1 were considered to be differentially abundant, Wald’s test).
+- Dots indicate OTUs, where the size of the dot is scaled by its mean abundance among all samples (base mean &gt; 50) and its color represents the phylum to which that OTU belongs.
+- Only OTUs with a mean abundance &gt; 10 and normalized counts &gt; 5 and present in at least 3 samples are presented Antifungal capabilities of bacteria in vitro To confirm the ability of plants to recruit beneficial bacterial taxa, bacteria were isolated from rhizosphere soils collected from cycles 5, 6, 7, 8, and 9.
+- These were Pantoea (OTU951), Pseudomonas (OTU163), Streptomyces (OTU22), Chryseobacterium (OTU993), Pseudomonas (OTU118), Pseudomonas (OTU245), Sphingomonas (OTU2657), Cupriavidus (OTU162), Asticcacaulis (OTU29), Rhodococcus (OTU854) (Fig.
+- Six bacterial species, belonging to the genera Pseudomonas (OTU163), Chryseobacterium (OTU993), Pseudomonas (OTU118), Pseudomonas (OTU245), Sphingomonas (OTU2657) (Fig.

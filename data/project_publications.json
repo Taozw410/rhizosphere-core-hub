@@ -1,0 +1,414 @@
+[
+  {
+    "project": "PRJNA662201",
+    "crop": "maize",
+    "status": "OK",
+    "pmid": "35168566",
+    "pmcid": "PMC8845239",
+    "doi": "10.1186/s12866-022-02468-3",
+    "title": "Dynamic changes of rhizosphere soil bacterial community and nutrients in cadmium polluted soils with soybean-corn intercropping.",
+    "authors": "Li H, Luo L, Tang B, Guo H, Cao Z, Zeng Q, Chen S, Chen Z.",
+    "journal": "",
+    "year": "2022",
+    "is_open_access": "Y",
+    "abstract": "<h4>Background</h4>Soybean-corn intercropping is widely practised by farmers in Southwest China. Although rhizosphere microorganisms are important in nutrient cycling processes, the differences in rhizosphere microbial communities between intercropped soybean and corn and their monoculture are poorly known. Additionally, the effects of cadmium (Cd) pollution on these differences have not been examined. Therefore, a field experiment was conducted in Cd-polluted soil to determine the effects of monocultures and soybean-corn intercropping systems on Cd concentrations in plants, on rhizosphere bacterial communities, soil nutrients and Cd availability. Plants and soils were examined five times in the growing season, and Illumina sequencing of 16S rRNA genes was used to analyze the rhizosphere bacterial communities.<h4>Results</h4>Intercropping did not alter Cd concentrations in corn and soybean, but changed soil available Cd (ACd) concentrations and caused different effects in the rhizosphere soils of the two crop species. However, there was little difference in bacterial community diversity for the same crop species under the two planting modes. Proteobacteria, Chloroflexi, Acidobacteria, Actinobacteria and Firmicutes were the dominant phyla in the soybean and corn rhizospheres. In ecological networks of bacterial communities, intercropping soybean (IS) had more module hubs and connectors, whereas intercropped corn (IC) had fewer module hubs and connectors than those of corresponding monoculture crops. Soil organic matter (SOM) was the key factor affecting soybean rhizosphere bacterial communities, whereas available nutrients (N, P, K) were the key factors affecting those in corn rhizosphere. During the cropping season, the concentration of soil available phosphorus (AP) in the intercropped soybean-corn was significantly higher than that in corresponding monocultures. In addition, the soil available potassium (AK) concentration was higher in intercropped soybean than that in monocropped soybean.<h4>Conclusions</h4>Intercropped soybean-corn lead to an increase in the AP concentration during the growing season, and although crop absorption of Cd was not affected in the Cd-contaminated soil, soil ACd concentration was affected. Intercropped soybean-corn also affected the soil physicochemical properties and rhizosphere bacterial community structure. Thus, intercropped soybean-corn was a key factor in determining changes in microbial community composition and networks. These results provide a basic ecological framework for soil microbial function in Cd-contaminated soil.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA608090",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA753114",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA967263",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA771712",
+    "crop": "maize",
+    "status": "OK",
+    "pmid": "35894213",
+    "pmcid": "PMC9470161",
+    "doi": "10.7554/elife.75790",
+    "title": "Association analyses of host genetics, root-colonizing microbes, and plant phenotypes under different nitrogen conditions in maize.",
+    "authors": "Meier MA, Xu G, Lopez-Guerrero MG, Li G, Smith C, Sigmon B, Herr JR, Alfano JR, Ge Y, Schnable JC, Yang J.",
+    "journal": "",
+    "year": "2022",
+    "is_open_access": "Y",
+    "abstract": "The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency. However, it remains unclear to what extent the composition of the rhizobiome is governed by intraspecific variation in host plant genetics in the field and the degree to which host plant selection can reshape the composition of the rhizobiome. Here, we quantify the rhizosphere microbial communities associated with a replicated diversity panel of 230 maize (<i>Zea mays L</i>.) genotypes grown in agronomically relevant conditions under high N (+N) and low N (-N) treatments. We analyze the maize rhizobiome in terms of 150 abundant and consistently reproducible microbial groups and we show that the abundance of many root-associated microbes is explainable by natural genetic variation in the host plant, with a greater proportion of microbial variance attributable to plant genetic variation in -N conditions. Population genetic approaches identify signatures of purifying selection in the maize genome associated with the abundance of several groups of microbes in the maize rhizobiome. Genome-wide association study was conducted using the abundance of microbial groups as rhizobiome traits, and n=622 plant loci were identified that are linked to the abundance of n=104 microbial groups in the maize rhizosphere. In 62/104 cases, which is more than expected by chance, the abundance of these same microbial groups was correlated with variation in plant vigor indicators derived from high throughput phenotyping of the same field experiment. We provide comprehensive datasets about the three-way interaction of host genetics, microbe abundance, and plant performance under two N treatments to facilitate targeted experiments toward harnessing the full potential of root-associated microbial symbionts in maize production.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA771711",
+    "crop": "maize",
+    "status": "OK",
+    "pmid": "35894213",
+    "pmcid": "PMC9470161",
+    "doi": "10.7554/elife.75790",
+    "title": "Association analyses of host genetics, root-colonizing microbes, and plant phenotypes under different nitrogen conditions in maize.",
+    "authors": "Meier MA, Xu G, Lopez-Guerrero MG, Li G, Smith C, Sigmon B, Herr JR, Alfano JR, Ge Y, Schnable JC, Yang J.",
+    "journal": "",
+    "year": "2022",
+    "is_open_access": "Y",
+    "abstract": "The root-associated microbiome (rhizobiome) affects plant health, stress tolerance, and nutrient use efficiency. However, it remains unclear to what extent the composition of the rhizobiome is governed by intraspecific variation in host plant genetics in the field and the degree to which host plant selection can reshape the composition of the rhizobiome. Here, we quantify the rhizosphere microbial communities associated with a replicated diversity panel of 230 maize (<i>Zea mays L</i>.) genotypes grown in agronomically relevant conditions under high N (+N) and low N (-N) treatments. We analyze the maize rhizobiome in terms of 150 abundant and consistently reproducible microbial groups and we show that the abundance of many root-associated microbes is explainable by natural genetic variation in the host plant, with a greater proportion of microbial variance attributable to plant genetic variation in -N conditions. Population genetic approaches identify signatures of purifying selection in the maize genome associated with the abundance of several groups of microbes in the maize rhizobiome. Genome-wide association study was conducted using the abundance of microbial groups as rhizobiome traits, and n=622 plant loci were identified that are linked to the abundance of n=104 microbial groups in the maize rhizosphere. In 62/104 cases, which is more than expected by chance, the abundance of these same microbial groups was correlated with variation in plant vigor indicators derived from high throughput phenotyping of the same field experiment. We provide comprehensive datasets about the three-way interaction of host genetics, microbe abundance, and plant performance under two N treatments to facilitate targeted experiments toward harnessing the full potential of root-associated microbial symbionts in maize production.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJEB21590",
+    "crop": "maize",
+    "status": "OK",
+    "pmid": "29941552",
+    "pmcid": "PMC6048482",
+    "doi": "10.1073/pnas.1800918115",
+    "title": "Large-scale replicated field study of maize rhizosphere identifies heritable microbes.",
+    "authors": "Walters WA, Jin Z, Youngblut N, Wallace JG, Sutter J, Zhang W, González-Peña A, Peiffer J, Koren O, Shi Q, Knight R, Glavina Del Rio T, Tringe SG, Buckler ES, Dangl JL, Ley RE.",
+    "journal": "",
+    "year": "2018",
+    "is_open_access": "Y",
+    "abstract": "Soil microbes that colonize plant roots and are responsive to differences in plant genotype remain to be ascertained for agronomically important crops. From a very large-scale longitudinal field study of 27 maize inbred lines planted in three fields, with partial replication 5 y later, we identify root-associated microbiota exhibiting reproducible associations with plant genotype. Analysis of 4,866 samples identified 143 operational taxonomic units (OTUs) whose variation in relative abundances across the samples was significantly regulated by plant genotype, and included five of seven core OTUs present in all samples. Plant genetic effects were significant amid the large effects of plant age on the rhizosphere microbiome, regardless of the specific community of each field, and despite microbiome responses to climate events. Seasonal patterns showed that the plant root microbiome is locally seeded, changes with plant growth, and responds to weather events. However, against this background of variation, specific taxa responded to differences in host genotype. If shown to have beneficial functions, microbes may be considered candidate traits for selective breeding.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJEB21600",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA816337",
+    "crop": "maize",
+    "status": "OK",
+    "pmid": "36388485",
+    "pmcid": "PMC9650444",
+    "doi": "10.3389/fpls.2022.1002772",
+    "title": "<i>Sphingomonas</i> sp. Hbc-6 alters physiological metabolism and recruits beneficial rhizosphere bacteria to improve plant growth and drought tolerance.",
+    "authors": "Wang F, Wei Y, Yan T, Wang C, Chao Y, Jia M, An L, Sheng H.",
+    "journal": "",
+    "year": "2022",
+    "is_open_access": "Y",
+    "abstract": "Drought poses a serious threat to plant growth. Plant growth-promoting bacteria (PGPB) have great potential to improve plant nutrition, yield, and drought tolerance. <i>Sphingomonas</i> is an important microbiota genus that is extensively distributed in the plant or rhizosphere. However, the knowledge of its plant growth-promoting function in dry regions is extremely limited. In this study, we investigated the effects of PGPB <i>Sphingomonas</i> sp. Hbc-6 on maize under normal conditions and drought stress. We found that Hbc-6 increased the biomass of maize under normal conditions and drought stress. For instance, the root fresh weight and shoot dry weight of inoculated maize increased by 39.1% and 34.8% respectively compared with non-inoculated plant, while they increased by 61.3% and 96.3% respectively under drought conditions. Hbc-6 also promoted seed germination, maintained stomatal morphology and increased chlorophyll content so as to enhance photosynthesis of plants. Hbc-6 increased antioxidant enzyme (catalase, superoxide, peroxidase) activities and osmoregulation substances (proline, soluble sugar) and up-regulated the level of beneficial metabolites (resveratrol, etc.). Moreover, Hbc-6 reshaped the maize rhizosphere bacterial community, increased its richness and diversity, and made the rhizosphere bacterial community more complex to resist stress; Hbc-6 could also recruit more potentially rhizosphere beneficial bacteria which might promote plant growth together with Hbc-6 both under normal and drought stress. In short, Hbc-6 increased maize biomass and drought tolerance through the above ways. Our findings lay a foundation for exploring the complex mechanisms of interactions between <i>Sphingomonas</i> and plants, and it is important that <i>Sphingomonas</i> sp. Hbc-6 can be used as a potential biofertilizer in agricultural production, which will assist finding new solutions for improving the growth and yield of crops in arid areas.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA401395",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1479906",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA593708",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA781096",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA874674",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA633917",
+    "crop": "maize",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1157226",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1146338",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA509515",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1476760",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA554261",
+    "crop": "rice",
+    "status": "OK",
+    "pmid": "31673871",
+    "pmcid": "PMC6823419",
+    "doi": "10.1186/s13568-019-0897-z",
+    "title": "The effects of Rhodopseudomonas palustris PSB06 and CGA009 with different agricultural applications on rice growth and rhizosphere bacterial communities.",
+    "authors": "Luo L, Wang P, Zhai Z, Su P, Tan X, Zhang D, Zhang Z, Liu Y.",
+    "journal": "",
+    "year": "2019",
+    "is_open_access": "Y",
+    "abstract": "In recent years, the photosynthetic bacteria have been used widely in agriculture, but the effects of different agricultural applications on crop rhizosphere microorganism and crops are lack. In this study, we provide new insights into the structure and composition of the rice root-associated microbiomes as well as the effect on crop of the Rhodopseudomonas palustris(R. palustris) PSB06 and CGA009 at the rice seedling stage with seed immersion and root irrigation. Compare with CK group, the length of stem, the peroxidase (POD), and superoxide dismutase (SOD) activities in PSB06 treatment group was significantly higher, while the length of stem in CGA009 treatment group was significantly higher. The POD and SOD activities in CGA009 treatment groups only were higher slightly than the CK group. In the study, the dominant phyla were Proteobacteria (51.95-61.66%), Bacteroidetes (5.40-9.39%), Acidobacteria (4.50-10.52%), Actinobacteria (5.06-8.14%), Planctomycetes (2.90-4.48%), Chloroflexi (2.23-5.06%) and Firmicutes (2.38-7.30%), accounted for 87% bacterial sequences. The principal coordinate analysis (pCoA) and mantel results showed the two application actions of R. palustris CGA009 and PSB06 had significant effects on rice rhizosphere bacterial communities (p < 0.05). The PSB06 can significantly promote the rice growth and enhance stress resistance of rice at the seedling stage, while the R. palustris CGA009 has no significant effect on rice. Dissimilarity test and canonical correspondence analysis (CCA) results showed that the TN and pH were the key factors affecting rice rhizosphere bacterial community in the seedling stage. This study will provide some guidance advices for the study of the microecological regulation of photosynthetic bacteria on crops.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1261944",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA715843",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJDB20184",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA858795",
+    "crop": "rice",
+    "status": "OK",
+    "pmid": "37804167",
+    "pmcid": "PMC10630088",
+    "doi": "10.1093/femsec/fiad121",
+    "title": "Microbial communities in paddy soils: differences in abundance and functionality between rhizosphere and pore water, the influence of different soil organic carbon, sulfate fertilization and cultivation time, and contribution to arsenic mobility and speciation.",
+    "authors": "Zecchin S, Wang J, Martin M, Romani M, Planer-Friedrich B, Cavalca L.",
+    "journal": "",
+    "year": "2023",
+    "is_open_access": "Y",
+    "abstract": "Abiotic factors and rhizosphere microbial populations influence arsenic accumulation in rice grains. Although mineral and organic surfaces are keystones in element cycling, localization of specific microbial reactions in the root/soil/pore water system is still unclear. Here, we tested if original unplanted soil, rhizosphere soil and pore water represented distinct ecological microniches for arsenic-, sulfur- and iron-cycling microorganisms and compared the influence of relevant factors such as soil type, sulfate fertilization and cultivation time. In rice open-air-mesocosms with two paddy soils (2.0% and 4.7% organic carbon), Illumina 16S rRNA gene sequencing demonstrated minor effects of cultivation time and sulfate fertilization that decreased Archaea-driven microbial networks and incremented sulfate-reducing and sulfur-oxidizing bacteria. Different compartments, characterized by different bacterial and archaeal compositions, had the strongest effect, with higher microbial abundances, bacterial biodiversity and interconnections in the rhizosphere vs pore water. Within each compartment, a significant soil type effect was observed. Higher percentage contributions of rhizosphere dissimilatory arsenate- and iron-reducing, arsenite-oxidizing, and, surprisingly, dissimilatory sulfate-reducing bacteria, as well as pore water iron-oxidizing bacteria in the lower organic carbon soil, supported previous chemistry-based interpretations of a more active S-cycling, a higher percentage of thioarsenates and lower arsenic mobility by sorption to mixed Fe(II)Fe(III)-minerals in this soil.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1282585",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA665860",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA611687",
+    "crop": "rice",
+    "status": "OK",
+    "pmid": "37289197",
+    "pmcid": "PMC10308962",
+    "doi": "10.1128/msystems.00014-23",
+    "title": "Community- and genome-based evidence for a shaping influence of redox potential on bacterial protein evolution.",
+    "authors": "Dick JM, Meng D.",
+    "journal": "",
+    "year": "2023",
+    "is_open_access": "Y",
+    "abstract": "Despite deep interest in how environments shape microbial communities, whether redox conditions influence the sequence composition of genomes is not well known. We predicted that the carbon oxidation state (<i>Z</i><sub>C</sub>) of protein sequences would be positively correlated with redox potential (Eh). To test this prediction, we used taxonomic classifications for 68 publicly available 16S rRNA gene sequence data sets to estimate the abundances of archaeal and bacterial genomes in river & seawater, lake & pond, geothermal, hyperalkaline, groundwater, sediment, and soil environments. Locally, <i>Z</i><sub>C</sub> of community reference proteomes (i.e., all the protein sequences in each genome, weighted by taxonomic abundances but not by protein abundances) is positively correlated with Eh corrected to pH 7 (Eh7) for the majority of data sets for bacterial communities in each type of environment, and global-scale correlations are positive for bacterial communities in all environments. In contrast, archaeal communities show approximately equal frequencies of positive and negative correlations in individual data sets, and a positive pan-environmental correlation for archaea only emerges after limiting the analysis to samples with reported oxygen concentrations. These results provide empirical evidence that geochemistry modulates genome evolution and may have distinct effects on bacteria and archaea. IMPORTANCE The identification of environmental factors that influence the elemental composition of proteins has implications for understanding microbial evolution and biogeography. Millions of years of genome evolution may provide a route for protein sequences to attain incomplete equilibrium with their chemical environment. We developed new tests of this chemical adaptation hypothesis by analyzing trends of the carbon oxidation state of community reference proteomes for microbial communities in local- and global-scale redox gradients. The results provide evidence for widespread environmental shaping of the elemental composition of protein sequences at the community level and establish a rationale for using thermodynamic models as a window into geochemical effects on microbial community assembly and evolution.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1101437",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA596848",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJEB45605",
+    "crop": "rice",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA454003",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "29896167",
+    "pmcid": "PMC5986887",
+    "doi": "10.3389/fmicb.2018.01074",
+    "title": "Inorganic Nitrogen Application Affects Both Taxonomical and Predicted Functional Structure of Wheat Rhizosphere Bacterial Communities.",
+    "authors": "Kavamura VN, Hayat R, Clark IM, Rossmann M, Mendes R, Hirsch PR, Mauchline TH.",
+    "journal": "",
+    "year": "2018",
+    "is_open_access": "Y",
+    "abstract": "The effects of fertilizer regime on bulk soil microbial communities have been well studied, but this is not the case for the rhizosphere microbiome. The aim of this work was to assess the impact of fertilization regime on wheat rhizosphere microbiome assembly and 16S rRNA gene-predicted functions with soil from the long term Broadbalk experiment at Rothamsted Research. Soil from four N fertilization regimes (organic N, zero N, medium inorganic N and high inorganic N) was sown with seeds of Triticum aestivum cv. Cadenza. 16S rRNA gene amplicon sequencing was performed with the Illumina platform on bulk soil and rhizosphere samples of 4-week-old and flowering plants (10 weeks). Phylogenetic and 16S rRNA gene-predicted functional analyses were performed. Fertilization regime affected the structure and composition of wheat rhizosphere bacterial communities. Acidobacteria and Planctomycetes were significantly depleted in treatments receiving inorganic N, whereas the addition of high levels of inorganic N enriched members of the phylum Bacteroidetes, especially after 10 weeks. Bacterial richness and diversity decreased with inorganic nitrogen inputs and was highest after organic treatment (FYM). In general, high levels of inorganic nitrogen fertilizers negatively affect bacterial richness and diversity, leading to a less stable bacterial community structure over time, whereas, more stable bacterial communities are provided by organic amendments. 16S rRNA gene-predicted functional structure was more affected by growth stage than by fertilizer treatment, although, some functions related to energy metabolism and metabolism of terpenoids and polyketides were enriched in samples not receiving any inorganic N, whereas inorganic N addition enriched predicted functions related to metabolism of other amino acids and carbohydrates. Understanding the impact of different fertilizers on the structure and dynamics of the rhizosphere microbiome is an important step toward developing strategies for production of crops in a sustainable way.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA601112",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "31996781",
+    "pmcid": "PMC6989667",
+    "doi": "10.1038/s41598-020-58402-y",
+    "title": "Wheat dwarfing influences selection of the rhizosphere microbiome.",
+    "authors": "Kavamura VN, Robinson RJ, Hughes D, Clark I, Rossmann M, Melo IS, Hirsch PR, Mendes R, Mauchline TH.",
+    "journal": "",
+    "year": "2020",
+    "is_open_access": "Y",
+    "abstract": "The development of dwarf wheat cultivars combined with high levels of agrochemical inputs during the green revolution resulted in high yielding cropping systems. However, changes in wheat cultivars were made without considering impacts on plant and soil microbe interactions. We studied the effect of these changes on root traits and on the assembly of rhizosphere bacterial communities by comparing eight wheat cultivars ranging from tall to semi-dwarf plants grown under field conditions. Wheat breeding influenced root diameter and specific root length (SRL). Rhizosphere bacterial communities from tall cultivars were distinct from those associated with semi-dwarf cultivars, with higher differential abundance of Actinobacteria, Bacteroidetes and Proteobacteria in tall cultivars, compared with a higher differential abundance of Verrucomicrobia, Planctomycetes and Acidobacteria in semi-dwarf cultivars. Predicted microbial functions were also impacted and network analysis revealed a greater level of connectedness between microbial communities in the tall cultivars relative to semi-dwarf cultivars. Taken together, results suggest that the development of semi-dwarf plants might have affected the ability of plants to recruit and sustain a complex bacterial community network in the rhizosphere.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA996548",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA607209",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJEB6400",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1136486",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA1189047",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "41821965",
+    "pmcid": "PMC12978650",
+    "doi": "10.1093/ismeco/ycag028",
+    "title": "Synthetic bacterial community colonizes wheat roots grown in soil and mimics the assembly pattern of a field community in a cultivar dependent manner.",
+    "authors": "Bak F, Meier JK, Markussen B, Molina-Zamudio KY, Tang C, Nicolaisen MH.",
+    "journal": "",
+    "year": "2026",
+    "is_open_access": "Y",
+    "abstract": "The root microbiome is important for plant development. The impact of the root microbiome is the result of multiple complex interactions among microorganisms, the plant and the environment. This complexity can be reduced by designing synthetic bacterial communities (SynComs) consisting of bacteria isolated from the roots, making it possible to study these interactions. However, the translational power from SynCom experiments to explain field observations is still very low, which demonstrates the need for development of SynComs that colonize plants comparable to what is observed in the field. Hence, we developed a SynCom consisting of 13 different strains from 13 genera with varying phenotypes originating from the roots of winter wheat (<i>Triticum aestivum</i> cv. Sheriff). The SynCom was inoculated into gamma-irradiated soil prior to sowing and community assembly was determined over 4 weeks using 16S rRNA amplicon sequencing. Winter wheat plants inoculated with the developed SynCom grew comparably to plants inoculated with a natural community (NatCom) obtained from a soil solution over the 4-week period. Furthermore, the temporal dynamics of the majority of the SynCom strains mimicked the development in relative abundance of their respective genera in field grown winter wheat of the same cultivar. However, this could not be translated to a different cultivar (Heerup). Our results demonstrate how SynComs inoculated into gamma-irradiated soil can provide a promising framework to study root microbiome assembly and relate the findings to field observations. At the same time, it highlights the plant-genotype specific impact on community assembly.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1301106",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "42021130",
+    "pmcid": "PMC13237972",
+    "doi": "10.1186/s12870-026-08762-w",
+    "title": "Characterization of DBP contamination in a soil-wheat system and variety-specific tolerance associated with rhizosphere microbial communities.",
+    "authors": "Yang B, Zhang H, Tan Z, Liang T, Zhang Y, Dai H.",
+    "journal": "",
+    "year": "2026",
+    "is_open_access": "Y",
+    "abstract": "Phthalate esters (PAEs) are a class of widely prevalent environmental pollutants that pose a serious threat to farmland ecosystems and agricultural product safety. The results of this study showed that dibutyl phthalate (DBP) and di(2-ethylhexyl) phthalate (DEHP) were the main PAEs in wheat field soils. All six PAEs were detected in various wheat tissues, and DBP exhibited an accumulation pattern during its migration toward the grains. Therefore, using DBP as the stress factor, we successfully screened a strongly tolerant variety RC69 and a sensitive variety ZM7698 from 51 wheat varieties. Greenhouse experiments confirmed that the aboveground biomass of RC69 remained stable under DBP stress, while that of ZM7698 showed concentration-dependent inhibition. Rhizosphere bacterial community structure of RC69 remained stable under DBP stress, but significant shifts in ZM7698, which was manifested in the decrease in the abundance of key taxa such as Proteobacteria and Pseudomonas, and the enrichment of DBP-tolerant taxa such as Gemmatimonadetes. Functional prediction analysis indicated that DBP stress significantly altered the potential ecological functions of rhizosphere bacteria in ZM7698, especially those associated with carbon and nitrogen cycling. This study provides a theoretical basis and a potential technical approach for harnessing rhizosphere microbial regulation to enhance crop stress resistance, offering a promising strategy for the safe utilization of contaminated soils and the clean production of agricultural products.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1169405",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "40140705",
+    "pmcid": "PMC12055584",
+    "doi": "10.1038/s41564-025-01973-1",
+    "title": "Seed-borne bacteria drive wheat rhizosphere microbiome assembly via niche partitioning and facilitation.",
+    "authors": "Garrido-Sanz D, Keel C.",
+    "journal": "",
+    "year": "2025",
+    "is_open_access": "Y",
+    "abstract": "Microbial communities play a crucial role in supporting plant health and productivity. Reproducible, natural plant-associated microbiomes can help disentangle microbial dynamics across time and space. Here, using a sequential propagation strategy, we generated a complex and reproducible wheat rhizosphere microbiome (RhizCom) to study successional dynamics and interactions between the soil and heritable seed-borne rhizosphere microbiomes (SbRB) in a microcosm. Using 16S rRNA sequencing and genome-resolved shotgun metagenomics, we find that SbRB surpassed native soil microbes as the dominant rhizosphere-associated microbiome source. SbRB genomes were enriched in host-associated traits including degradation of key saccharide (niche partitioning) and cross-feeding interactions that supported partner strains (niche facilitation). In vitro co-culture experiments confirmed that helper SbRB strains facilitated the growth of partner bacteria on disaccharides as sole carbon source. These results reveal the importance of seed microbiota dynamics in microbial succession and community assembly, which could inform strategies for crop microbiome manipulation.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA548437",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "31920998",
+    "pmcid": "PMC6916200",
+    "doi": "10.3389/fmicb.2019.02694",
+    "title": "The Impact of Soil-Applied Biochars From Different Vegetal Feedstocks on Durum Wheat Plant Performance and Rhizospheric Bacterial Microbiota in Low Metal-Contaminated Soil.",
+    "authors": "Latini A, Bacci G, Teodoro M, Gattia DM, Bevivino A, Trakal L.",
+    "journal": "",
+    "year": "2019",
+    "is_open_access": "Y",
+    "abstract": "Biochar shapes the soil environment and plant growth. Nevertheless, the mechanisms associated with an improved plant biomass and soil microbiome in low metal-contaminated soils are still unclear. In this study, the influence of biochar on soil physico-chemical properties, plant performance, and rhizosphere microbiota in durum wheat was investigated at the above- and belowground levels. Two kinds of biochar from different feedstocks (wood chips and wheat straw pellets) and two Italian durum wheat varieties, Duilio and Marco Aurelio, were analyzed in a greenhouse using a low-nutrient gleyic fluvisol containing a very small amount of Pb and Zn. Four different treatments were performed: soil-only control (C), soil amended with woody biochar equilibrated with nutrient solution (B1+) and non-activated (B1-), and soil amended with non-activated (B2-) wheat straw biochar. Seven weeks after seed germination, (1) the physico-chemical properties of soil, biochars, and mixtures were assessed; (2) the fresh and dry weight of aboveground plant tissues and roots and other morphometric traits were measured; and (3) metabarcoding of the 16S rRNA bacterial gene was performed on rhizosphere soil samples. The results showed that the biochar from wheat straw had stronger impact on both durum varieties, with higher electrical conductivity, higher levels of available K and Na, and a substantial increase of dissolved Na+, K+, and Cl- ions in pore water. Generally, biochar amendment decreased Zn availability for the plants. In addition, biochar improved plant growth in the early growth stage, and the more positive effect was achieved by combining wheat straw biochar with Marco Aurelio. Rhizosphere bacterial microbiota showed variation in alpha diversity only due to treatment; on the other hand, the differential analysis showed consistent variation among samples with significant effects on amplicon sequence variant (ASV) abundance due to the specific biochar treatment as well as the genotype. The pure B1-, due to its scarce nutrient content with respect to the richer types (B1+ and B2-), had a negative impact on microbiota richness. Our study highlights that an appropriate combination of biochar feedstock and crop species may lead to superior yield.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA661129",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "33194446",
+    "pmcid": "PMC7648459",
+    "doi": "10.7717/peerj.10302",
+    "title": "Characterization and comparison of the bacterial communities of rhizosphere and bulk soils from cadmium-polluted wheat fields.",
+    "authors": "Song L, Pan Z, Dai Y, Chen L, Zhang L, Liao Q, Yu X, Guo H, Zhou G.",
+    "journal": "",
+    "year": "2020",
+    "is_open_access": "Y",
+    "abstract": "Cadmium pollution is becoming a serious problem due to its nondegradability and substantial negative influence on the normal growth of crops, thereby harming human health through the food chain. Rhizospheric bacteria play important roles in crop tolerance. However, there is little experimental evidence which demonstrates how various cadmium concentrations affect the bacterial community in wheat fields including rhizosphere microorganisms and nonrhizosphere (bulk) microorganisms. In this study, 16S rRNA amplicon sequencing technology was used to investigate bacterial communities in rhizosphere and bulk soils under different levels of pollution in terms of cadmium concentration. Both the richness and diversity of the rhizosphere microorganism community were higher under nonpolluted soil and very mild and mild cadmium-contaminated soils than compared with bulk soil, with a shift in community profile observed under severe cadmium pollution. Moreover, cadmium at various concentrations had greater influence on bacterial composition than for the nonpolluted site. In addition, redundancy analysis (RDA) and Spearman's analysis elucidated the impact of exchangeable Cd and total Cd on bacterial community abundance and composition. This study suggests that cadmium imposes a distinct effect on bacterial community, both in bulk and rhizosphere soils of wheat fields. This study increases our understanding of how bacterial communities in wheat fields shaped under different concentrations of cadmium.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1037063",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "38224956",
+    "pmcid": "PMC10847717",
+    "doi": "10.1093/femsec/fiae003",
+    "title": "Long-term conservation tillage with reduced nitrogen fertilization intensity can improve winter wheat health via positive plant-microorganism feedback in the rhizosphere.",
+    "authors": "Behr JH, Kuhl-Nagel T, Sommermann L, Moradtalab N, Chowdhury SP, Schloter M, Windisch S, Schellenberg I, Maccario L, Sørensen SJ, Rothballer M, Geistlinger J, Smalla K, Ludewig U, Neumann G, Grosch R, Babin D.",
+    "journal": "",
+    "year": "2024",
+    "is_open_access": "Y",
+    "abstract": "Microbiome-based solutions are regarded key for sustainable agroecosystems. However, it is unclear how agricultural practices affect the rhizosphere microbiome, plant-microorganism interactions and crop performance under field conditions. Therefore, we installed root observation windows in a winter wheat field cultivated either under long-term mouldboard plough (MP) or cultivator tillage (CT). Each tillage practice was also compared at two nitrogen (N) fertilization intensities, intensive (recommended N-supply with pesticides/growth regulators) or extensive (reduced N-supply, no fungicides/growth regulators). Shoot biomass, root exudates and rhizosphere metabolites, physiological stress indicators, and gene expression were analyzed together with the rhizosphere microbiome (bacterial/archaeal 16S rRNA gene, fungal ITS amplicon, and shotgun metagenome sequencing) shortly before flowering. Compared to MP, the rhizosphere of CT winter wheat contained more primary and secondary metabolites, especially benzoxazinoid derivatives. Potential copiotrophic and plant-beneficial taxa (e.g. Bacillus, Devosia, and Trichoderma) as well as functional genes (e.g. siderophore production, trehalose synthase, and ACC deaminase) were enriched in the CT rhizosphere, suggesting that tillage affected belowground plant-microorganism interactions. In addition, physiological stress markers were suppressed in CT winter wheat compared to MP. In summary, tillage practice was a major driver of crop performance, root deposits, and rhizosphere microbiome interactions, while the N-fertilization intensity was also relevant, but less important.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA1334676",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  },
+  {
+    "project": "PRJNA578725",
+    "crop": "wheat",
+    "status": "OK",
+    "pmid": "33836842",
+    "pmcid": "PMC8035742",
+    "doi": "10.1186/s40168-020-00997-5",
+    "title": "Rhizosphere community selection reveals bacteria associated with reduced root disease.",
+    "authors": "Yin C, Casa Vargas JM, Schlatter DC, Hagerty CH, Hulbert SH, Paulitz TC.",
+    "journal": "",
+    "year": "2021",
+    "is_open_access": "Y",
+    "abstract": "<h4>Background</h4>Microbes benefit plants by increasing nutrient availability, producing plant growth hormones, and protecting against pathogens. However, it is largely unknown how plants change root microbial communities.<h4>Results</h4>In this study, we used a multi-cycle selection system and infection by the soilborne fungal pathogen Rhizoctonia solani AG8 (hereafter AG8) to examine how plants impact the rhizosphere bacterial community and recruit beneficial microorganisms to suppress soilborne fungal pathogens and promote plant growth. Successive plantings dramatically enhanced disease suppression on susceptible wheat cultivars to AG8 in the greenhouse. Accordingly, analysis of the rhizosphere soil microbial community using deep sequencing of 16S rRNA genes revealed distinct bacterial community profiles assembled over successive wheat plantings. Moreover, the cluster of bacterial communities formed from the AG8-infected rhizosphere was distinct from those without AG8 infection. Interestingly, the bacterial communities from the rhizosphere with the lowest wheat root disease gradually separated from those with the worst wheat root disease over planting cycles. Successive monocultures and application of AG8 increased the abundance of some bacterial genera which have potential antagonistic activities, such as Chitinophaga, Pseudomonas, Chryseobacterium, and Flavobacterium, and a group of plant growth-promoting (PGP) and nitrogen-fixing microbes, including Pedobacter, Variovorax, and Rhizobium. Furthermore, 47 bacteria isolates belong to 35 species were isolated. Among them, eleven and five exhibited antagonistic activities to AG8 and Rhizoctonia oryzae in vitro, respectively. Notably, Janthinobacterium displayed broad antagonism against the soilborne pathogens Pythium ultimum, AG8, and R. oryzae in vitro, and disease suppressive activity to AG8 in soil.<h4>Conclusions</h4>Our results demonstrated that successive wheat plantings and pathogen infection can shape the rhizosphere microbial communities and specifically accumulate a group of beneficial microbes. Our findings suggest that soil community selection may offer the potential for addressing agronomic concerns associated with plant diseases and crop productivity. Video Abstract.",
+    "n_hits": 1,
+    "alt_titles": ""
+  },
+  {
+    "project": "PRJNA506457",
+    "crop": "wheat",
+    "status": "NO_HIT"
+  }
+]

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the associated manuscript."
+title: "Core status and network centrality in rhizosphere microbiomes"
+type: software
+authors:
+  - family-names: Tao
+    given-names: Ziwei
+  - family-names: Xie
+    given-names: Jian
+  - family-names: Yang
+    given-names: Fan
+version: 0.1.0
+date-released: 2026-10-21
+license: MIT

@@ -1,0 +1,9 @@
+﻿estimator,metric,n_features,rho,p_joint_strata,n_joint_cells
+GLasso,degree,141,0.22796976825173274,0.383,23
+GLasso,eigenvector,141,0.20675134146373925,0.212,23
+MB,degree,146,0.2173340023331194,0.218,23
+MB,eigenvector,146,0.2603866315647194,0.21,23
+SparCC,degree,146,0.4741044797435585,0.004,23
+SparCC,eigenvector,146,0.45151528250757417,0.009,23
+CLR-Spearman,degree,146,0.2842210879590379,0.008,23
+CLR-Spearman,eigenvector,146,0.2742805861108562,0.018,23
