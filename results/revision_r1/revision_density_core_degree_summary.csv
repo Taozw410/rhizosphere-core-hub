@@ -1,0 +1,7 @@
+estimator,specification,n_features,rho
+glasso_wi,native,141,0.20879140750793132
+mb_adj,native,146,0.21009188883433563
+sparcc,matched_sparse,146,0.4894692128231607
+sparcc,native10,146,0.4718198704215755
+spearman_clr,matched_sparse,146,0.28453681508422174
+spearman_clr,native10,146,0.25154431102152525

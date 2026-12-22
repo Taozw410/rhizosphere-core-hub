@@ -1,0 +1,5 @@
+method,specification,n_features,rho
+glasso,expanded,99,0.09265543558418175
+glasso,primary,99,0.1096721584647894
+mb,expanded,99,0.18680559630921661
+mb,primary,99,0.04742682479302367
